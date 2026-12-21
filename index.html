@@ -1,0 +1,2087 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiches de révision G6 B1.1</title>
+<style>
+:root{--navy:#2B6894;--orange:#AE4B19;--tint:#E5EBEF;--ink:#333B44;--muted:#62686F;--green:#2E7D50;--water:#B9CDDC;--paper:#fff}
+*{box-sizing:border-box}
+body{margin:0;background:#F3F6F8;color:var(--ink);font-family:"Times New Roman",Times,serif;font-size:17px;line-height:1.5}
+header.cover{background:var(--navy);color:#fff;padding:48px 16px 40px;text-align:center}
+header.cover h1{font-size:38px;margin:.2em 0}
+header.cover p{margin:.3em auto;max-width:820px;font-size:18px}
+header.cover img{max-width:min(720px,100%);border-radius:10px;margin-top:18px}
+nav.toc{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid #d5dde3;display:flex;gap:6px;flex-wrap:wrap;justify-content:center;padding:8px}
+nav.toc a{color:var(--navy);text-decoration:none;font-weight:bold;padding:4px 10px;border-radius:14px;background:var(--tint);font-size:15px}
+nav.toc a:hover{background:var(--navy);color:#fff}
+main{max-width:1000px;margin:0 auto;padding:0 16px 60px}
+section.sheet{scroll-margin-top:64px;background:var(--paper);border-radius:12px;margin:28px 0;padding:28px 32px;box-shadow:0 1px 4px rgba(0,0,0,.08)}
+.sheet h2{font-size:30px;color:var(--navy);margin:0 0 4px}
+.sheet .who{color:var(--muted);font-style:italic;margin:0 0 14px}
+.sheet h3{font-size:21px;color:var(--navy);margin:26px 0 8px;border-bottom:1px solid var(--tint);padding-bottom:3px}
+.lead{background:var(--tint);border-radius:10px;padding:14px 18px;font-size:18px}
+.lead b{color:var(--orange)}
+figure{margin:14px 0;text-align:center}
+figure img,figure svg{max-width:100%;height:auto;border-radius:8px}
+figcaption{font-size:13px;font-style:italic;color:var(--muted);margin-top:4px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:center}
+@media (max-width:760px){.two{grid-template-columns:1fr}section.sheet{padding:20px 16px}}
+.formula{font-family:"Cambria Math",Cambria,"Times New Roman",serif;background:#FBF3EE;border-radius:8px;padding:8px 14px;margin:6px 0;display:block}
+.formula .n{float:right;color:var(--muted);font-size:14px;font-family:"Times New Roman",serif}
+table{border-collapse:collapse;width:100%;margin:8px 0;font-size:16px}
+th,td{border:1px solid #cfd8df;padding:5px 8px;text-align:left;vertical-align:top}
+th{background:var(--tint)}
+td.num{text-align:right;white-space:nowrap}
+ul.k{list-style:none;padding-left:0}
+ul.k li{padding-left:1.4em;position:relative;margin:3px 0}
+ul.k li:before{content:"❖";position:absolute;left:0;color:var(--orange)}
+.trap{border-left:0;background:#FFF5EF;border-radius:10px;padding:10px 16px;margin:12px 0}
+.trap b.t{color:var(--orange)}
+.tip{background:#EEF6F1;border-radius:10px;padding:10px 16px;margin:12px 0}
+.tip b.t{color:var(--green)}
+details{background:var(--tint);border-radius:8px;padding:8px 14px;margin:6px 0}
+summary{cursor:pointer;font-weight:bold}
+details p{margin:6px 0 2px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+.chip{background:var(--navy);color:#fff;border-radius:16px;padding:3px 12px;font-size:15px}
+.chip.o{background:var(--orange)}
+.gl{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:8px}
+.gl div{background:var(--tint);border-radius:8px;padding:8px 10px;font-size:15px}
+.gl b{color:var(--navy)}
+
+.atelier{color:var(--orange)!important}
+.atelier:before{content:"✎ ";}
+.step{display:flex;gap:12px;align-items:flex-start;margin:8px 0}
+.step .sn{flex:0 0 28px;height:28px;border-radius:50%;background:var(--navy);color:#fff;font:bold 15px Arial;display:flex;align-items:center;justify-content:center;margin-top:2px}
+pre.code{background:#1F2A35;color:#E8EEF3;border-radius:10px;padding:26px 14px 12px;overflow-x:auto;font:13.5px/1.45 Consolas,"Courier New",monospace;position:relative;margin:10px 0}
+pre.code .lang{position:absolute;top:6px;right:12px;font:bold 11px Arial;color:#F0B48F;text-transform:uppercase}
+p code,.step code{background:var(--tint);padding:1px 5px;border-radius:4px;font-family:Consolas,"Courier New",monospace;font-size:14px}
+p.note{font-size:14px;font-style:italic;color:var(--muted)}
+@media print{pre.code{white-space:pre-wrap;page-break-inside:auto;font-size:10pt}.step{page-break-inside:avoid}}
+
+#hud{display:flex;align-items:center;gap:8px;background:var(--navy);color:#fff;border-radius:14px;padding:3px 10px;font:14px Arial}
+#hud .hbar{display:inline-block;width:70px;height:7px;background:rgba(255,255,255,.3);border-radius:4px;overflow:hidden}
+#hud .hbar span{display:block;height:100%;background:#F0B48F}
+#hud button{background:none;border:0;color:#fff;cursor:pointer;font-size:14px}
+#toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%) translateY(80px);background:var(--ink);color:#fff;padding:10px 18px;border-radius:20px;font:15px Arial;transition:transform .3s;z-index:20;pointer-events:none}
+#toast.on{transform:translateX(-50%) translateY(0)}
+.labh{color:var(--green)!important}
+.labbox{background:#F7FAFC;border:1px solid #D5DEE5;border-radius:12px;padding:14px 16px;margin:12px 0}
+.labt{font:bold 17px Arial;color:var(--navy);margin-bottom:6px}
+.labbox canvas{display:block;border-radius:8px;background:#fff;margin:8px 0}
+.ctl{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:4px 18px}
+.sl{display:grid;grid-template-columns:1fr;font:14px Arial;color:var(--ink)}
+.sl input[type=range]{width:100%;accent-color:var(--orange)}
+.sl output{font-weight:bold;color:var(--orange)}
+.sl select,.row select,.row input,.chal input,.match select,.pert input[type=number]{font:15px Arial;padding:4px 6px;border:1px solid #b9c5cf;border-radius:6px}
+.pert input[type=number]{width:60px}
+.row{display:flex;gap:16px;flex-wrap:wrap;font:14px Arial}
+.res{font:15px Arial;margin:8px 0;line-height:1.6}
+.chal{font:15px Arial;margin-top:10px;background:#FFF5EF;border-radius:8px;padding:8px 10px}
+.chal input{width:90px}
+.btn{font:bold 14px Arial;background:var(--navy);color:#fff;border:0;border-radius:18px;padding:7px 16px;cursor:pointer;margin:4px 4px 4px 0}
+.btn:hover{background:var(--orange)}
+.btn.ghost{background:#fff;color:var(--navy);border:2px solid var(--navy)}
+.btn.big{font-size:17px;padding:12px 22px}
+.quiz{font-family:Arial,sans-serif}
+.qhead{font-size:13px;color:var(--muted)}
+.qd{color:var(--orange);font-weight:bold}
+.qq{font-size:18px;font-weight:bold;margin:6px 0 10px;color:var(--ink)}
+.qb{display:block;width:100%;text-align:left;font:15px Arial;background:#fff;border:2px solid #CFD8DF;border-radius:10px;padding:9px 12px;margin:6px 0;cursor:pointer}
+.qb:hover{border-color:var(--navy)}
+.qb.ok{background:#E3F1E8;border-color:var(--green)}
+.qb.ko{background:#FBE4E1;border-color:#B3261E}
+.qx{margin-top:8px;font-size:15px}
+.qend{font-size:18px;text-align:center;padding:10px}
+.match{display:flex;align-items:center;gap:10px;margin:5px 0;font:15px Arial}
+.match span:first-child{flex:1}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.card{position:relative;height:90px;perspective:600px;cursor:pointer;font-family:Arial}
+.card .f,.card .b{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;padding:8px;border-radius:10px;backface-visibility:hidden;transition:transform .5s}
+.card .f{background:var(--navy);color:#fff;font-weight:bold;font-size:16px}
+.card .b{background:#FFF5EF;color:var(--ink);font-size:14px;transform:rotateY(180deg);border:2px solid var(--orange)}
+.card.flip .f{transform:rotateY(180deg)}
+.card.flip .b{transform:rotateY(0)}
+.gauge{position:relative;height:12px;background:var(--tint);border-radius:6px;margin-top:6px;overflow:hidden}
+.gauge span{display:block;height:100%}
+.gauge i{position:absolute;top:0;bottom:0;width:2px;background:var(--ink)}
+.pil{display:grid;grid-template-columns:1.2fr 1fr;gap:14px;align-items:start;font:15px Arial}
+.pil .big{font-size:20px;font-weight:bold;color:var(--green)}
+.pil .btns .btn{font-size:17px;padding:12px 20px;user-select:none;touch-action:none}
+.chk{display:block;margin-top:6px;font-size:14px}
+pre.fill input{font:13.5px Consolas,monospace;background:#fff;color:#1F2A35;border:0;border-radius:3px;padding:0 3px}
+@media (max-width:760px){.pil{grid-template-columns:minmax(0,1fr)}.pil>*{min-width:0}table{display:block;overflow-x:auto;max-width:100%}.ctl{grid-template-columns:1fr}}
+@media print{.labbox,.labh,#defi-sec,#toast,#hud{display:none!important}}
+
+input.ti{font:16px "Times New Roman",serif;border:0;border-bottom:2px solid var(--navy);background:#fff;padding:0 4px;margin:0 2px;text-align:center}
+input.ti.good{background:#E3F1E8;border-color:var(--green)}
+input.ti.bad{background:#FBE4E1;border-color:#B3261E}
+p.trou{margin:6px 0;line-height:2}
+.plotbox canvas{display:block;background:#fff;border-radius:8px;margin:8px 0}
+pre.code .copy{position:absolute;top:4px;right:80px;font:bold 11px Arial;background:#F0B48F;color:#1F2A35;border:0;border-radius:10px;padding:3px 10px;cursor:pointer}
+p.warn{background:#FFF5EF;border-radius:8px;padding:8px 12px}
+.plan-in{display:grid!important;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px 16px;margin-bottom:10px}
+.plan-in label{display:flex;flex-direction:column;gap:4px}
+.plan-head{font:16px Arial;background:var(--tint);border-radius:10px;padding:10px 14px;margin:12px 0}
+.pbar{position:relative;height:16px;background:#fff;border-radius:8px;margin-top:8px;overflow:hidden}
+.pbar span{display:block;height:100%;background:var(--green)}
+.pbar em{position:absolute;inset:0;text-align:center;font:12px/16px Arial;font-style:normal}
+.pday{margin:10px 0}
+.pdt{font:bold 16px Arial;color:var(--navy);margin-bottom:4px}
+ol.plan{margin:0;padding-left:22px;font:15px Arial}
+ol.plan li{margin:5px 0}
+ol.plan li.p1 .when{background:var(--orange)}
+ol.plan li .when{display:inline-block;background:var(--navy);color:#fff;border-radius:10px;padding:1px 8px;font-size:12px;margin-right:4px}
+ol.plan li.p4 .when{background:var(--muted)}
+ol.plan input:checked + .when + *{opacity:.6}
+@media print{#programme{display:none!important}}
+footer{text-align:center;color:var(--muted);font-size:14px;padding:20px}
+@media print{
+ body{background:#fff;font-size:12pt}
+ nav.toc{display:none}
+ header.cover{page-break-after:always;padding-top:120px}
+ section.sheet{box-shadow:none;page-break-before:always;margin:0;padding:0 4px}
+ details{background:none;padding:0 0 0 4px}
+ figure img{max-height:290px;width:auto}
+ figure svg{max-height:330px}
+ .two{grid-template-columns:1fr 1fr!important}
+ figure,table,.formula,.trap,.tip{page-break-inside:avoid}
+ h3{page-break-after:avoid}
+ @page{size:Letter;margin:16mm 15mm}
+}
+</style>
+</head>
+<body>
+
+<header class="cover">
+<p>ULC-ICAM – Projet Bateau B1.1 – Groupe 6</p>
+<h1>Fiches de révision par domaine</h1>
+<p>Bateau électrique de croisière pour l'Hôtel Serena Goma sur le Lac Kivu, et sa maquette navigable de 600 mm au 1/18,3</p>
+<img src="navigue.gif" alt="Animation de la maquette du Swift Trawler 34 en navigation">
+<p style="font-size:17px;margin-top:14px;background:rgba(255,255,255,.15);display:inline-block;padding:8px 16px;border-radius:12px">🎮 Site interactif : dans chaque domaine, des <b>simulateurs</b>, des <b>mini-jeux</b> et un <b>quiz noté</b>. Gagnez des XP, montez en grade jusqu'à « Amiral du Kivu » et collectionnez les badges.</p>
+<p style="font-size:15px;margin-top:14px">Une fiche par domaine : l'essentiel, les explications, les formules, les chiffres clés, les pièges, un auto-test, et des <b>ateliers ✎</b> pour apprendre à calculer, modéliser, simuler et coder.<br>Les images animées (GIF) bougent dans la version HTML ; elles sont figées dans la version PDF.</p>
+</header>
+
+<nav class="toc">
+<a href="#programme">📅 Programme</a><a href="#ensemble">Vue d'ensemble</a><a href="#meo">MEO</a><a href="#mme">MME</a><a href="#mec">MEC</a><a href="#ese">ESE</a><a href="#eee">EEE</a><a href="#mia">MIA</a><a href="#defi-sec">🏆 Défi</a><a href="#memo">Mémo chiffres</a><span id="hud"></span>
+</nav>
+
+<main>
+
+<section class="sheet" id="programme">
+<h2>📅 Mon programme de révision</h2>
+<p class="who">Indiquez le temps qu'il vous reste et votre domaine : le site construit un programme adapté, jour par jour (ou heure par heure si la soutenance est aujourd'hui). Cochez les activités au fur et à mesure.</p>
+<div class="labbox"><div id="planner"></div></div>
+</section>
+<!-- ============================================================ VUE D'ENSEMBLE -->
+<section class="sheet" id="ensemble">
+<h2>Fiche 0 – Le projet en un coup d'œil</h2>
+<p class="who">À lire en premier : elle relie toutes les autres fiches.</p>
+<p class="lead">Nous avons conçu un <b>bateau électrique de croisière pour 10 passagers</b>, basé sur le <b>Beneteau Swift Trawler 34</b>, pour l'Hôtel Serena Goma, avec un <b>pilote automatique de cap</b> ; et sa <b>maquette de 600 mm</b> au 1/18,3, qui sera construite et testée au semestre 2.</p>
+
+<div class="two">
+<figure><img src="swift.jpg" alt="Le Beneteau Swift Trawler 34"><figcaption>Le bateau de référence : Swift Trawler 34 (10,98 m, 8 520 kg en charge)</figcaption></figure>
+<figure><img src="serena.jpg" alt="Hôtel Serena Goma"><figcaption>Le client : Hôtel Serena Goma, au bord du Lac Kivu</figcaption></figure>
+</div>
+
+<h3>Pourquoi ce projet ?</h3>
+<ul class="k">
+<li><b>Pour l'hôtel</b> : une croisière sans bruit, sans odeur ni vibration, avec peu d'entretien (pas de vidange ni de carburant).</li>
+<li><b>Pour le pays</b> : à Goma, l'électricité vient en grande partie de l'hydroélectricité (environ 70 % des besoins couverts par Virunga Energies en 2021) : le bateau roule à l'énergie locale.</li>
+<li><b>Pour la sécurité</b> : après le naufrage du Merdi (octobre 2024), l'État renforce les contrôles ; notre coque est dimensionnée pour 10 personnes avec un coefficient de sécurité d'au moins 3.</li>
+</ul>
+
+<h3>Qui fait quoi ? Les six domaines et leurs liens</h3>
+<figure>
+<svg viewBox="0 0 900 470" role="img" aria-label="Schéma des liens entre domaines">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#62686F"/></marker></defs>
+<style>.bx{rx:12}.t{font:bold 17px Arial;fill:#fff;text-anchor:middle}.s{font:13px Arial;fill:#fff;text-anchor:middle}.l{font:12.5px Arial;fill:#333B44;text-anchor:middle}</style>
+<rect x="355" y="10" width="190" height="62" rx="12" fill="#AE4B19"/><text class="t" x="450" y="36">MEO</text><text class="s" x="450" y="56">besoin, planning, budget</text>
+<rect x="40" y="140" width="190" height="62" rx="12" fill="#2B6894"/><text class="t" x="135" y="166">MME</text><text class="s" x="135" y="186">matériau de coque</text>
+<rect x="355" y="140" width="190" height="62" rx="12" fill="#2B6894"/><text class="t" x="450" y="166">MEC</text><text class="s" x="450" y="186">forme, structure, CAO</text>
+<rect x="670" y="140" width="190" height="62" rx="12" fill="#2B6894"/><text class="t" x="765" y="166">ESE</text><text class="s" x="765" y="186">flottaison, stabilité, énergie</text>
+<rect x="200" y="330" width="190" height="62" rx="12" fill="#2B6894"/><text class="t" x="295" y="356">EEE</text><text class="s" x="295" y="376">moteurs, batterie, demi-pont</text>
+<rect x="510" y="330" width="190" height="62" rx="12" fill="#2B6894"/><text class="t" x="605" y="356">MIA</text><text class="s" x="605" y="376">pilote automatique</text>
+<g stroke="#62686F" stroke-width="2" fill="none" marker-end="url(#ar)">
+<path d="M400 72 L170 138"/><path d="M450 72 L450 138"/><path d="M500 72 L730 138"/>
+<path d="M232 171 L352 171"/><path d="M547 160 L668 160"/><path d="M668 185 L547 185"/>
+<path d="M330 328 L420 205"/><path d="M700 205 L360 328"/><path d="M392 361 L508 361"/><path d="M560 328 L470 205"/>
+</g>
+<text class="l" x="292" y="160">propriétés (ρ, E, σ)</text>
+<text class="l" x="607" y="152">géométrie, masses</text>
+<text class="l" x="607" y="203">tirant d'eau, GM</text>
+<text class="l" x="322" y="270">masse batterie</text>
+<text class="l" x="575" y="258">puissance, autonomie</text>
+<text class="l" x="450" y="352">alimentations</text>
+<text class="l" x="545" y="300">place boussole</text>
+<text class="l" x="230" y="110">CdCF</text><text class="l" x="470" y="110">CdCF</text><text class="l" x="660" y="110">CdCF</text>
+<text class="l" x="450" y="440" style="font-weight:bold">Exemple : la batterie 6S (EEE) fixe la masse (ESE, MEC), l'autonomie (ESE) et le budget (MEO).</text>
+</svg>
+<figcaption>Chaque flèche est une donnée transmise d'un domaine à un autre : si elle change, le domaine suivant refait son calcul.</figcaption>
+</figure>
+
+<h3>La démarche : une spirale de conception</h3>
+<p>On ne conçoit pas un bateau en ligne droite. Chaque domaine <b>propose</b>, <b>vérifie</b> (calcul, simulation ou essai) puis <b>transmet</b>. Si une vérification échoue, on revient en arrière : c'est la <b>spirale de conception navale</b>. Ce semestre correspond au premier tour (Baseline 1).</p>
+<div class="chips"><span class="chip">1. Besoin (MEO)</span><span class="chip">2. Matériau (MME)</span><span class="chip">3. Forme et structure (MEC)</span><span class="chip">4. Flottaison et énergie (ESE)</span><span class="chip">5. Propulsion (EEE)</span><span class="chip">6. Pilote (MIA)</span><span class="chip o">↺ on recommence avec les nouvelles valeurs</span></div>
+<div class="tip"><b class="t">Exemple réel de retour en arrière.</b> La batterie a changé plusieurs fois (2S, puis NiMH de 560 g, puis LiPo, puis Li-ion 6S). Avec la NiMH, la maquette aurait pesé 1 650 g et dépassé le tirant d'eau : il a fallu revenir au choix de batterie.</div>
+
+<h3>Passer du vrai bateau à la maquette : l'échelle</h3>
+<table>
+<tr><th>Grandeur</th><th>Règle</th><th>Bateau réel</th><th>Maquette</th></tr>
+<tr><td>Longueur</td><td>÷ λ = 18,3</td><td class="num">10,98 m</td><td class="num">600 mm</td></tr>
+<tr><td>Surface</td><td>÷ λ²</td><td class="num">54,7 m²</td><td class="num">0,163 m²</td></tr>
+<tr><td>Masse, volume</td><td>÷ λ³ = 6 128</td><td class="num">8 520 kg</td><td class="num">1,39 kg</td></tr>
+<tr><td>Vitesse (Froude)</td><td>÷ √λ = 4,28</td><td class="num">10 nœuds = 5,14 m/s</td><td class="num">1,20 m/s</td></tr>
+<tr><td>Puissance</td><td>÷ λ<sup>3,5</sup></td><td colspan="2">pour comparer les puissances de propulsion</td></tr>
+</table>
+
+
+<h3 class="atelier">Atelier – La méthode pour réussir n'importe quel calcul</h3>
+<div class="step"><span class="sn">1</span><div><b>Lister les données, en unités SI</b><br>Mettre tout en m, kg, s, N, Pa, V, A. Exemple : 600 mm → 0,600 m ; 8 520 kg ; λ = 18,3.</div></div>
+<div class="step"><span class="sn">2</span><div><b>Faire un schéma</b><br>Un dessin avec les forces, les cotes ou les blocs évite la moitié des erreurs.</div></div>
+<div class="step"><span class="sn">3</span><div><b>Choisir la loi</b><br>Archimède, PFS, loi d'Ohm, similitude de Froude… et écrire ses hypothèses (eau douce, régime permanent, petits angles).</div></div>
+<div class="step"><span class="sn">4</span><div><b>Calculer en littéral d'abord</b><br>m<sub>maq</sub> = m<sub>réel</sub> / λ³. On remplace par les nombres seulement à la fin.</div></div>
+<div class="step"><span class="sn">5</span><div><b>Application numérique</b><br>8 520 / 18,3³ = 8 520 / 6 128 ≈ 1,39 kg.</div></div>
+<div class="step"><span class="sn">6</span><div><b>Vérifier</b><br>L'unité est-elle la bonne ? L'ordre de grandeur est-il réaliste (une maquette de 60 cm pèse un peu plus d'un kilo : oui) ? Une seconde méthode (logiciel, bateau de référence) donne-t-elle la même chose ?</div></div>
+
+<h3 class="atelier">Atelier – Modéliser, c'est quoi ?</h3>
+<p>Modéliser, c'est remplacer le vrai système par une version simplifiée qu'on sait calculer ou simuler. On suit toujours les mêmes quatre étapes :</p>
+<div class="gl">
+<div><b>1. Délimiter</b><br>Qu'est-ce qui fait partie du système ? (la coque seule, ou la coque + l'eau ?)</div>
+<div><b>2. Simplifier</b><br>Hypothèses : matériau isotrope, eau au repos, moteur sans frottement…</div>
+<div><b>3. Mettre en équations</b><br>ou construire le modèle dans le logiciel (CAO, schéma, script).</div>
+<div><b>4. Valider</b><br>Comparer à un calcul à la main, à une mesure ou au bateau de référence.</div>
+</div>
+<table><tr><th>Logiciel</th><th>Domaine</th><th>Ce qu'on y modélise</th><th>Ce qu'on vérifie</th></tr>
+<tr><td>Granta EduPack</td><td>MME</td><td>Les propriétés des matériaux</td><td>Le classement d'Ashby</td></tr>
+<tr><td>SolidWorks</td><td>MEC, ESE</td><td>La géométrie de la coque et des pièces</td><td>Masses, centre de gravité, contraintes</td></tr>
+<tr><td>MATLAB</td><td>ESE, MIA</td><td>Des équations (stabilité, régulateur)</td><td>GM, gîte, réponse du PID</td></tr>
+<tr><td>LTspice</td><td>EEE</td><td>Le circuit électronique</td><td>Tensions, courants, puissance dissipée</td></tr>
+<tr><td>Proteus + Arduino IDE</td><td>MIA</td><td>Le câblage et le programme</td><td>Le programme fonctionne avant le vrai câblage</td></tr></table>
+
+<h3 class="labh">🎮 Laboratoire : apprendre en pratiquant</h3><div class="labbox"><div class="labt">🧮 Convertisseur réel → maquette</div><div id="lab-echelle"></div></div><div class="labbox"><div class="labt">🧩 Qui fait quoi ? Associez chaque tâche à son domaine</div><div id="lab-domaines"></div></div><h3 class="labh">✍️ Texte à trous</h3><div class="labbox"><div data-trous="ensemble"></div></div><h3 class="labh">🏁 Quiz noté du domaine</h3><div class="labbox"><div data-quiz="ensemble" class="quiz"></div></div>
+<h3>Auto-test</h3>
+<details><summary>Pourquoi λ = 18,3 ?</summary><p>λ = longueur réelle / longueur maquette = 10,98 / 0,600 = 18,3.</p></details>
+<details><summary>Pourquoi la masse est-elle divisée par λ³ et pas par λ ?</summary><p>La masse est proportionnelle au volume, qui a trois dimensions : chacune est divisée par λ, donc le volume par λ × λ × λ.</p></details>
+<details><summary>Citez un lien entre deux domaines.</summary><p>MEC transmet la géométrie et les masses à ESE ; ESE renvoie le tirant d'eau et la stabilité (GM) à MEC.</p></details>
+</section>
+
+<!-- ============================================================ MEO -->
+<section class="sheet" id="meo">
+<h2>Fiche 1 – MEO : comprendre le besoin et piloter le projet</h2>
+<p class="who">Management, entreprise et organisation – Wesley (responsable MEO), Rodrigue</p>
+<p class="lead">Le rôle de MEO : <b>dire ce que le bateau doit faire</b> (analyse fonctionnelle, cahier des charges) et <b>organiser l'équipe</b> pour livrer à temps, dans le budget et avec la qualité attendue.</p>
+
+<h3>1. Exprimer le besoin : la bête à cornes</h3>
+<div class="two">
+<figure><img src="bete.png" alt="Bête à cornes du projet"><figcaption>Bête à cornes : à qui, sur quoi, dans quel but</figcaption></figure>
+<div><p>On répond à trois questions simples :</p>
+<ul class="k"><li><b>À qui rend-il service ?</b> Aux touristes et à l'exploitant (l'Hôtel Serena).</li>
+<li><b>Sur quoi agit-il ?</b> Sur l'eau du Lac Kivu.</li>
+<li><b>Dans quel but ?</b> Proposer des croisières sûres, confortables, silencieuses, sans rejet, avec un cap tenu automatiquement.</li></ul>
+<p>Si on ne peut pas répondre clairement, le besoin n'est pas compris.</p></div>
+</div>
+
+<h3>2. Lister les fonctions : le diagramme pieuvre</h3>
+<div class="two">
+<div><p>On place le produit au centre et les <b>milieux extérieurs</b> autour (passagers, lac, climat, vent, exploitant, énergie, règlement, budget…).</p>
+<ul class="k"><li><b>Fonction principale (FP)</b> : relie <i>deux</i> milieux à travers le produit. FP1 : transporter les passagers sur le lac. FP2 : permettre à l'exploitant de tenir un cap.</li>
+<li><b>Fonction contrainte (FC)</b> : relie le produit à <i>un seul</i> milieu. Exemple : FC1 flotter ; résister au climat ; respecter le budget.</li></ul>
+<div class="trap"><b class="t">Piège :</b> la batterie, le moteur ou le pilote ne sont pas des milieux extérieurs : ce sont des parties du bateau.</div></div>
+<figure><img src="pieuvre.png" alt="Diagramme pieuvre"><figcaption>Diagramme pieuvre : FP en trait plein, FC en pointillés</figcaption></figure>
+</div>
+
+<h3>3. Chiffrer : le cahier des charges fonctionnel (CdCF)</h3>
+<p>Chaque fonction reçoit un <b>critère</b>, un <b>niveau</b> et une <b>flexibilité</b>. Il dit <i>ce que</i> le produit doit faire, jamais <i>comment</i>.</p>
+<table><tr><th>Fonction</th><th>Critère</th><th>Niveau (maquette)</th></tr>
+<tr><td>FC1 – Flotter</td><td>Masse en charge ; tirant d'eau</td><td>≤ 1,39 kg ; ≤ 60 mm</td></tr>
+<tr><td>FP1 – Transporter</td><td>Vitesse ; stabilité ; franc-bord</td><td>1,20 m/s ; GM ≥ 50 mm ; ≥ 33 mm</td></tr>
+<tr><td>FP2 – Tenir un cap</td><td>Précision ; braquage du safran</td><td>± 2° ; ± 35°</td></tr>
+<tr><td>Autonomie</td><td>Durée d'un essai</td><td>≥ 30 min</td></tr></table>
+
+<h3>4. Découper et répartir : PBS, WBS, OBS, RACI</h3>
+<figure><img src="pbs.png" alt="PBS du bateau"><figcaption>PBS : le produit découpé en sous-ensembles (coque, flottabilité, motorisation, pilote, gestion)</figcaption></figure>
+<div class="gl">
+<div><b>PBS</b><br>Que construit-on ? Découpage du produit.</div>
+<div><b>WBS</b><br>Que faut-il faire ? Découpage du travail en lots.</div>
+<div><b>OBS</b><br>Qui le fait ? Organisation de l'équipe.</div>
+<div><b>RACI</b><br>R réalise, A approuve (une seule personne), C consulté, I informé.</div>
+</div>
+
+<h3>5. Planifier : PERT, chemin critique et Gantt</h3>
+<div class="two">
+<div><p>Le <b>PERT</b> montre l'ordre des tâches. Le <b>chemin critique</b> est la suite de tâches sans marge : un jour de retard sur l'une = un jour de retard sur tout le projet.</p>
+<p class="formula">Analyse fonctionnelle (MEC) → Flottabilité (ESE) → CAO de la coque (MEC) → Assemblage (MIA)</p>
+<p>Le <b>Gantt</b> place ces tâches dans le calendrier (S38 à S51, 13 semaines, environ 93 h par étudiant) et sert à suivre l'avancement chaque semaine.</p></div>
+<figure><img src="gantt.png" alt="Diagramme de Gantt"><figcaption>Gantt du projet</figcaption></figure>
+</div>
+
+<h3>6. Contrôler : le triangle qualité-coût-délai et le circuit de validation</h3>
+<figure>
+<svg viewBox="0 0 900 250" role="img" aria-label="Triangle qualité coût délai et circuit de validation">
+<style>.a{font:bold 15px Arial;fill:#333B44;text-anchor:middle}.b{font:13px Arial;fill:#333B44;text-anchor:middle}.w{font:bold 14px Arial;fill:#fff;text-anchor:middle}</style>
+<polygon points="150,25 40,215 260,215" fill="#E5EBEF" stroke="#2B6894" stroke-width="3"/>
+<text class="a" x="150" y="18">Qualité</text><text class="b" x="150" y="122">8 livrables</text><text class="b" x="150" y="140">conformes</text>
+<text class="a" x="40" y="238">Coût</text><text class="b" x="40" y="252">45–60 USD</text>
+<text class="a" x="260" y="238">Délai</text><text class="b" x="260" y="252">13 semaines</text>
+<g>
+<rect x="320" y="90" width="105" height="60" rx="10" fill="#2B6894"/><text class="w" x="372" y="115">1. Dépôt</text><text class="w" x="372" y="134" style="font-weight:normal;font-size:12px">Drive, J-2</text>
+<rect x="436" y="90" width="105" height="60" rx="10" fill="#2B6894"/><text class="w" x="488" y="115">2. Forme</text><text class="w" x="488" y="134" style="font-weight:normal;font-size:12px">contrôle MEO</text>
+<rect x="552" y="90" width="105" height="60" rx="10" fill="#2B6894"/><text class="w" x="604" y="115">3. Revue</text><text class="w" x="604" y="134" style="font-weight:normal;font-size:12px">croisée</text>
+<rect x="668" y="90" width="105" height="60" rx="10" fill="#2B6894"/><text class="w" x="720" y="115">4. Validation</text><text class="w" x="720" y="134" style="font-weight:normal;font-size:12px">chef de projet</text>
+<rect x="784" y="90" width="105" height="60" rx="10" fill="#AE4B19"/><text class="w" x="836" y="115">5. Remise</text><text class="w" x="836" y="134" style="font-weight:normal;font-size:12px">archivage J-0</text>
+</g>
+<text class="b" x="605" y="185">Nomenclature : B1.1_&lt;Domaine&gt;_&lt;Livrable&gt;_v&lt;N&gt;</text>
+<text class="b" x="605" y="205">Décision : validé, validé avec réserves ou refusé</text>
+</svg>
+<figcaption>À gauche, les trois contraintes à équilibrer ; à droite, le chemin d'un livrable avant sa remise.</figcaption>
+</figure>
+
+<h3>Chiffres clés</h3>
+<div class="chips"><span class="chip">7 membres, 5 pôles</span><span class="chip">13 semaines</span><span class="chip">≈ 93 h / étudiant</span><span class="chip">budget 45–60 USD</span><span class="chip">coque ≈ 29 USD</span><span class="chip o">budget à rechiffrer pour la 6S</span></div>
+
+<div class="trap"><b class="t">Piège :</b> le budget apparaît sous plusieurs valeurs (45–52, 62–76, 67 USD). Ce ne sont pas des erreurs : ce sont des scénarios (achats groupés, achats au détail, estimation MEC). Le vrai point faible : les prix ont été relevés pour une batterie 2S.</div>
+
+
+<h3 class="atelier">Atelier – Calculer un chemin critique pas à pas</h3>
+<p><i>Exercice d'entraînement avec des durées simplifiées (en semaines).</i></p>
+<table><tr><th>Tâche</th><th>Durée</th><th>Après</th></tr>
+<tr><td>A – Analyse fonctionnelle</td><td>2</td><td>–</td></tr>
+<tr><td>B – Flottabilité</td><td>2</td><td>A</td></tr>
+<tr><td>C – CAO de la coque</td><td>3</td><td>B</td></tr>
+<tr><td>D – Choix du matériau</td><td>2</td><td>A</td></tr>
+<tr><td>E – Assemblage</td><td>2</td><td>C et D</td></tr></table>
+<div class="step"><span class="sn">1</span><div><b>Dates au plus tôt (on avance)</b><br>Début au plus tôt = la plus grande fin des tâches précédentes. A : 0 → 2 ; B : 2 → 4 ; D : 2 → 4 ; C : 4 → 7 ; E : max(7 ; 4) = 7 → 9. Le projet dure 9 semaines.</div></div>
+<div class="step"><span class="sn">2</span><div><b>Dates au plus tard (on recule depuis la fin)</b><br>Fin au plus tard = le plus petit début au plus tard des tâches suivantes. E : 7 → 9 ; C : 4 → 7 ; D : doit finir avant 7, donc 5 → 7 ; B : 2 → 4 ; A : 0 → 2.</div></div>
+<div class="step"><span class="sn">3</span><div><b>Marge = plus tard − plus tôt</b><br>A, B, C, E : marge 0. D : 5 − 2 = 3 semaines de marge.</div></div>
+<div class="step"><span class="sn">4</span><div><b>Conclusion</b><br>Chemin critique : A → B → C → E. C'est le même type de chaîne que dans notre projet (analyse fonctionnelle → flottabilité → CAO → assemblage).</div></div>
+
+<h3 class="atelier">Atelier – Calculer un budget</h3>
+<span class="formula">Budget = Σ (quantité × prix unitaire) + frais de port + réserve pour imprévus (souvent 10 %)</span>
+<p><i>Exercice :</i> 3 plaques à 6 USD, 1 kit de résine à 9 USD, 4 USD de port. Sous-total = 3 × 6 + 9 + 4 = 31 USD ; réserve 10 % = 3,1 USD ; budget ≈ 34 USD. On compare ensuite au plafond (45–60 USD pour la maquette) et on note l'écart.</p>
+
+<h3 class="atelier">Atelier – Faire un Gantt dans Google Sheets</h3>
+<div class="step"><span class="sn">1</span><div><b>Colonnes</b><br>Tâche | Responsable (RACI) | Début | Durée | Fin = Début + Durée | Avancement (%).</div></div>
+<div class="step"><span class="sn">2</span><div><b>Calendrier</b><br>Une colonne par semaine (S38 à S51). Dans chaque case : =ET(semaine&gt;=Début ; semaine&lt;Fin).</div></div>
+<div class="step"><span class="sn">3</span><div><b>Barres</b><br>Format → Mise en forme conditionnelle : si la case vaut VRAI, la colorer. Les barres apparaissent.</div></div>
+<div class="step"><span class="sn">4</span><div><b>Suivi</b><br>Chaque semaine, mettre à jour l'avancement et colorer en orange les tâches en retard : c'est la « météo du projet ».</div></div>
+
+<h3 class="labh">🎮 Laboratoire : apprendre en pratiquant</h3><div class="labbox"><div class="labt">🃏 FP ou FC ? Triez les fonctions</div><div id="lab-fpfc"></div></div><div class="labbox"><div class="labt">📅 Calculez le chemin critique vous-même</div><div id="lab-pert"></div></div><h3 class="labh">✍️ Texte à trous</h3><div class="labbox"><div data-trous="meo"></div></div><h3 class="labh">🏁 Quiz noté du domaine</h3><div class="labbox"><div data-quiz="meo" class="quiz"></div></div>
+<h3>Auto-test</h3>
+<details><summary>Différence entre FP et FC ?</summary><p>Une FP relie deux milieux extérieurs à travers le produit ; une FC relie le produit à un seul milieu.</p></details>
+<details><summary>Pourquoi déposer les livrables à J-2 ?</summary><p>Pour laisser deux jours au contrôle de forme, à la revue croisée et à la validation avant la date de remise.</p></details>
+<details><summary>Qu'est-ce que le chemin critique ?</summary><p>La suite de tâches sans marge : tout retard sur l'une d'elles retarde la fin du projet.</p></details>
+<details><summary>Que veut dire SMART ?</summary><p>Spécifique, Mesurable, Atteignable, Réaliste, Temporel. Exemple : masse ≤ 1,39 kg (mesurable), livraison S51 (temporel).</p></details>
+</section>
+
+<!-- ============================================================ MME -->
+<section class="sheet" id="mme">
+<h2>Fiche 2 – MME : choisir le matériau de la coque</h2>
+<p class="who">Matériaux – Rodrigue</p>
+<p class="lead">Le bon matériau est <b>léger, rigide et résistant</b>, et il <b>supporte le Lac Kivu</b>. Résultat : <b>verre E / époxy</b> pour le vrai bateau, <b>contreplaqué marin okoumé</b> pour la maquette.</p>
+
+<h3>1. Ce que le lac impose</h3>
+<div class="gl">
+<div><b>Eau douce</b><br>998 kg/m³ : le bateau s'enfonce un peu plus qu'en mer (+2,7 %).</div>
+<div><b>Eau chaude</b><br>24,7 °C en surface : accélère le vieillissement.</div>
+<div><b>Eau alcaline</b><br>pH 8,86 à 8,91 : attaque l'aluminium et le polyester.</div>
+<div><b>UV extrêmes</b><br>Indice 12 à 16, à 1 463 m d'altitude : il faut un gelcoat anti-UV.</div>
+<div><b>Pilote magnétique</b><br>La boussole BMM150 exige des matériaux amagnétiques.</div>
+</div>
+
+<h3>2. La méthode d'Ashby, pas à pas</h3>
+<ul class="k">
+<li><b>Étape 1, filtrer</b> : on élimine tout ce qui viole une contrainte stricte (trop dense, sensible à l'eau alcaline, aux UV, à l'osmose, magnétique). Plafond de densité : 1 800 kg/m³, tolérance +10 %, soit 1 980 kg/m³.</li>
+<li><b>Étape 2, classer</b> : on compare les survivants avec des <b>indices de performance</b> qui mesurent « combien de performance par kilo ».</li>
+<li><b>Étape 3, vérifier</b> dans Granta EduPack et sur les fiches des fabricants.</li>
+</ul>
+<figure>
+<svg viewBox="0 0 900 330" role="img" aria-label="Diagramme d'Ashby simplifié">
+<style>.ax{font:13px Arial;fill:#333B44}.lb{font:bold 13px Arial}.sm{font:12px Arial;fill:#62686F}</style>
+<line x1="80" y1="290" x2="560" y2="290" stroke="#333B44" stroke-width="2"/><line x1="80" y1="290" x2="80" y2="20" stroke="#333B44" stroke-width="2"/>
+<text class="ax" x="320" y="318" text-anchor="middle">Masse volumique ρ (échelle log)</text>
+<text class="ax" x="30" y="160" transform="rotate(-90 30 160)" text-anchor="middle">Module E (échelle log)</text>
+<line x1="380" y1="290" x2="380" y2="20" stroke="#AE4B19" stroke-width="2" stroke-dasharray="6 5"/><text class="lb" x="386" y="34" fill="#AE4B19">ρ = 1 800 kg/m³</text>
+<line x1="120" y1="290" x2="540" y2="40" stroke="#2B6894" stroke-width="2"/><text class="lb" x="470" y="70" fill="#2B6894">pente 1 : E/ρ</text>
+<line x1="180" y1="290" x2="290" y2="30" stroke="#2E7D50" stroke-width="2"/><text class="lb" x="296" y="48" fill="#2E7D50">pente 3 : E<tspan baseline-shift="super" font-size="10">1/3</tspan>/ρ</text>
+<ellipse cx="400" cy="110" rx="34" ry="16" fill="#2B6894" opacity=".85"/><text class="lb" x="400" y="146" text-anchor="middle" fill="#2B6894">verre/époxy</text>
+<ellipse cx="510" cy="85" rx="26" ry="12" fill="#62686F" opacity=".8"/><text class="lb" x="510" y="118" text-anchor="middle" fill="#62686F">alu 5083</text>
+<ellipse cx="190" cy="185" rx="28" ry="14" fill="#AE4B19" opacity=".8"/><text class="lb" x="190" y="218" text-anchor="middle" fill="#AE4B19">okoumé</text>
+<ellipse cx="300" cy="262" rx="26" ry="10" fill="#9AA3AB"/><text class="lb" x="300" y="250" text-anchor="middle" fill="#62686F">PE-HD</text>
+<text class="sm" x="600" y="60">Lecture :</text>
+<text class="sm" x="600" y="84">• au-dessus d'une droite guide =</text>
+<text class="sm" x="612" y="102">meilleur à masse égale ;</text>
+<text class="sm" x="600" y="126">• à droite de la ligne orange =</text>
+<text class="sm" x="612" y="144">trop dense (éliminé) ;</text>
+<text class="sm" x="600" y="168">• le verre/époxy est juste à la</text>
+<text class="sm" x="612" y="186">limite (1 857 kg/m³) d'où la</text>
+<text class="sm" x="612" y="204">tolérance de +10 %.</text>
+</svg>
+<figcaption>Schéma simplifié pour comprendre la lecture. Le vrai diagramme Granta est ci-dessous.</figcaption>
+</figure>
+<figure><img src="ashby.png" alt="Diagramme d'Ashby Granta"><figcaption>Diagramme d'Ashby réel (Granta EduPack)</figcaption></figure>
+
+<h3>3. Les indices, et pourquoi E<sup>1/3</sup>/ρ pour un bordé</h3>
+<span class="formula">M₁ = E / ρ <span class="n">tirant ou poutre en traction (rigidité)</span></span>
+<span class="formula">M₂ = E<sup>1/3</sup> / ρ <span class="n">plaque en flexion : le bordé de la coque</span></span>
+<span class="formula">M₃ = σy / ρ <span class="n">résistance par kilo</span></span>
+<p><b>Démonstration courte :</b> la rigidité d'une plaque varie comme E·e³ et sa masse comme ρ·e. À rigidité fixée, e ∝ E<sup>−1/3</sup>, donc la masse ∝ ρ/E<sup>1/3</sup>. Pour avoir la plaque la plus légère, on maximise E<sup>1/3</sup>/ρ. Sur le diagramme log-log, cet indice est une droite de pente 3.</p>
+
+<h3>4. Le choix et ses raisons</h3>
+<table><tr><th>Matériau</th><th>Verdict</th><th>Pourquoi</th></tr>
+<tr><td><b>Verre E / époxy</b></td><td>Retenu (réel)</td><td>Meilleure résistance spécifique (M₃ = 236,9 kN·m/kg dans Granta), pas d'osmose, bon au feu ; ρ 1 857, E 26,4 GPa, σy 375 MPa.</td></tr>
+<tr><td>Verre / polyester</td><td>Écarté</td><td>Risque d'hydrolyse et d'osmose dans une eau chaude et alcaline ; M₃ = 199,3.</td></tr>
+<tr><td>Aluminium 5083</td><td>Éliminé</td><td>Trop dense (2 660 kg/m³), corrosion en eau alcaline, environ 2 fois plus de CO₂ pour la même coque.</td></tr>
+<tr><td><b>Okoumé</b></td><td>Retenu (maquette)</td><td>Léger (500 kg/m³), amagnétique, se découpe au laser, peu cher ; trop peu résistant pour 11 m.</td></tr>
+<tr><td>PE-HD, ASA</td><td>Écartés</td><td>Trop souples et pas assez résistants.</td></tr></table>
+<p><b>Fabrication réelle :</b> infusion sous vide (70 à 78 % de fibres contre 35 à 50 % au contact), puis gelcoat anti-UV.</p>
+
+<div class="trap"><b class="t">Piège :</b> « Un matériau plus dense que l'eau peut-il flotter ? » Oui : c'est la coque creuse remplie d'air qui flotte. La limite de 1 800 kg/m³ sert à gagner de la charge utile, pas à flotter.</div>
+<div class="trap"><b class="t">Piège :</b> « Votre époxy dépasse 1 800 kg/m³. » Réponse : tolérance de +10 % justifiée par Granta, effet chiffré à +110 kg, soit 1,3 % du déplacement ; à faire valider par l'enseignant.</div>
+
+
+<h3 class="atelier">Atelier – Calculer les indices pas à pas (exemple de l'okoumé)</h3>
+<div class="step"><span class="sn">1</span><div><b>Lire la fiche technique</b><br>Contreplaqué Joubert BS 1088 : ρ = 500 kg/m³ = 0,500 Mg/m³ ; E = 9,50 GPa ; σy = 48,0 MPa.</div></div>
+<div class="step"><span class="sn">2</span><div><b>M₁ = E / ρ</b><br>9,50 / 0,500 = 19,0 GPa/(Mg/m³)</div></div>
+<div class="step"><span class="sn">3</span><div><b>M₂ = E<sup>1/3</sup> / ρ</b><br>9,50<sup>1/3</sup> = 2,118 ; 2,118 / 0,500 ≈ 4,24</div></div>
+<div class="step"><span class="sn">4</span><div><b>M₃ = σy / ρ</b><br>48,0 / 0,500 = 96,0 MPa/(Mg/m³), soit 96,0 kN·m/kg</div></div>
+<div class="step"><span class="sn">5</span><div><b>Comparer</b><br>On fait de même pour chaque candidat et on compare. Attention : un très bon indice ne suffit pas si la valeur brute est trop faible (c'est le cas de l'okoumé pour un bateau de 11 m).</div></div>
+<p><b>Comparer à masse égale :</b> pour une plaque de 1 m² pesant 18,57 kg, e = 18,57 / ρ. Époxy : 18,57 / 1 857 = 10 mm ; aluminium : 18,57 / 2 660 ≈ 6,98 mm.</p>
+
+<h3 class="atelier">Atelier – Faire le tableau d'indices avec Python</h3>
+<pre class="code"><span class="lang">Python</span><code># Indices de performance (valeurs fabricants ; ρ en Mg/m³, E en GPa, σy en MPa)
+materiaux = {
+    &quot;Okoume&quot;:      (0.500, 9.50, 48.0),
+    &quot;Epoxy/verre&quot;: (1.700, 21.0, 275.0),
+}
+for nom, (rho, E, sy) in materiaux.items():
+    M1 = E / rho
+    M2 = E ** (1/3) / rho
+    M3 = sy / rho
+    print(f&quot;{nom:12s}  M1={M1:6.2f}  M2={M2:5.2f}  M3={M3:6.1f}&quot;)</code></pre>
+<p>Ajoutez une ligne par matériau (aluminium, polyester, PE-HD…) puis triez la liste : c'est exactement le classement d'Ashby, en chiffres.</p>
+
+<h3 class="atelier">Atelier – Utiliser Granta EduPack (méthode)</h3>
+<div class="step"><span class="sn">1</span><div><b>Base de données</b><br>Ouvrir EduPack au niveau 3, base « Materials ».</div></div>
+<div class="step"><span class="sn">2</span><div><b>Graphique</b><br>Créer un graphique : axe X = masse volumique, axe Y = module de Young (échelles logarithmiques).</div></div>
+<div class="step"><span class="sn">3</span><div><b>Limites</b><br>Ajouter une étape « Limite » : masse volumique maximale 1 980 kg/m³, résistance à l'eau douce et aux UV « bonne » au minimum.</div></div>
+<div class="step"><span class="sn">4</span><div><b>Droite de sélection</b><br>Tracer une droite de pente 3 (indice E<sup>1/3</sup>/ρ) et la monter jusqu'à ne garder que quelques matériaux au-dessus.</div></div>
+<div class="step"><span class="sn">5</span><div><b>Vérifier</b><br>Ouvrir la fiche de chaque survivant, relever les intervalles de valeurs et les comparer aux fiches des fabricants (écarts en %).</div></div>
+
+<h3 class="labh">🎮 Laboratoire : apprendre en pratiquant</h3><div class="labbox"><div class="labt">🔬 Jeu d'Ashby : filtrez les matériaux</div><div id="lab-ashby"></div></div><h3 class="labh">✍️ Texte à trous</h3><div class="labbox"><div data-trous="mme"></div></div><h3 class="labh">📈 Simulation MATLAB</h3><div class="labbox"><div class="labt">Tracer le diagramme d'Ashby</div><p class="note">Copiez le script, collez-le dans MATLAB (fichier .m ou fenêtre de commande) et lancez-le : aucune boîte à outils n'est nécessaire. La courbe ci-dessous est calculée par la même méthode, directement dans la page : bougez les curseurs, puis changez les mêmes valeurs dans le script pour vérifier que MATLAB donne le même résultat.</p><div id="ml-mme"></div></div><h3 class="labh">🏁 Quiz noté du domaine</h3><div class="labbox"><div data-quiz="mme" class="quiz"></div></div>
+<h3>Auto-test</h3>
+<details><summary>Pourquoi pas l'aluminium ?</summary><p>Trop dense, et sa couche protectrice d'alumine n'est stable qu'en milieu proche du neutre : l'eau alcaline du lac le corrode.</p></details>
+<details><summary>Pourquoi un matériau amagnétique ?</summary><p>Pour ne pas fausser la boussole BMM150 du pilote automatique.</p></details>
+<details><summary>Quel indice pour un panneau en flexion ?</summary><p>E<sup>1/3</sup>/ρ pour la rigidité (droite de pente 3) ; pour la résistance d'un panneau, σy<sup>1/2</sup>/ρ.</p></details>
+</section>
+
+<!-- ============================================================ MEC -->
+<section class="sheet" id="mec">
+<h2>Fiche 3 – MEC : dessiner et dimensionner la coque</h2>
+<p class="who">Conception mécanique – Messie (chef de projet), Rodrigue</p>
+<p class="lead">MEC choisit la <b>forme</b> de la coque, calcule les <b>épaisseurs</b> et les <b>renforts</b>, vérifie tout par <b>simulation</b> SolidWorks et prépare la <b>fabrication</b> de la maquette.</p>
+
+<h3>1. Le vocabulaire naval sur un schéma</h3>
+<figure>
+<svg viewBox="0 0 900 330" role="img" aria-label="Coupe transversale annotée d'une coque en V">
+<style>.v{font:13.5px Arial;fill:#333B44}.vb{font:bold 13.5px Arial;fill:#2B6894}</style>
+<rect x="0" y="170" width="560" height="160" fill="#B9CDDC"/>
+<line x1="0" y1="170" x2="560" y2="170" stroke="#2B6894" stroke-width="2"/>
+<polygon points="110,70 450,70 430,170 400,215 280,250 160,215 130,170" fill="#D6BE96" stroke="#333B44" stroke-width="2.5"/>
+<polygon points="280,250 268,290 292,290" fill="#8C6B45" stroke="#333B44" stroke-width="2"/>
+<circle cx="160" cy="215" r="5" fill="#AE4B19"/><circle cx="400" cy="215" r="5" fill="#AE4B19"/>
+<line x1="110" y1="45" x2="450" y2="45" stroke="#333B44" marker-start="url(#ar)" marker-end="url(#ar)"/><text class="vb" x="280" y="38" text-anchor="middle">Maître-bau B (largeur maximale)</text>
+<line x1="490" y1="70" x2="490" y2="168" stroke="#333B44" marker-start="url(#ar)" marker-end="url(#ar)"/><text class="vb" x="500" y="125">Franc-bord</text>
+<line x1="520" y1="172" x2="520" y2="288" stroke="#333B44" marker-start="url(#ar)" marker-end="url(#ar)"/><text class="vb" x="530" y="240">Tirant d'eau T</text>
+<text class="v" x="12" y="164">Flottaison</text>
+<text class="v" x="60" y="232">Bouchain vif</text><line x1="140" y1="228" x2="155" y2="218" stroke="#333B44"/>
+<text class="v" x="300" y="310">Talon de quille</text>
+<text class="v" x="20" y="88">Pont / liston</text>
+<text class="v" x="610" y="60" style="font-weight:bold">Le long du bateau</text>
+<text class="v" x="610" y="86">LOA : longueur hors tout</text>
+<text class="v" x="610" y="108">LWL : longueur à la flottaison</text>
+<text class="v" x="610" y="130">Étrave : l'avant ; tableau : l'arrière</text>
+<text class="v" x="610" y="152">Gîte : inclinaison sur le côté</text>
+<text class="v" x="610" y="174">Assiette : inclinaison avant/arrière</text>
+<text class="v" x="610" y="208" style="font-weight:bold">Les renforts</text>
+<text class="v" x="610" y="232">Lisses : longitudinales</text>
+<text class="v" x="610" y="254">Varangues : transversales au fond</text>
+<text class="v" x="610" y="276">Carlingues : longitudinales fortes</text>
+<text class="v" x="610" y="298">Membrures, barrots : côtés, pont</text>
+</svg>
+<figcaption>Coupe transversale d'une carène en V à bouchain vif, comme celle du Swift Trawler 34.</figcaption>
+</figure>
+
+<h3>2. Choisir la forme parmi cinq concepts</h3>
+<figure><img src="concepts.png" alt="Cinq concepts de carène"><figcaption>A V à bouchain vif, B fond plat, C ronde, D V profond, E catamaran</figcaption></figure>
+<table><tr><th>Concept</th><th>Défaut principal</th></tr>
+<tr><td>Fond plat</td><td>Tape dans les vagues.</td></tr>
+<tr><td>Carène ronde</td><td>Roule et se fabrique mal en contreplaqué.</td></tr>
+<tr><td>V profond</td><td>S'enfonce trop (1,15 m).</td></tr>
+<tr><td>Catamaran</td><td>Beaucoup plus de surface à fabriquer (85 m² de bordé).</td></tr>
+<tr><td><b>V à bouchain vif</b></td><td><b>Retenu</b> : 4,33 (réel) et 4,48 (maquette) ; c'est la forme du bateau de référence, donc nos calculs sont vérifiables.</td></tr></table>
+
+<h3>3. Calculer l'épaisseur du fond</h3>
+<p>L'eau pousse sur le fond. Plus on est profond et rapide, plus la pression est forte. Chaque panneau entre deux renforts travaille comme une petite plaque.</p>
+<span class="formula">P = ρ · g · T <span class="n">pression hydrostatique</span></span>
+<span class="formula">e<sub>min</sub> = k · b · √(P / σ<sub>adm</sub>) <span class="n">k = 0,707 ; b = écart entre renforts</span></span>
+<span class="formula">σ<sub>adm</sub> = σ<sub>rupture la plus faible</sub> / s, avec s ≥ 3 <span class="n">230/3 = 76,7 MPa (époxy) ; 27/3 = 9 MPa (okoumé)</span></span>
+<table><tr><th></th><th>Bateau réel</th><th>Maquette</th></tr>
+<tr><td>Pression</td><td>10,8 kPa à l'arrêt, 33,8 kPa à 10 nœuds, 84,5 kPa à 22 nœuds</td><td>0,59 kPa</td></tr>
+<tr><td>e<sub>min</sub> calculée</td><td>0,707 × 400 × √(0,0845/76,7) ≈ 9,4 mm</td><td>≈ 0,57 mm</td></tr>
+<tr><td>Épaisseur retenue</td><td><b>10 mm</b> (s = 3,4)</td><td><b>2 mm</b> (tenue au doigt, pliage, masse)</td></tr></table>
+<div class="trap"><b class="t">Piège :</b> l'épaisseur de la maquette ne suit pas l'échelle : 10 / 18,3 = 0,55 mm serait impossible à fabriquer.</div>
+
+<h3>4. Vérifier par simulation (SolidWorks)</h3>
+<figure><img src="vonmises.png" alt="Simulations de contrainte de Von Mises"><figcaption>Contraintes de Von Mises : panneau de fond (à gauche) et bout de lisse (à droite)</figcaption></figure>
+<ul class="k"><li><b>Bout des renforts du réel</b> : 116 MPa (s = 2,0), trop. Solution : une deuxième peau collée au bout ; s passe à 3,8.</li>
+<li><b>Choc avant de la maquette</b> : 30,9 MPa sur l'étrave, plus que le bois (27 MPa). Solution : un bloc d'étrave de 18 g ; la contrainte tombe à 6,2 MPa (s = 4,4).</li>
+<li><b>Ouverture du tableau</b> : l'eau entrait dès 11° de gîte ; fermée, l'angle passe à 21,9° (réel) et 22,4° (maquette), au-delà des 20° exigés.</li>
+<li>23 simulations au total ; masse calcul / CAO à 5 % près.</li></ul>
+
+<h3>5. De la CAO à la maquette</h3>
+<div class="two">
+<figure><img src="montage.gif" alt="Animation de montage de la maquette"><figcaption>Montage de la maquette pièce par pièce</figcaption></figure>
+<figure><img src="cao_maq.png" alt="CAO de la maquette"><figcaption>CAO de la maquette : bordé, 6 couples, 2 carlingues</figcaption></figure>
+</div>
+<div class="two">
+<div><p><b>Fabrication au FabLab :</b> panneaux mis à plat depuis la CAO, découpés au laser dans du contreplaqué de 2 mm et 3 mm. La table fait 400 × 400 mm et la coque 545 mm : les grands panneaux sont en deux morceaux collés en biseau sur 16 mm. Époxy sur toutes les faces, puis pont collé avec une trappe de 180 × 90 mm.</p>
+<p><b>Règle d'aménagement :</b> objets lourds au fond (G bas = plus stable) et près du milieu (assiette nulle).</p></div>
+<figure><img src="decoupe.png" alt="Plans de découpe laser"><figcaption>Plans de découpe laser sur plaques de 400 × 400 mm</figcaption></figure>
+</div>
+
+
+<h3 class="atelier">Atelier – Le calcul de l'épaisseur, en détaillant chaque étape</h3>
+<div class="step"><span class="sn">1</span><div><b>Unités cohérentes</b><br>On travaille en N, mm et MPa (1 MPa = 1 N/mm²). P = 84,5 kPa = 0,0845 MPa ; σadm = 76,7 MPa ; b = 400 mm ; k = 0,707.</div></div>
+<div class="step"><span class="sn">2</span><div><b>Rapport</b><br>P / σadm = 0,0845 / 76,7 = 0,001 102</div></div>
+<div class="step"><span class="sn">3</span><div><b>Racine</b><br>√0,001 102 = 0,033 19</div></div>
+<div class="step"><span class="sn">4</span><div><b>Multiplier</b><br>e<sub>min</sub> = 0,707 × 400 × 0,033 19 ≈ 9,39 mm</div></div>
+<div class="step"><span class="sn">5</span><div><b>Arrondir à la valeur supérieure et recalculer s</b><br>On prend 10 mm. Comme e ∝ √(1/σadm), s réel = 3 × (10 / 9,39)² ≈ 3,4.</div></div>
+
+<h3 class="atelier">Atelier – Dimensionner une varangue (poutre)</h3>
+<div class="step"><span class="sn">1</span><div><b>Charge linéique</b><br>q = P × écart = 0,0845 N/mm² × 900 mm ≈ 76 N/mm</div></div>
+<div class="step"><span class="sn">2</span><div><b>Moment maximal (poutre encastrée aux deux bouts)</b><br>M = q · l² / 12 = 76 × 1 100² / 12 ≈ 7,66 × 10⁶ N·mm = 7,66 kN·m</div></div>
+<div class="step"><span class="sn">3</span><div><b>Module de section minimal</b><br>W = M / σadm = 7,66 × 10⁶ / 76,7 ≈ 99 900 mm³ ≈ 100 cm³</div></div>
+<div class="step"><span class="sn">4</span><div><b>Choisir la section</b><br>Oméga 120 × 80 × 7 mm : W = 125 cm³, donc s = 3 × 125 / 100 ≈ 3,8.</div></div>
+<p><b>PFS de la coque soulevée par ses deux bouts :</b> poutre sur deux appuis chargée uniformément, M = m·g·L / 8 = 8 520 × 9,81 × 9,98 / 8 ≈ 104 kN·m.</p>
+
+<h3 class="atelier">Atelier – Modéliser une coque dans SolidWorks</h3>
+<div class="step"><span class="sn">1</span><div><b>Plan de formes</b><br>Importer le plan de formes du bateau de référence (vue de côté, vue de dessus, couples) et le mettre à l'échelle.</div></div>
+<div class="step"><span class="sn">2</span><div><b>Couples</b><br>Créer des plans décalés le long de la coque et dessiner une esquisse de couple sur chacun (forme en V avec bouchain).</div></div>
+<div class="step"><span class="sn">3</span><div><b>Courbes guides</b><br>Dessiner la quille, le bouchain et le liston comme courbes 3D qui passent par tous les couples.</div></div>
+<div class="step"><span class="sn">4</span><div><b>Volume</b><br>Bossage lissé (ou surface lissée) à travers les couples, guidé par les courbes. Puis fonction Coque (Shell) : épaisseur 2 mm vers l'intérieur.</div></div>
+<div class="step"><span class="sn">5</span><div><b>Renforts et pièces</b><br>Couples, carlingues, bloc d'étrave : une pièce par fichier, puis un assemblage.</div></div>
+<div class="step"><span class="sn">6</span><div><b>Contrôler</b><br>Outils → Évaluer → Propriétés de masse : masse et centre de gravité, à comparer au calcul à la main (écart visé &lt; 5 %).</div></div>
+<div class="step"><span class="sn">7</span><div><b>Mise à plat pour la découpe</b><br>Surface aplatie (ou tôlerie) sur chaque panneau, export DXF vers LightBurn, placement sur des plaques de 400 × 400 mm.</div></div>
+
+<h3 class="atelier">Atelier – Faire une simulation de contraintes</h3>
+<div class="step"><span class="sn">1</span><div><b>Nouvelle étude</b><br>Simulation → Nouvelle étude → Statique.</div></div>
+<div class="step"><span class="sn">2</span><div><b>Matériau</b><br>Appliquer le matériau avec les bonnes valeurs (E, ν, σ). Si le matériau n'existe pas, créer un matériau personnalisé.</div></div>
+<div class="step"><span class="sn">3</span><div><b>Fixations</b><br>Bloquer les bords du panneau là où sont les renforts (géométrie fixe).</div></div>
+<div class="step"><span class="sn">4</span><div><b>Chargement</b><br>Pression normale à la face, par exemple 84,5 kPa sur le fond.</div></div>
+<div class="step"><span class="sn">5</span><div><b>Maillage</b><br>Mailler, lancer, afficher la contrainte de Von Mises et le coefficient de sécurité.</div></div>
+<div class="step"><span class="sn">6</span><div><b>Vérifier la convergence</b><br>Affiner le maillage aux endroits critiques : si la contrainte change beaucoup, le premier résultat n'était pas fiable (c'est ce qui a montré le pic au bout des lisses).</div></div>
+<div class="step"><span class="sn">7</span><div><b>Comparer au calcul à la main</b><br>Un écart de 10 % est acceptable ; un écart énorme signale une erreur d'unité ou de condition aux limites.</div></div>
+
+<h3 class="labh">🎮 Laboratoire : apprendre en pratiquant</h3><div class="labbox"><div class="labt">📐 Calculateur d'épaisseur du fond</div><div id="lab-emin"></div></div><div class="labbox"><div class="labt">🗂️ Cartes de vocabulaire naval</div><div id="lab-vocab"></div></div><h3 class="labh">✍️ Texte à trous</h3><div class="labbox"><div data-trous="mec"></div></div><h3 class="labh">📈 Simulation MATLAB</h3><div class="labbox"><div class="labt">Moment fléchissant dans une varangue</div><p class="note">Copiez le script, collez-le dans MATLAB (fichier .m ou fenêtre de commande) et lancez-le : aucune boîte à outils n'est nécessaire. La courbe ci-dessous est calculée par la même méthode, directement dans la page : bougez les curseurs, puis changez les mêmes valeurs dans le script pour vérifier que MATLAB donne le même résultat.</p><div id="ml-mec"></div></div><h3 class="labh">🏁 Quiz noté du domaine</h3><div class="labbox"><div data-quiz="mec" class="quiz"></div></div>
+<h3>Auto-test</h3>
+<details><summary>Pourquoi un coefficient de sécurité de 3 ?</summary><p>Pour couvrir les incertitudes : vraies propriétés du matériau, qualité des collages, vieillissement dans l'eau, charges imprévues.</p></details>
+<details><summary>Que fait une varangue ?</summary><p>C'est un renfort transversal au fond : il réduit la portée des panneaux, donc leur flexion.</p></details>
+<details><summary>Calculez la pression sous la maquette.</summary><p>P = 998 × 9,81 × 0,060 ≈ 587 Pa ≈ 0,59 kPa.</p></details>
+</section>
+
+<!-- ============================================================ ESE -->
+<section class="sheet" id="ese">
+<h2>Fiche 4 – ESE : flotter, rester stable, avoir assez d'énergie</h2>
+<p class="who">Énergie et systèmes embarqués – Joyce</p>
+<p class="lead">ESE répond à trois questions : <b>le bateau flotte-t-il à la bonne hauteur ?</b> (Archimède) <b>Se redresse-t-il ?</b> (GM) <b>Combien d'énergie pour avancer et pendant combien de temps ?</b> (traînée, Sankey, autonomie)</p>
+
+<h3>1. Flotter : Archimède</h3>
+<div class="two">
+<figure><img src="archimede.gif" alt="Animation du principe d'Archimède"><figcaption>Plus on charge, plus la coque s'enfonce, jusqu'à l'équilibre</figcaption></figure>
+<div><span class="formula">m · g = ρ<sub>eau</sub> · g · V<sub>immergé</sub></span>
+<p>Pour la maquette : V = 1,387 / 998 ≈ <b>1,39 L</b> d'eau déplacée.</p>
+<p>Résultat : masse <b>1 387 g</b> (limite 1,39 kg), tirant d'eau <b>57 mm</b> (limite 60 mm), franc-bord <b>36 mm</b> (minimum 33 mm).</p>
+<p>Le centre de gravité se calcule comme un barycentre :</p>
+<span class="formula">x<sub>G</sub> = Σ(m<sub>i</sub> · x<sub>i</sub>) / Σm<sub>i</sub> = 218,7 mm de l'arrière</span>
+<span class="formula">KG = Σ(m<sub>i</sub> · z<sub>i</sub>) / Σm<sub>i</sub> = 67,8 mm</span></div>
+</div>
+
+<h3>2. Rester stable : G, B, M et la hauteur métacentrique</h3>
+<div class="two">
+<figure>
+<svg viewBox="0 0 420 330" role="img" aria-label="Points K, B, G, M sur une coque inclinée">
+<style>.p{font:bold 16px Arial}.q{font:13px Arial;fill:#333B44}</style>
+<rect x="0" y="170" width="420" height="160" fill="#B9CDDC"/>
+<g transform="rotate(-12 210 180)">
+<polygon points="90,110 330,110 310,190 210,240 110,190" fill="#D6BE96" stroke="#333B44" stroke-width="2.5"/>
+<line x1="210" y1="60" x2="210" y2="245" stroke="#62686F" stroke-dasharray="5 4"/>
+<circle cx="210" cy="240" r="5" fill="#333B44"/><text class="p" x="190" y="262" fill="#333B44">K</text>
+<circle cx="210" cy="160" r="7" fill="#333B44"/><text class="p" x="222" y="158" fill="#333B44">G</text>
+<circle cx="210" cy="80" r="6" fill="#2E7D50"/><text class="p" x="222" y="78" fill="#2E7D50">M</text>
+</g>
+<circle cx="240" cy="205" r="7" fill="#2B6894"/><text class="p" x="252" y="212" fill="#2B6894">B</text>
+<line x1="240" y1="205" x2="240" y2="105" stroke="#2B6894" stroke-width="3"/><polygon points="234,112 240,98 246,112" fill="#2B6894"/>
+<text class="q" x="250" y="125" fill="#2B6894">poussée</text>
+<line x1="208" y1="142" x2="208" y2="240" stroke="#AE4B19" stroke-width="3"/><polygon points="202,232 208,246 214,232" fill="#AE4B19"/>
+<text class="q" x="140" y="235" fill="#AE4B19">poids</text>
+<text class="q" x="10" y="20">Le bateau penche : B se déplace du côté</text>
+<text class="q" x="10" y="38">enfoncé. Poids et poussée forment un</text>
+<text class="q" x="10" y="56">couple qui le redresse si M est au-dessus de G.</text>
+</svg>
+<figcaption>K quille, B centre de carène, G centre de gravité, M métacentre</figcaption>
+</figure>
+<figure><img src="stabilite.gif" alt="Animation de stabilité"><figcaption>Le couple de redressement ramène la coque droite</figcaption></figure>
+</div>
+<span class="formula">GM = KB + BM − KG, avec BM = I<sub>T</sub> / ∇ <span class="n">I<sub>T</sub> : inertie de la flottaison ; ∇ : volume immergé</span></span>
+<span class="formula">GM = 190,2 − 67,8 = <b>122,4 mm</b> <span class="n">minimum demandé : 50 mm</span></span>
+<p><b>Gîte sous un vent de 4 m/s :</b> force F = ½ ρ<sub>air</sub> C<sub>x</sub> S v² ≈ 0,71 N ; moment 0,0827 N·m ; il est équilibré par m·g·GM·sin α, donc <b>α ≈ 2,8°</b> (limite 10°). Assiette : 0,1°.</p>
+<div class="tip"><b class="t">Image mentale :</b> GM, c'est la « longueur du bras » qui redresse le bateau. Objets lourds en bas = G descend = GM plus grand = bateau plus stable.</div>
+
+<h3>3. Avancer : Froude et la traînée</h3>
+<span class="formula">Fr = V / √(g · L) = 5,14 / √(9,81 × 9,02) ≈ 0,55 <span class="n">identique sur la maquette à 1,20 m/s</span></span>
+<p>Garder le même nombre de Froude, c'est garder les mêmes vagues autour de la coque. La traînée totale se sépare en deux :</p>
+<ul class="k"><li><b>Frottement</b> (ligne ITTC 1957) : C<sub>F</sub> = 0,075 / (log₁₀Re − 2)² ≈ 0,0053, d'où R<sub>F</sub> ≈ 0,33 N.</li>
+<li><b>Vagues</b> : le reste, environ 71 % à Fr 0,55.</li></ul>
+<table><tr><th></th><th>Traînée</th><th>Puissance utile P = R · v</th></tr>
+<tr><td>Cas A (normal)</td><td class="num">1,13 N</td><td class="num">1,36 W</td></tr>
+<tr><td>Cas B (sévère, essai réel ramené à l'échelle)</td><td class="num">1,53 N</td><td class="num">1,84 W</td></tr></table>
+
+<h3>4. Suivre l'énergie : chaîne et diagramme de Sankey</h3>
+<figure><img src="chaine.png" alt="Chaîne de conversion d'énergie"><figcaption>Chaîne de conversion : batterie → demi-pont → moteur → arbre → hélice → eau</figcaption></figure>
+<figure><img src="sankey.png" alt="Diagramme de Sankey"><figcaption>Sankey d'un essai de 30 min : sur 5,12 Wh prélevés, 0,68 Wh de travail utile (13,3 %)</figcaption></figure>
+<span class="formula">η<sub>propulsion</sub> = 0,78 × 0,50 × 0,95 × 0,49 ≈ 18 % <span class="n">demi-pont × moteur × arbre × hélice</span></span>
+
+<h3>5. Tenir 30 minutes : l'autonomie</h3>
+<span class="formula">E = U · Q · DoD · η = 11,1 × 2,5 × 0,80 × 0,90 ≈ 20 Wh</span>
+<span class="formula">t = E / P = 20 / 10,25 ≈ 1 h 57 (cas A) ; 20 / 11,9 ≈ 1 h 41 (cas B)</span>
+<span class="formula">C<sub>min</sub> = I · t / (DoD · η) = 1,07 × 0,5 / 0,72 ≈ 0,74 Ah → marge × 3,4</span>
+
+<div class="trap"><b class="t">Piège :</b> « Votre maquette représente-t-elle la stabilité du vrai bateau ? » Non : son G est trop bas (66 mm au lieu de 88 mm à l'échelle), elle est plus stable que le vrai. Pour un essai fidèle, il faudrait remonter G d'environ 22 mm.</div>
+
+
+<h3 class="atelier">Atelier – Calculer un centre de gravité</h3>
+<p><i>Exercice avec trois masses (valeurs simplifiées) ; x depuis l'arrière, z depuis le bas.</i></p>
+<table><tr><th>Élément</th><th>m (g)</th><th>x (mm)</th><th>z (mm)</th><th>m·x</th><th>m·z</th></tr>
+<tr><td>Coque</td><td class="num">700</td><td class="num">250</td><td class="num">60</td><td class="num">175 000</td><td class="num">42 000</td></tr>
+<tr><td>Batterie</td><td class="num">300</td><td class="num">200</td><td class="num">35</td><td class="num">60 000</td><td class="num">10 500</td></tr>
+<tr><td>Moteur</td><td class="num">200</td><td class="num">100</td><td class="num">40</td><td class="num">20 000</td><td class="num">8 000</td></tr>
+<tr><th>Total</th><th class="num">1 200</th><th></th><th></th><th class="num">255 000</th><th class="num">60 500</th></tr></table>
+<p>x<sub>G</sub> = 255 000 / 1 200 ≈ 212,5 mm ; KG = 60 500 / 1 200 ≈ 50,4 mm. Pour la vraie maquette, on fait pareil avec les huit éléments : 218,7 mm et 67,8 mm.</p>
+
+<h3 class="atelier">Atelier – La gîte sous le vent, étape par étape</h3>
+<div class="step"><span class="sn">1</span><div><b>Force du vent</b><br>F = ½ × 1,06 × 1,2 × 0,07 × 4,0² ≈ 0,71 N</div></div>
+<div class="step"><span class="sn">2</span><div><b>Moment de chavirement</b><br>M<sub>v</sub> = F × bras = 0,71 × 0,1169 ≈ 0,0827 N·m</div></div>
+<div class="step"><span class="sn">3</span><div><b>Moment de redressement</b><br>M<sub>r</sub> = m · g · GM · sin α = 1,387 × 9,81 × 0,1224 × sin α = 1,665 × sin α</div></div>
+<div class="step"><span class="sn">4</span><div><b>Équilibre M<sub>r</sub> = M<sub>v</sub></b><br>sin α = 0,0827 / 1,665 ≈ 0,0497, donc α ≈ 2,8°</div></div>
+
+<h3 class="atelier">Atelier – Simuler la stabilité avec MATLAB</h3>
+<pre class="code"><span class="lang">MATLAB</span><code>% Stabilité de la maquette (valeurs du rapport)
+m  = 1.387;  g = 9.81;          % kg, m/s²
+KG = 0.0678; KM = 0.1902;        % m
+GM = KM - KG;                    % hauteur métacentrique (m)
+Mv = 0.0827;                     % moment du vent (N·m)
+
+phi = 0:0.5:30;                  % angles de gîte (°)
+Mr  = m*g*GM*sind(phi);          % moment de redressement (petits angles)
+
+plot(phi, Mr, &#x27;LineWidth&#x27;, 2); hold on
+yline(Mv, &#x27;--&#x27;, &#x27;Moment du vent&#x27;);
+xlabel(&#x27;Gîte (°)&#x27;); ylabel(&#x27;Moment (N·m)&#x27;); grid on
+phi_eq = asind(Mv/(m*g*GM))      % angle d&#x27;équilibre ≈ 2,8°</code></pre>
+<p>Essayez de changer KG (par exemple 0,090 m) : vous verrez la gîte augmenter. C'est la meilleure façon de comprendre pourquoi on met les objets lourds en bas.</p>
+
+<h3 class="atelier">Atelier – Calculer l'autonomie (script)</h3>
+<pre class="code"><span class="lang">MATLAB ou Python (même syntaxe ici)</span><code>U = 11.1; Q = 2.5;        % V, Ah (demi-batterie +)
+DoD = 0.80; eta = 0.90;   % profondeur de décharge, rendement
+E = U*Q*DoD*eta           % énergie utile ≈ 20 Wh
+P = 10.25                 % puissance prélevée, cas A (W)
+t = E/P                   % ≈ 1,95 h, soit 1 h 57</code></pre>
+
+<h3 class="labh">🎮 Laboratoire : apprendre en pratiquant</h3><div class="labbox"><div class="labt">⛵ Simulateur de stabilité : jouez avec G et le vent</div><div id="lab-stab"></div></div><div class="labbox"><div class="labt">🔋 Calculateur d'autonomie</div><div id="lab-auto"></div></div><h3 class="labh">✍️ Texte à trous</h3><div class="labbox"><div data-trous="ese"></div></div><h3 class="labh">📈 Simulation MATLAB</h3><div class="labbox"><div class="labt">Courbe de stabilité et gîte d'équilibre</div><p class="note">Copiez le script, collez-le dans MATLAB (fichier .m ou fenêtre de commande) et lancez-le : aucune boîte à outils n'est nécessaire. La courbe ci-dessous est calculée par la même méthode, directement dans la page : bougez les curseurs, puis changez les mêmes valeurs dans le script pour vérifier que MATLAB donne le même résultat.</p><div id="ml-ese"></div></div><h3 class="labh">🏁 Quiz noté du domaine</h3><div class="labbox"><div data-quiz="ese" class="quiz"></div></div>
+<h3>Auto-test</h3>
+<details><summary>Que se passe-t-il si GM &lt; 0 ?</summary><p>Le couple n'est plus redresseur : le bateau chavire.</p></details>
+<details><summary>Pourquoi deux cas A et B ?</summary><p>La traînée n'est pas encore mesurée : A est l'estimation normale, B un cas sévère qui sert à vérifier que le matériel suffit.</p></details>
+<details><summary>Où sont les plus grosses pertes d'énergie ?</summary><p>Moteur (28,9 %), auxiliaires (26,3 %), étage linéaire (16,3 %).</p></details>
+</section>
+
+<!-- ============================================================ EEE -->
+<section class="sheet" id="eee">
+<h2>Fiche 5 – EEE : moteur, batterie et demi-pont</h2>
+<p class="who">Électricité et électronique – Claude</p>
+<p class="lead">EEE choisit la <b>propulsion</b> (moteur RS-555 + hélice 40 mm), la <b>direction</b> (servomoteur MG996R), la <b>batterie</b> (Li-ion 6S à prise médiane) et conçoit le <b>demi-pont linéaire</b> qui permet la marche avant et arrière.</p>
+
+<h3>1. Comprendre le moteur à courant continu</h3>
+<div class="two">
+<figure><img src="moteur_cc.png" alt="Vue éclatée d'un moteur à courant continu"><figcaption>Moteur CC à balais et aimants permanents</figcaption></figure>
+<figure>
+<svg viewBox="0 0 470 230" role="img" aria-label="Schéma équivalent du moteur CC">
+<style>.e{font:bold 15px Arial;fill:#333B44}.f{font:13px Arial;fill:#62686F}</style>
+<line x1="40" y1="40" x2="140" y2="40" stroke="#333B44" stroke-width="2.5"/>
+<rect x="140" y="28" width="70" height="24" fill="#fff" stroke="#333B44" stroke-width="2.5"/><text class="e" x="175" y="22" text-anchor="middle">Ra = 2,8 Ω</text>
+<line x1="210" y1="40" x2="320" y2="40" stroke="#333B44" stroke-width="2.5"/><line x1="320" y1="40" x2="320" y2="85" stroke="#333B44" stroke-width="2.5"/>
+<circle cx="320" cy="115" r="30" fill="#fff" stroke="#2B6894" stroke-width="3"/><text class="e" x="320" y="121" text-anchor="middle" fill="#2B6894">E</text>
+<line x1="320" y1="145" x2="320" y2="190" stroke="#333B44" stroke-width="2.5"/><line x1="40" y1="190" x2="320" y2="190" stroke="#333B44" stroke-width="2.5"/>
+<line x1="40" y1="40" x2="40" y2="190" stroke="#AE4B19" stroke-width="2" stroke-dasharray="4 4"/><text class="e" x="50" y="120" fill="#AE4B19">U</text>
+<text class="f" x="355" y="100">E = Ke·ω</text><text class="f" x="355" y="120">(f.c.é.m.)</text>
+<text class="f" x="90" y="215">U = E + Ra · I        C = Kt · I</text>
+</svg>
+<figcaption>Schéma équivalent : la tension U se partage entre la résistance et la f.c.é.m.</figcaption>
+</figure>
+</div>
+<span class="formula">Ke = Kt = U / ω₀ = 12 / 534 ≈ 0,0225 V·s/rad <span class="n">mesuré à vide (5 100 tr/min)</span></span>
+<span class="formula">Croisière : E = 0,0225 × 299,5 ≈ 6,7 V ; U = 6,7 + 2,8 × 0,68 ≈ 8,7 V</span>
+<span class="formula">Démarrage : E = 0 donc I = U / Ra = 10,2 / 2,8 ≈ 3,6 A</span>
+<div class="tip"><b class="t">À retenir :</b> la vitesse se règle par la tension ; le couple se paie en courant. Au démarrage le moteur ne tourne pas encore, donc pas de f.c.é.m. : c'est là que le courant est le plus fort.</div>
+
+<h3>2. Pourquoi une batterie 6S à prise médiane ?</h3>
+<p>La consigne impose un <b>demi-pont à alimentation double</b>. On prend six éléments Li-ion 18650 en série et on se branche au milieu : deux moitiés de 3S donnent <b>+11,1 V</b> et <b>−11,1 V</b> autour d'un 0 V commun.</p>
+<div class="gl"><div><b>Élément</b><br>Samsung INR18650-25R, 3,7 V, 2,5 Ah</div><div><b>Pack</b><br>6S : 22,2 V nominal, 25,2 V chargé</div><div><b>Masse</b><br>267 g (297 g avec support), 21 % de la maquette</div><div><b>Courant max</b><br>20 A continu par élément (8 C) : la pointe de 5,1 A est facile</div></div>
+
+<h3>3. Le demi-pont linéaire</h3>
+<div class="two">
+<figure><img src="demipont.gif" alt="Animation du demi-pont"><figcaption>Le TIP142 conduit en marche avant, le TIP147 en marche arrière</figcaption></figure>
+<div><ul class="k"><li><b>TIP142 (NPN)</b> relié à +11,1 V : fait tourner en avant.</li>
+<li><b>TIP147 (PNP)</b> relié à −11,1 V : fait tourner en arrière.</li>
+<li>Le <b>moteur</b> est entre la sortie et le 0 V.</li>
+<li>Un <b>potentiomètre</b> donne la consigne de −11 à +11 V ; un <b>AOP rail-to-rail</b> (OPA197) recopie cette tension sur le moteur grâce à la contre-réaction.</li>
+<li>Les deux transistors <b>ne conduisent jamais ensemble</b> : pas de court-circuit.</li></ul></div>
+</div>
+<figure><img src="vout.png" alt="Tension moteur en fonction de la consigne"><figcaption>LTspice : la tension moteur suit la consigne, jusqu'à environ 2 V sous le rail</figcaption></figure>
+<span class="formula">P<sub>transistor,max</sub> = V² / (4 Ra) = 11,1² / (4 × 2,8) ≈ 11 W <span class="n">LTspice : 11,0 W ; en croisière ≈ 1,7 W</span></span>
+<span class="formula">Tj = Ta + P · ΣRth = 40 + 3,1 × (1,0 + 0,5 + 3,0) ≈ 54 °C <span class="n">dissipateur 3 °C/W ; limite 150 °C</span></span>
+
+<h3>4. Pourquoi pas la PWM ? (et ce que c'est)</h3>
+<div class="two">
+<figure><img src="pwm.gif" alt="Animation PWM"><figcaption>PWM : on hache la tension ; le moteur voit la moyenne</figcaption></figure>
+<div><p>La PWM a un bien meilleur rendement (transistor bloqué ou saturé). Une version a été simulée, mais elle demandait des étages de commande et exposait la branche à un <b>court-circuit pendant les commutations</b>. Le linéaire est plus simple et sûr ; son prix est la chaleur (rendement 0,78 en croisière). La PWM reste une <b>perspective</b>.</p></div>
+</div>
+
+<h3>5. Le safran : servomoteur MG996R</h3>
+<figure>
+<svg viewBox="0 0 900 160" role="img" aria-label="Impulsions de commande du servomoteur">
+<style>.g{font:13px Arial;fill:#333B44}</style>
+<g stroke="#2B6894" stroke-width="3" fill="none">
+<path d="M20 120 L20 50 L50 50 L50 120 L280 120"/>
+<path d="M320 120 L320 50 L365 50 L365 120 L580 120"/>
+<path d="M620 120 L620 50 L680 50 L680 120 L880 120"/></g>
+<text class="g" x="20" y="145">1,0 ms → safran à −35°</text><text class="g" x="320" y="145">1,5 ms → safran droit</text><text class="g" x="620" y="145">2,0 ms → safran à +35°</text>
+<text class="g" x="20" y="30">Une impulsion toutes les 20 ms ; sa largeur fixe l'angle.</text>
+</svg>
+<figcaption>Le servomoteur contient déjà son réducteur, son capteur et sa boucle de position.</figcaption>
+</figure>
+<p>Besoin : environ 43 mN·m avec la marge ; le MG996R fournit 1 080 mN·m sous 6 V (marge × 25), alimenté par un <b>UBEC</b> à découpage (un régulateur linéaire dissiperait 13 W servo bloqué).</p>
+
+<h3>6. Les protections</h3>
+<ul class="k"><li>Fusibles temporisés : 7,5 A (moitié +), 3 A (moitié −), 3 A (moteur).</li>
+<li>Diodes de roue libre 1N5408 et réseau de Zobel 10 Ω + 100 nF.</li>
+<li>Arrêt d'urgence sur + et −, alarme à 3,2 V par élément, chargeur 6S avec équilibrage.</li></ul>
+
+<div class="trap"><b class="t">Piège :</b> « 25,2 V entre + et −, c'est plus que 24 V. » Chaque rail reste sous 12,6 V par rapport au 0 V ; mais l'écart est signalé, à faire accepter, et l'AOP doit tenir 25,2 V.</div>
+<div class="trap"><b class="t">Piège :</b> inverser brutalement le sens en pleine vitesse fait monter la dissipation à 28 W : il faut toujours repasser par l'arrêt.</div>
+
+
+<h3 class="atelier">Atelier – Démontrer la puissance maximale du transistor</h3>
+<div class="step"><span class="sn">1</span><div><b>Courant</b><br>Moteur à l'arrêt (E = 0) : I = V<sub>out</sub> / R.</div></div>
+<div class="step"><span class="sn">2</span><div><b>Tension sur le transistor</b><br>V<sub>CE</sub> = V − V<sub>out</sub>.</div></div>
+<div class="step"><span class="sn">3</span><div><b>Puissance</b><br>P = (V − V<sub>out</sub>) · V<sub>out</sub> / R : c'est une parabole en V<sub>out</sub>.</div></div>
+<div class="step"><span class="sn">4</span><div><b>Maximum</b><br>dP/dV<sub>out</sub> = (V − 2V<sub>out</sub>) / R = 0, donc V<sub>out</sub> = V / 2 et P<sub>max</sub> = V² / (4R).</div></div>
+<div class="step"><span class="sn">5</span><div><b>Application</b><br>11,1² / (4 × 2,8) = 123,2 / 11,2 ≈ 11,0 W. LTspice donne 11,0 W : le calcul est validé.</div></div>
+
+<h3 class="atelier">Atelier – Le point de fonctionnement du moteur</h3>
+<div class="step"><span class="sn">1</span><div><b>Constantes</b><br>À vide sous 12 V : ω₀ = 5 100 × 2π / 60 ≈ 534 rad/s ; Ke = 12 / 534 ≈ 0,0225 V·s/rad. Bloqué : I = 96 mN·m / 0,0225 ≈ 4,3 A ; Ra = 12 / 4,3 ≈ 2,8 Ω.</div></div>
+<div class="step"><span class="sn">2</span><div><b>Vitesse voulue</b><br>2 860 tr/min → ω = 2 860 × 2π / 60 ≈ 299,5 rad/s</div></div>
+<div class="step"><span class="sn">3</span><div><b>F.c.é.m.</b><br>E = 0,0225 × 299,5 ≈ 6,7 V</div></div>
+<div class="step"><span class="sn">4</span><div><b>Tension à appliquer</b><br>U = E + Ra · I = 6,7 + 2,8 × 0,68 ≈ 8,7 V</div></div>
+<div class="step"><span class="sn">5</span><div><b>Vérifier</b><br>8,7 V &lt; 11,1 − 1,9 = 9,2 V disponibles en sortie du demi-pont : ça passe.</div></div>
+
+<h3 class="atelier">Atelier – Simuler le demi-pont dans LTspice</h3>
+<div class="step"><span class="sn">1</span><div><b>Alimentations</b><br>Deux sources de tension de 11,1 V en série, le point commun relié à la masse (0 V) : rails +11,1 V et −11,1 V.</div></div>
+<div class="step"><span class="sn">2</span><div><b>Modèles des composants</b><br>Télécharger les modèles SPICE du TIP142, du TIP147 et de l'OPA197 chez le fabricant, puis les déclarer avec la directive <code>.include nom_du_fichier</code>.</div></div>
+<div class="step"><span class="sn">3</span><div><b>Modèle du moteur</b><br>Une résistance de 2,8 Ω en série avec une inductance et une source de tension E (la f.c.é.m. ; E = 0 pour le démarrage).</div></div>
+<div class="step"><span class="sn">4</span><div><b>Consigne</b><br>Une source V<sub>c</sub> sur l'entrée + de l'AOP ; la sortie du demi-pont revient sur l'entrée −.</div></div>
+<div class="step"><span class="sn">5</span><div><b>Balayage</b><br>Directive <code>.step param Vc -11 11 1</code> avec <code>.op</code> ou <code>.tran</code> : on obtient V<sub>out</sub> pour chaque consigne (la courbe de la fiche).</div></div>
+<div class="step"><span class="sn">6</span><div><b>Puissance</b><br>Alt + clic sur le transistor affiche sa puissance instantanée ; on vérifie les 11 W au pire cas.</div></div>
+<pre class="code"><span class="lang">LTspice – directives types</span><code>.include TIP142.lib
+.include OPA197.lib
+.param Vc=0
+.step param Vc -11 11 1
+.tran 0 20m 0 10u
+.meas TRAN Pmax MAX V(c,e)*Ic(Q1)</code></pre>
+<p class="note">Les noms de nœuds (c, e, Q1) dépendent de votre schéma : adaptez-les.</p>
+
+<h3 class="atelier">Atelier – Tracer la droite couple-vitesse (Python)</h3>
+<pre class="code"><span class="lang">Python</span><code>import numpy as np, matplotlib.pyplot as plt
+Ke, Ra = 0.0225, 2.8
+for U in (6, 9, 11.1):
+    C = np.linspace(0, Ke*U/Ra, 50)          # couple (N·m)
+    w = (U - Ra*C/Ke) / Ke                   # vitesse (rad/s)
+    plt.plot(C*1000, w*60/(2*np.pi), label=f&quot;U = {U} V&quot;)
+plt.xlabel(&quot;Couple (mN·m)&quot;); plt.ylabel(&quot;Vitesse (tr/min)&quot;)
+plt.legend(); plt.grid(); plt.show()</code></pre>
+<p>On voit que chaque tension donne une droite parallèle : c'est pour cela qu'on règle la vitesse par la tension.</p>
+
+<h3 class="labh">🎮 Laboratoire : apprendre en pratiquant</h3><div class="labbox"><div class="labt">⚡ Pilotez le demi-pont</div><div id="lab-pont"></div></div><div class="labbox"><div class="labt">〰️ Réglez la PWM</div><div id="lab-pwm"></div></div><h3 class="labh">✍️ Texte à trous</h3><div class="labbox"><div data-trous="eee"></div></div><h3 class="labh">📈 Simulation MATLAB</h3><div class="labbox"><div class="labt">Démarrage du moteur avec son hélice</div><p class="note">Copiez le script, collez-le dans MATLAB (fichier .m ou fenêtre de commande) et lancez-le : aucune boîte à outils n'est nécessaire. La courbe ci-dessous est calculée par la même méthode, directement dans la page : bougez les curseurs, puis changez les mêmes valeurs dans le script pour vérifier que MATLAB donne le même résultat.</p><div id="ml-eee"></div></div><h3 class="labh">🔧 Concevoir et dimensionner le circuit, étape par étape</h3>
+<div class="labbox"><div class="labt">La démarche pour faire un circuit</div>
+<div class="step"><span class="sn">1</span><div><b>Partir du besoin.</b><br>Quelle charge (moteur RS-555 : 8,7 à 9,7 V, 0,68 à 1,07 A en croisière, 3,6 A au démarrage) ? Quels sens de marche ? Quelle commande (potentiomètre) ?</div></div>
+<div class="step"><span class="sn">2</span><div><b>Faire le schéma-bloc.</b><br>Batterie → protections → étage de puissance (demi-pont) → moteur ; consigne → AOP → bases des transistors ; mesures et alarmes.</div></div>
+<div class="step"><span class="sn">3</span><div><b>Dimensionner chaque composant</b> avec le calculateur ci-dessous : tension, courant, puissance, température, puis choisir une référence du commerce avec une marge (×2 en courant et en tension).</div></div>
+<div class="step"><span class="sn">4</span><div><b>Dessiner le schéma électrique et le simuler</b> sous LTspice : balayage de la consigne, courant de démarrage, puissance dans chaque transistor.</div></div>
+<div class="step"><span class="sn">5</span><div><b>Monter sur plaque d'essai</b> avec une alimentation de laboratoire limitée en courant (par exemple 0,5 A), sans moteur d'abord : vérifier la tension de sortie pour plusieurs consignes.</div></div>
+<div class="step"><span class="sn">6</span><div><b>Mettre en service progressivement :</b> moteur à vide, puis avec l'hélice, puis avec la batterie et les fusibles. Mesurer tension, courant et température du dissipateur.</div></div>
+<div class="step"><span class="sn">7</span><div><b>Souder et documenter</b> : plaque définitive, masse en étoile, fils de section adaptée, étiquettes, et rapport des mesures comparées à la simulation.</div></div>
+</div>
+<div class="labbox"><div class="labt">🧮 Calculateur de dimensionnement du demi-pont</div><p>Changez les valeurs et regardez chaque composant se redimensionner. Les valeurs de départ sont celles du rapport.</p><div id="dim-pont"></div></div>
+<h3 class="labh">🏁 Quiz noté du domaine</h3><div class="labbox"><div data-quiz="eee" class="quiz"></div></div>
+<h3>Auto-test</h3>
+<details><summary>Pourquoi le TL071 a-t-il été remplacé ?</summary><p>Sa sortie s'arrête à environ 1,5 V des rails : le moteur aurait eu moins de 8 V. Un AOP rail-to-rail sort presque jusqu'aux rails.</p></details>
+<details><summary>Pourquoi des Darlington ?</summary><p>Gain β ≥ 1 000 : 3,6 A en sortie ne demandent que 3,5 mA de base, que l'AOP fournit facilement.</p></details>
+<details><summary>Que vaut la f.c.é.m. au démarrage ?</summary><p>Zéro, car ω = 0 : seul Ra limite le courant.</p></details>
+</section>
+
+<!-- ============================================================ MIA -->
+<section class="sheet" id="mia">
+<h2>Fiche 6 – MIA : le pilote automatique de cap</h2>
+<p class="who">Mécatronique, informatique et automatique – Jordi, Jocelyne</p>
+<p class="lead">MIA a réalisé un <b>prototype de pilote automatique</b> : on choisit un cap, la carte Arduino lit la <b>boussole BMM150</b> et fait tourner une flèche jusqu'au cap, à <b>± 2°</b> près. Résultat final : <b>20 caps sur 20</b> en <b>3,1 s</b> en moyenne.</p>
+
+<div class="two">
+<figure><img src="pilote.jpg" alt="Prototype du pilote automatique"><figcaption>Le prototype : boîtier en contreplaqué, écran LCD, flèche motorisée</figcaption></figure>
+<figure><img src="pilote_cap1.gif" alt="Essai réel du pilote" style="max-height:380px"><figcaption>Essai réel : la flèche rejoint le cap choisi</figcaption></figure>
+</div>
+
+<h3>1. Les composants et leur rôle</h3>
+<table><tr><th>Fonction</th><th>Composant</th></tr>
+<tr><td>Acquérir le cap</td><td>Magnétomètre 3 axes BMM150 (I²C), 20 mesures par seconde</td></tr>
+<tr><td>Choisir la consigne</td><td>Potentiomètre + bouton poussoir</td></tr>
+<tr><td>Traiter</td><td>Arduino Uno (Nano sur le bateau, même microcontrôleur)</td></tr>
+<tr><td>Agir</td><td>Module L298N (pont en H) + moteur à réduction</td></tr>
+<tr><td>Communiquer</td><td>Écran LCD 16 × 2 en I²C, buzzer</td></tr>
+<tr><td>Alimenter</td><td>Batterie + module de charge TP4056</td></tr></table>
+
+<h3>2. La boucle fermée</h3>
+<figure><img src="boucle.gif" alt="Animation de la boucle fermée"><figcaption>Le signal fait le tour : consigne, écart, régulateur, moteur, mesure, et on recommence</figcaption></figure>
+<figure><img src="bloc.png" alt="Schéma-bloc du pilote"><figcaption>Schéma-bloc complet du pilote automatique</figcaption></figure>
+
+<h3>3. Du PID au régulateur à zones</h3>
+<p><b>Le PID</b> (Kp = 0,40 ; Ki = 0,25 ; Kd = 0,06) marchait en simulation MATLAB (0,5° de dépassement) mais <b>pas sur la maquette</b> : dépassements, oscillations, arrêts avant le cap, calages. Le modèle était linéaire alors que le vrai système a :</p>
+<div class="gl"><div><b>Un seuil</b><br>le moteur ne démarre qu'à environ 1,9 V</div><div><b>Du jeu</b><br>dans le réducteur</div><div><b>De l'inertie</b><br>la flèche continue sur son élan</div><div><b>Un retard</b><br>la boussole voit le mouvement avec 0,25 s de retard</div></div>
+<div class="two">
+<figure><img src="zones.gif" alt="Animation du régulateur à zones"><figcaption>Les quatre zones en action (illustration)</figcaption></figure>
+<div><ul class="k">
+<li><b>Zone 1, loin (&gt; 30°)</b> : rotation continue à 1,9 V.</li>
+<li><b>Zone 2, approche</b> : freinage anticipé ; on coupe avant le cap. Distance d'arrêt = v · (T + Δt), par exemple 150 × 0,35 ≈ 52,5° (+ 8° de marge).</li>
+<li><b>Zone 3, près</b> : petits pas (2,0 V pendant 35 ms ≈ 3° ; 3,0 V pendant 21 ms ≈ 1,4°), au rythme v = Kp · e avec Kp = 2,5 s⁻¹.</li>
+<li><b>Zone 4, &lt; 2°</b> : arrêt et surveillance.</li>
+<li><b>Anti-calage</b> : si la vitesse reste sous 4 °/s pendant 300 ms, +0,35 V toutes les 150 ms, jusqu'à 2,5 V.</li></ul></div>
+</div>
+<div class="tip"><b class="t">L'idée du prédicteur de Smith :</b> les pas déjà envoyés ne sont pas encore vus par la boussole. Le régulateur les garde en mémoire (« pas en vol ») et calcule l'écart prévu avant d'en envoyer un nouveau.</div>
+
+<h3>4. L'évolution, version après version</h3>
+<figure><img src="versions.jpg" alt="Durée moyenne par version"><figcaption>Durée moyenne pour atteindre un cap, de H1 à H8 VF (20 caps tirés au hasard à chaque version)</figcaption></figure>
+<figure><img src="cap.jpg" alt="Exemple de changement de cap"><figcaption>Exemple : 0° → 120°, rotation continue, freinage, puis petits pas</figcaption></figure>
+<ul class="k"><li><b>H7 VF</b> : 6 alarmes à cause du câble qui s'enroule. <b>H8 VF</b> : rotation limitée à ± 300° et sens le plus court, plus aucune alarme.</li>
+<li><b>Tension réelle</b> : l'Arduino commande le L298N en <b>PWM à 490 Hz</b> et corrige le rapport cyclique avec la tension mesurée de la batterie et la chute du L298N (≈ 1,8 V).</li></ul>
+
+<h3>5. Le code et l'UML</h3>
+<div class="two">
+<figure><img src="uml.png" alt="Diagramme des cas d'utilisation"><figcaption>Diagramme des cas d'utilisation (UML)</figcaption></figure>
+<div><p>Le code suit le schéma-bloc : <b>acquérir → traiter → communiquer → agir</b>, un fichier par fonction. Changer de capteur ne touche qu'un fichier.</p>
+<div class="trap"><b class="t">Points ouverts :</b> la boussole est à 180 mm du moteur (le guide demande 40 cm ou une cage de Faraday) ; la vidéo demandée par le guide reste à tourner ; sur le bateau, la commande sera un servomoteur (impulsions), pas une tension.</div></div>
+</div>
+
+
+<h3 class="atelier">Atelier – Les calculs du régulateur</h3>
+<div class="step"><span class="sn">1</span><div><b>Écart sur un cercle</b><br>e = consigne − cap, ramené entre −180° et +180° : si e &gt; 180, e −= 360 ; si e &lt; −180, e += 360. Exemple : consigne 10°, cap 350° → e = −340 → +20° (tourner de 20° dans le sens positif).</div></div>
+<div class="step"><span class="sn">2</span><div><b>Distance de freinage</b><br>d = v · (T + Δt) + marge = 150 × (0,30 + 0,05) + 8 ≈ 60,5°</div></div>
+<div class="step"><span class="sn">3</span><div><b>Rapport cyclique PWM</b><br>α = (U<sub>voulue</sub> + chute du L298N) / U<sub>batterie</sub>. <i>Exemple d'exercice :</i> (1,9 + 1,8) / 7,4 = 0,50, donc analogWrite(ENA, 0,50 × 255) ≈ 128.</div></div>
+<div class="step"><span class="sn">4</span><div><b>Rythme des petits pas</b><br>v = Kp · e ; période = pas / v. À 20° : v = 2,5 × 20 = 50 °/s ; pas de 3° → 0,06 s (limité à 0,08 s).</div></div>
+
+<h3 class="atelier">Atelier – Apprendre à coder sur Arduino, en 6 briques</h3>
+<p><i>Code pédagogique, plus court que celui de l'équipe, pour comprendre chaque brique. Bibliothèques à installer dans l'IDE : DFRobot_BMM150 et LiquidCrystal_I2C.</i></p>
+<p><b>Brique 1 – La structure.</b> <code>setup()</code> s'exécute une fois au démarrage, <code>loop()</code> tourne en boucle.</p>
+<pre class="code"><span class="lang">Arduino</span><code>void setup() {
+  Serial.begin(9600);          // pour afficher des valeurs sur l&#x27;ordinateur
+}
+void loop() {
+  Serial.println(&quot;Bonjour&quot;);   // s&#x27;exécute sans fin
+  delay(500);                  // pause de 500 ms
+}</code></pre>
+<p><b>Brique 2 – Lire la consigne au potentiomètre.</b> analogRead renvoie 0 à 1023 ; on le convertit en 0 à 359°.</p>
+<pre class="code"><span class="lang">Arduino</span><code>const int PIN_POT = A0;
+int lireConsigne() {
+  int brut = analogRead(PIN_POT);      // 0 … 1023
+  return map(brut, 0, 1023, 0, 359);   // 0 … 359 °
+}</code></pre>
+<p><b>Brique 3 – Lire le cap sur la boussole BMM150</b> (bibliothèque DFRobot, liaison I²C sur A4/A5).</p>
+<pre class="code"><span class="lang">Arduino</span><code>#include &quot;DFRobot_BMM150.h&quot;
+DFRobot_BMM150_I2C bmm150(&amp;Wire, I2C_ADDRESS_4);
+
+void initBoussole() {
+  while (bmm150.begin()) { delay(500); }          // 0 = capteur trouvé
+  bmm150.setOperationMode(BMM150_POWERMODE_NORMAL);
+  bmm150.setPresetMode(BMM150_PRESETMODE_HIGHACCURACY);
+  bmm150.setRate(BMM150_DATA_RATE_20HZ);          // 20 mesures par seconde
+  bmm150.setMeasurementXYZ();
+}
+float lireCap() {
+  return bmm150.getCompassDegree();               // 0 … 360 °
+}</code></pre>
+<p class="note">Vérifiez les noms exacts avec l'exemple fourni avec votre version de la bibliothèque (Fichier → Exemples).</p>
+<p><b>Brique 4 – Commander le moteur avec le L298N.</b> IN1/IN2 donnent le sens, ENA (broche PWM) la tension moyenne.</p>
+<pre class="code"><span class="lang">Arduino</span><code>const int ENA = 5, IN1 = 7, IN2 = 8;
+void moteur(int sens, int pwm) {      // sens : +1, -1 ou 0 ; pwm : 0 … 255
+  digitalWrite(IN1, sens &gt; 0);
+  digitalWrite(IN2, sens &lt; 0);
+  analogWrite(ENA, sens == 0 ? 0 : pwm);
+}</code></pre>
+<p><b>Brique 5 – Calculer l'écart sur le cercle.</b></p>
+<pre class="code"><span class="lang">Arduino</span><code>float ecart(float consigne, float cap) {
+  float e = consigne - cap;
+  if (e &gt; 180)  e -= 360;
+  if (e &lt; -180) e += 360;
+  return e;                         // -180 … +180 °
+}</code></pre>
+<p><b>Brique 6 – Un régulateur à zones simplifié</b>, cadencé par <code>millis()</code> (pas de delay qui bloquerait la lecture).</p>
+<pre class="code"><span class="lang">Arduino</span><code>const int PWM_CONTINU = 128;   // ≈ 1,9 V au moteur (à recalculer avec votre batterie)
+const int PWM_PAS     = 170;   // impulsion plus forte pour un petit pas
+unsigned long tMesure = 0;
+
+void setup() {
+  pinMode(IN1, OUTPUT); pinMode(IN2, OUTPUT);
+  initBoussole();
+}
+
+void loop() {
+  if (millis() - tMesure &lt; 50) return;          // une décision toutes les 50 ms
+  tMesure = millis();
+
+  float e = ecart(lireConsigne(), lireCap());
+  int sens = (e &gt; 0) ? 1 : -1;
+  float a = abs(e);
+
+  if (a &gt; 60)       moteur(sens, PWM_CONTINU);  // zone 1 : rotation continue
+  else if (a &gt; 8)   moteur(0, 0);               // zone 2 : on coupe, la flèche glisse
+  else if (a &gt; 2) {                             // zone 3 : petit pas
+    moteur(sens, PWM_PAS); delay(30); moteur(0, 0);
+  }
+  else              moteur(0, 0);               // zone 4 : cap atteint
+}</code></pre>
+<p>À partir de cette base, l'équipe a ajouté : le freinage calculé avec la vitesse mesurée, l'anti-calage, la mémoire des « pas en vol », la limite de ± 300°, l'écran LCD et les alarmes.</p>
+
+<h3 class="atelier">Atelier – Simuler avant de câbler</h3>
+<div class="step"><span class="sn">1</span><div><b>Proteus</b><br>Dessiner l'Arduino, le L298N, le moteur et le potentiomètre. Dans l'IDE Arduino : Croquis → Exporter les binaires compilés, puis charger le fichier .hex dans l'Arduino de Proteus (Program File). On voit le moteur tourner dans les deux sens.</div></div>
+<div class="step"><span class="sn">2</span><div><b>Identifier le moteur par un essai</b><br>Appliquer 1,9 V et enregistrer l'angle toutes les 50 ms : la pente donne la vitesse établie, et le temps pour atteindre 63 % de cette vitesse donne la constante de temps τ.</div></div>
+<div class="step"><span class="sn">3</span><div><b>MATLAB : tester un PID</b><br>Avec le modèle identifié, simuler la réponse en boucle fermée.</div></div>
+<pre class="code"><span class="lang">MATLAB (Control System Toolbox)</span><code>K = 80; tau = 0.15;              % valeurs d&#x27;exercice : à remplacer par les vôtres
+s = tf(&#x27;s&#x27;);
+G = K/(s*(tau*s+1)) * exp(-0.25*s);   % moteur + réducteur + retard de la boussole
+C = pid(0.40, 0.25, 0.06);
+T = feedback(C*G, 1);
+step(120*T); grid on             % réponse à une consigne de 120°</code></pre>
+<p>La simulation suppose un système linéaire. C'est la leçon du projet : le vrai moteur a un seuil de démarrage et du jeu, que ce modèle ignore. Il faut toujours confronter la simulation à l'essai.</p>
+
+<h3 class="labh">🎮 Laboratoire : apprendre en pratiquant</h3><div class="labbox"><div class="labt">🧭 Jeu : soyez le pilote automatique</div><div id="lab-pilote"></div></div><div class="labbox"><div class="labt">💻 Code Arduino à trous</div><div id="lab-code"></div></div><h3 class="labh">✍️ Texte à trous</h3><div class="labbox"><div data-trous="mia"></div></div><h3 class="labh">📈 Simulation MATLAB</h3><div class="labbox"><div class="labt">Pourquoi le PID échoue : seuil et retard</div><p class="note">Copiez le script, collez-le dans MATLAB (fichier .m ou fenêtre de commande) et lancez-le : aucune boîte à outils n'est nécessaire. La courbe ci-dessous est calculée par la même méthode, directement dans la page : bougez les curseurs, puis changez les mêmes valeurs dans le script pour vérifier que MATLAB donne le même résultat.</p><div id="ml-mia"></div></div><h3 class="labh">🔧 Câbler et dimensionner le circuit du pilote</h3>
+<div class="labbox"><div class="labt">Tableau de câblage (prototype)</div>
+<table><tr><th>Composant</th><th>Broche du composant</th><th>Arduino</th><th>Pourquoi</th></tr>
+<tr><td>Potentiomètre 10 kΩ</td><td>curseur (extrémités sur 5 V et GND)</td><td>A0</td><td>entrée analogique 0–5 V → 0–1023</td></tr>
+<tr><td>BMM150</td><td>SDA / SCL</td><td>A4 / A5</td><td>bus I²C</td></tr>
+<tr><td>Écran LCD I²C</td><td>SDA / SCL</td><td>A4 / A5</td><td>même bus I²C, autre adresse (souvent 0x27)</td></tr>
+<tr><td>L298N</td><td>ENA</td><td>D5</td><td>broche PWM (≈ 490 Hz, ou 980 Hz sur D5/D6) pour la tension moyenne</td></tr>
+<tr><td>L298N</td><td>IN1 / IN2</td><td>D7 / D8</td><td>sens de rotation</td></tr>
+<tr><td>Bouton poussoir</td><td>une patte (l'autre à GND)</td><td>D2</td><td>INPUT_PULLUP : pas de résistance externe</td></tr>
+<tr><td>Buzzer</td><td>+</td><td>D9</td><td>alarmes</td></tr>
+<tr><td>Toutes les masses</td><td>GND</td><td>GND</td><td>référence commune obligatoire</td></tr></table>
+<p class="note">Les numéros de broches sont un exemple cohérent avec le code de la fiche ; reportez ceux de votre montage réel.</p></div>
+<div class="labbox"><div class="labt">Les vérifications de dimensionnement</div>
+<div class="step"><span class="sn">1</span><div><b>Courant d'une broche Arduino :</b> 20 mA conseillés (40 mA maximum). On ne branche donc jamais le moteur directement : il passe par le L298N.</div></div>
+<div class="step"><span class="sn">2</span><div><b>L298N :</b> jusqu'à 2 A par voie, mais environ 1,8 V perdus. Tension moteur = U<sub>batterie</sub> × α − 1,8 V : il faut en tenir compte dans le calcul du rapport cyclique.</div></div>
+<div class="step"><span class="sn">3</span><div><b>Alimentation :</b> séparer la logique (5 V de l'Arduino) et la puissance (batterie vers L298N), avec des masses reliées. Un condensateur de 100 µF près du L298N absorbe les appels de courant.</div></div>
+<div class="step"><span class="sn">4</span><div><b>Bus I²C :</b> deux composants sur les mêmes fils, avec des adresses différentes. Si rien ne répond, lancer un « scanner I²C » pour lire les adresses.</div></div>
+<div class="step"><span class="sn">5</span><div><b>Boussole :</b> au moins 40 cm du moteur ou une cage de Faraday (guide MIA) ; fils de la boussole loin des fils de puissance.</div></div>
+<div class="step"><span class="sn">6</span><div><b>Tester avant de souder :</b> d'abord dans Proteus, puis sur plaque d'essai, brique par brique (potentiomètre → boussole → moteur → régulateur).</div></div>
+</div>
+<h3 class="labh">🏁 Quiz noté du domaine</h3><div class="labbox"><div data-quiz="mia" class="quiz"></div></div>
+<h3>Auto-test</h3>
+<details><summary>Pourquoi couper le moteur avant d'atteindre le cap ?</summary><p>À cause de l'inertie et du retard de 0,25 s de la boussole : la flèche continue sur son élan.</p></details>
+<details><summary>Comment mesure-t-on la vitesse de la flèche ?</summary><p>ω = (θ₂ − θ₁) / Δt, avec Δt ≈ 0,05 s entre deux mesures.</p></details>
+<details><summary>Pourquoi éloigner la boussole du moteur ?</summary><p>Les aimants du moteur perturbent la mesure du champ magnétique terrestre.</p></details>
+</section>
+
+<section class="sheet" id="defi-sec">
+<h2>🏆 Défi final : 10 questions tirées au hasard dans tous les domaines</h2>
+<p class="who">Chaque bonne réponse rapporte 10 XP, un sans-faute 30 XP de bonus. 8/10 ou plus : badge « Champion du défi final ».</p>
+<div class="labbox"><div id="defi" class="quiz"></div></div>
+<p><b>Grades :</b> Moussaillon (0) → Matelot (60 XP) → Quartier-maître (150) → Second (280) → Capitaine (420) → Amiral du Kivu (600). Vos points restent enregistrés dans ce navigateur.</p>
+</section>
+<!-- ============================================================ MEMO -->
+<section class="sheet" id="memo">
+<h2>Mémo : les chiffres à connaître par cœur</h2>
+<table>
+<tr><th>Domaine</th><th>Chiffre</th><th>Ce que c'est</th></tr>
+<tr><td>Projet</td><td class="num">1/18,3</td><td>échelle : 10,98 m → 600 mm</td></tr>
+<tr><td>MEO</td><td class="num">45–60 USD</td><td>budget maquette (à rechiffrer pour la 6S)</td></tr>
+<tr><td>MME</td><td class="num">1 857 kg/m³</td><td>verre/époxy, tolérance +10 % sur 1 800</td></tr>
+<tr><td>MEC</td><td class="num">10 mm / 2 mm</td><td>fond du réel (s = 3,4) / bordé de la maquette</td></tr>
+<tr><td>MEC</td><td class="num">21,9° / 22,4°</td><td>angle d'envahissement (≥ 20° exigés)</td></tr>
+<tr><td>ESE</td><td class="num">1 387 g</td><td>masse de la maquette équipée (≤ 1,39 kg)</td></tr>
+<tr><td>ESE</td><td class="num">57 mm / 36 mm</td><td>tirant d'eau / franc-bord</td></tr>
+<tr><td>ESE</td><td class="num">GM 122,4 mm</td><td>stabilité (≥ 50 mm)</td></tr>
+<tr><td>ESE</td><td class="num">2,8°</td><td>gîte par vent de 4 m/s (≤ 10°)</td></tr>
+<tr><td>ESE</td><td class="num">1,20 m/s ; Fr 0,55</td><td>vitesse maquette ; nombre de Froude</td></tr>
+<tr><td>ESE</td><td class="num">13,3 % ; 18 %</td><td>rendement global ; rendement de propulsion</td></tr>
+<tr><td>ESE</td><td class="num">1 h 41 – 1 h 57</td><td>autonomie (30 min exigées)</td></tr>
+<tr><td>EEE</td><td class="num">± 11,1 V</td><td>batterie 6S à prise médiane</td></tr>
+<tr><td>EEE</td><td class="num">3,6 A ; 11 W</td><td>courant et dissipation au démarrage</td></tr>
+<tr><td>EEE</td><td class="num">8,7 – 9,7 V</td><td>tension moteur en croisière (cas A – B)</td></tr>
+<tr><td>MIA</td><td class="num">20/20 ; 3,1 s ; 0,39 s</td><td>réussite, durée moyenne, temps de réaction (H8 VF)</td></tr>
+<tr><td>MIA</td><td class="num">1,9 V ; 0,25 s</td><td>seuil de démarrage ; retard de la boussole</td></tr>
+</table>
+</section>
+
+</main>
+<div id="toast" role="status" aria-live="polite"></div>
+<footer>Fiches de révision – Groupe 6, ULC-ICAM B1.1 – décembre 2026. Sources : rapport final G6 B1.1 et guides du projet.</footer>
+<script>
+function ouvrir(){document.querySelectorAll('details').forEach(function(d){d.open=true})}
+window.addEventListener('beforeprint',ouvrir);
+if(location.search.indexOf('print')>=0)ouvrir();
+</script>
+<script>
+/* Fiches de révision G6 B1.1 – laboratoires interactifs, quiz, points et badges */
+(function () {
+"use strict";
+var $ = function (s, r) { return (r || document).querySelector(s); };
+var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
+var fr = function (x, d) { return Number(x).toFixed(d === undefined ? 1 : d).replace(".", ","); };
+var C = { navy: "#2B6894", orange: "#AE4B19", tint: "#E5EBEF", ink: "#333B44", muted: "#62686F", green: "#2E7D50", water: "#B9CDDC", wood: "#D6BE96", red: "#B3261E" };
+
+/* ------------------------------------------------------------ points et badges */
+var store = { xp: 0, done: {}, badges: {} };
+try { var sv = JSON.parse(localStorage.getItem("g6b11") || "null"); if (sv) store = sv; } catch (e) {}
+function save() { try { localStorage.setItem("g6b11", JSON.stringify(store)); } catch (e) {} }
+var RANKS = [[0, "Moussaillon"], [60, "Matelot"], [150, "Quartier-maître"], [280, "Second"], [420, "Capitaine"], [600, "Amiral du Kivu"]];
+function rank() { var r = RANKS[0][1]; RANKS.forEach(function (k) { if (store.xp >= k[0]) r = k[1]; }); return r; }
+function nextRank() { for (var i = 0; i < RANKS.length; i++) if (store.xp < RANKS[i][0]) return RANKS[i][0]; return null; }
+var READY = false;
+function gain(pts, id) {
+  if (!READY) return false;
+  if (id && store.done[id]) return false;
+  if (id) store.done[id] = 1;
+  var before = rank(); store.xp += pts; save(); hud();
+  toast("+" + pts + " XP" + (rank() !== before ? " — nouveau grade : " + rank() + " !" : ""));
+  return true;
+}
+function badge(id, name) { if (store.badges[id]) return; store.badges[id] = name; save(); hud(); toast("🏅 Badge obtenu : " + name); }
+function hud() {
+  var h = $("#hud"); if (!h) return;
+  var n = nextRank();
+  var pct = n ? Math.round(100 * store.xp / n) : 100;
+  h.innerHTML = '<b>' + rank() + '</b> · ' + store.xp + ' XP' +
+    '<span class="hbar"><span style="width:' + Math.min(100, pct) + '%"></span></span>' +
+    '<span class="hbadges">' + Object.keys(store.badges).map(function (k) { return '<span title="' + store.badges[k] + '">🏅</span>'; }).join("") + '</span>' +
+    '<button type="button" id="reset" title="Remettre les points à zéro">↺</button>';
+  $("#reset").onclick = function () { if (confirm("Remettre tous les points et badges à zéro ?")) { store = { xp: 0, done: {}, badges: {} }; save(); hud(); } };
+}
+var tt;
+function toast(msg) {
+  var t = $("#toast"); t.textContent = msg; t.classList.add("on");
+  clearTimeout(tt); tt = setTimeout(function () { t.classList.remove("on"); }, 2600);
+}
+
+/* ------------------------------------------------------------ outils canvas */
+function cv(el, h) {
+  var c = document.createElement("canvas"); el.appendChild(c);
+  function fit() {
+    var w = el.clientWidth, r = window.devicePixelRatio || 1;
+    c.width = w * r; c.height = h * r; c.style.width = w + "px"; c.style.height = h + "px";
+    c.getContext("2d").setTransform(r, 0, 0, r, 0, 0); c.W = w; c.H = h;
+  }
+  fit(); window.addEventListener("resize", function () { fit(); if (c.redraw) c.redraw(); });
+  return c;
+}
+function slider(parent, label, min, max, step, val, unit, cb) {
+  var d = document.createElement("label"); d.className = "sl";
+  d.innerHTML = '<span>' + label + '</span><input type="range" min="' + min + '" max="' + max + '" step="' + step + '" value="' + val + '"><output></output>';
+  parent.appendChild(d);
+  var i = $("input", d), o = $("output", d);
+  function up() { o.textContent = fr(i.value, step < 1 ? (step < 0.1 ? 2 : 1) : 0) + " " + unit; cb(+i.value); }
+  i.addEventListener("input", up); up(); return i;
+}
+
+/* ------------------------------------------------------------ QUIZ */
+var QZ = {
+ ensemble: [
+  ["Quelle est l'échelle de la maquette ?", ["1/10", "1/18,3", "1/25", "1/6 128"], 1, "λ = 10,98 / 0,600 = 18,3."],
+  ["Par quoi divise-t-on une masse pour passer à la maquette ?", ["λ", "λ²", "λ³", "√λ"], 2, "La masse suit le volume : trois dimensions, donc λ³ (≈ 6 128)."],
+  ["Par quoi divise-t-on une vitesse (similitude de Froude) ?", ["λ", "√λ", "λ²", "On ne la change pas"], 1, "V_maq = V_réel / √λ : 5,14 / 4,28 ≈ 1,20 m/s."],
+  ["Quel domaine choisit la batterie et le demi-pont ?", ["MEC", "ESE", "EEE", "MIA"], 2, "EEE : moteurs, alimentations et interface de puissance."],
+  ["Pourquoi partir d'un bateau existant ?", ["C'est obligatoire", "Pour avoir des données réelles et vérifier nos calculs", "Pour copier sa batterie", "Pour éviter la CAO"], 1, "On retrouve par exemple le tirant d'eau du constructeur, ce qui valide la CAO."]
+ ],
+ meo: [
+  ["Qu'exprime la bête à cornes ?", ["Le planning", "Le besoin : à qui, sur quoi, dans quel but", "Le budget", "Les contraintes du lac"], 1, "Trois questions simples qui expriment le besoin."],
+  ["Une fonction contrainte (FC) relie le produit à…", ["deux milieux extérieurs", "un seul milieu extérieur", "la batterie", "aucun milieu"], 1, "La FP relie deux milieux à travers le produit ; la FC un seul."],
+  ["Dans le RACI, combien de personnes « A » par tâche ?", ["Aucune", "Une seule", "Deux", "Toute l'équipe"], 1, "A = Approuve : une seule personne, ici le chef de projet."],
+  ["Qu'est-ce que le chemin critique ?", ["Les tâches les plus difficiles", "La suite de tâches sans marge", "Le chemin du bateau sur le lac", "Les tâches de MEO"], 1, "Tout retard sur ces tâches retarde la fin du projet."],
+  ["Les livrables sont déposés…", ["le jour J", "à J-2", "une semaine après", "quand on veut"], 1, "J-2 laisse le temps au contrôle, à la revue croisée et à la validation."]
+ ],
+ mme: [
+  ["Quel matériau pour la coque du vrai bateau ?", ["Aluminium 5083", "Verre / polyester", "Verre / époxy", "Okoumé"], 2, "Meilleure résistance spécifique, pas d'osmose en eau chaude et alcaline."],
+  ["Pourquoi l'aluminium est-il éliminé ?", ["Trop cher", "Trop dense et corrodé par l'eau alcaline", "Trop souple", "Magnétique"], 1, "2 660 kg/m³ et une couche d'alumine instable hors milieu neutre."],
+  ["Quel indice pour une plaque en flexion (rigidité) ?", ["E/ρ", "E^(1/3)/ρ", "σy/ρ", "ρ/E"], 1, "Rigidité ∝ E·e³, masse ∝ ρ·e : on maximise E^(1/3)/ρ."],
+  ["Sur un diagramme log E – log ρ, l'indice E^(1/3)/ρ est une droite de pente…", ["1", "2", "3", "1/3"], 2, "log E = 3 log ρ + 3 log M₂."],
+  ["Pourquoi des matériaux amagnétiques ?", ["Pour la couleur", "Pour ne pas fausser la boussole du pilote", "Pour flotter", "Pour le prix"], 1, "Le BMM150 mesure le champ magnétique terrestre."]
+ ],
+ mec: [
+  ["Quelle forme de carène a été retenue ?", ["Fond plat", "Carène ronde", "V à bouchain vif", "Catamaran"], 2, "Note 4,33 (réel) et 4,48 (maquette) ; c'est la forme du Swift Trawler 34."],
+  ["Le tirant d'eau, c'est…", ["la largeur maximale", "la hauteur immergée", "la hauteur hors de l'eau", "la longueur à la flottaison"], 1, "La hauteur hors de l'eau, c'est le franc-bord."],
+  ["Épaisseur du fond du vrai bateau ?", ["2 mm", "5 mm", "10 mm", "20 mm"], 2, "e_min ≈ 9,4 mm, arrondi à 10 mm : s = 3,4."],
+  ["Comment a-t-on corrigé le pic de 116 MPa au bout des renforts ?", ["Plus d'époxy partout", "Une deuxième peau au bout", "Un fond plus épais", "On l'a ignoré"], 1, "s passe de 2,0 à 3,8."],
+  ["Pourquoi l'épaisseur de la maquette ne suit-elle pas l'échelle ?", ["Erreur de calcul", "0,55 mm serait infabricable et trop fragile", "Le bois est plus dense", "Pour aller plus vite"], 1, "On retient 2 mm (tenue, pliage, masse)."]
+ ],
+ ese: [
+  ["Un bateau est stable si…", ["G est au-dessus de M", "M est au-dessus de G", "B est au-dessus de M", "G = B"], 1, "GM > 0 : le couple poids-poussée redresse."],
+  ["GM de la maquette ?", ["12,2 mm", "50 mm", "122,4 mm", "190,2 mm"], 2, "GM = KM − KG = 190,2 − 67,8 = 122,4 mm."],
+  ["Si on monte la batterie en haut, GM…", ["augmente", "diminue", "ne change pas", "devient infini"], 1, "G monte, donc GM = KM − KG diminue."],
+  ["Le nombre de Froude du projet vaut environ…", ["0,055", "0,55", "5,5", "55"], 1, "Fr = 5,14 / √(9,81 × 9,02) ≈ 0,55."],
+  ["Autonomie estimée de la maquette ?", ["10 min", "30 min", "1 h 41 à 1 h 57", "5 h"], 2, "Pour 30 min exigées : marge × 3,4."]
+ ],
+ eee: [
+  ["Pourquoi une batterie 6S à prise médiane ?", ["Pour la couleur", "Pour avoir ± 11,1 V et le demi-pont", "Pour réduire la masse", "Pour charger plus vite"], 1, "Le demi-pont impose une alimentation double."],
+  ["Au démarrage, la f.c.é.m. du moteur vaut…", ["0 V", "6,7 V", "11,1 V", "25,2 V"], 0, "ω = 0, donc E = Ke·ω = 0 : seul Ra limite le courant."],
+  ["Courant de démarrage (10,2 V, Ra = 2,8 Ω) ?", ["0,68 A", "1,7 A", "3,6 A", "11 A"], 2, "I = 10,2 / 2,8 ≈ 3,6 A."],
+  ["Puissance maximale dans un transistor (11,1 V) ?", ["1,7 W", "11 W", "28 W", "100 W"], 1, "P = V²/(4R) = 11,1² / 11,2 ≈ 11 W."],
+  ["Pourquoi un AOP rail-to-rail plutôt que le TL071 ?", ["Moins cher", "Le TL071 s'arrête à 1,5 V des rails", "Plus petit", "Il chauffe moins"], 1, "Sinon le moteur aurait moins de 8 V."]
+ ],
+ mia: [
+  ["Quel capteur mesure le cap ?", ["L298N", "BMM150", "TP4056", "MG996R"], 1, "Magnétomètre trois axes en I²C."],
+  ["Pourquoi le PID a-t-il été abandonné ?", ["Trop lent à coder", "Modèle linéaire face au seuil, au jeu et au retard", "Il n'existe pas sur Arduino", "Interdit par le guide"], 1, "Il marchait en simulation, pas sur la vraie maquette."],
+  ["Pourquoi couper le moteur AVANT le cap ?", ["Pour économiser", "Inertie et retard de 0,25 s de la boussole", "Pour faire du bruit", "Pour tester l'alarme"], 1, "La flèche continue sur son élan."],
+  ["Écart entre consigne 10° et cap 350° ?", ["−340°", "+20°", "−20°", "360°"], 1, "On ramène entre −180 et +180 : −340 + 360 = +20°."],
+  ["Résultat de la version H8 VF ?", ["10/20", "15/20", "20/20 en 3,1 s", "20/20 en 30 s"], 2, "À ± 2°, temps de réaction 0,39 s."]
+ ]
+};
+var DNAME = { ensemble: "Vue d'ensemble", meo: "MEO", mme: "MME", mec: "MEC", ese: "ESE", eee: "EEE", mia: "MIA" };
+
+function quiz(el, list, opts) {
+  opts = opts || {};
+  var i = 0, score = 0, answered = false;
+  function show() {
+    if (i >= list.length) {
+      el.innerHTML = '<div class="qend">Score : <b>' + score + ' / ' + list.length + '</b> ' +
+        (score === list.length ? "🎉 Parfait !" : score >= list.length * 0.6 ? "👍 Bien joué" : "💪 Relisez la fiche et réessayez") +
+        '<br><button type="button" class="btn">Recommencer</button></div>';
+      $("button", el).onclick = function () { i = 0; score = 0; if (opts.shuffle) list = opts.shuffle(); show(); };
+      if (opts.done) opts.done(score, list.length);
+      return;
+    }
+    var q = list[i]; answered = false;
+    el.innerHTML = '<div class="qhead">Question ' + (i + 1) + ' / ' + list.length + (opts.domain ? ' · <span class="qd">' + opts.domain(q) + '</span>' : '') + '</div>' +
+      '<div class="qq">' + q[0] + '</div><div class="qc"></div><div class="qx"></div>';
+    q[1].forEach(function (c, k) {
+      var b = document.createElement("button"); b.type = "button"; b.className = "qb"; b.textContent = c;
+      b.onclick = function () {
+        if (answered) return; answered = true;
+        var ok = k === q[2]; if (ok) score++;
+        b.classList.add(ok ? "ok" : "ko"); $$(".qb", el)[q[2]].classList.add("ok");
+        $(".qx", el).innerHTML = (ok ? "✅ " : "❌ ") + q[3] + '<br><button type="button" class="btn">Suivant →</button>';
+        $(".qx .btn", el).onclick = function () { i++; show(); };
+        if (ok && opts.onRight) opts.onRight(q);
+      };
+      $(".qc", el).appendChild(b);
+    });
+  }
+  show();
+}
+$$("[data-quiz]").forEach(function (el) {
+  var d = el.getAttribute("data-quiz");
+  quiz(el, QZ[d], {
+    onRight: function (q) { gain(10, "q:" + q[0]); },
+    done: function (s, n) { if (s === n) badge(d, "Expert " + DNAME[d]); }
+  });
+});
+
+/* ------------------------------------------------------------ Défi final chronométré */
+(function () {
+  var el = $("#defi"); if (!el) return;
+  function pick() {
+    var all = []; Object.keys(QZ).forEach(function (d) { QZ[d].forEach(function (q) { all.push(q.concat([d])); }); });
+    for (var k = all.length - 1; k > 0; k--) { var j = Math.floor(Math.random() * (k + 1)); var t = all[k]; all[k] = all[j]; all[j] = t; }
+    return all.slice(0, 10);
+  }
+  var t0;
+  function start() {
+    t0 = Date.now();
+    quiz(el, pick(), { shuffle: pick, domain: function (q) { return DNAME[q[4]]; },
+      done: function (s, n) {
+        var sec = Math.round((Date.now() - t0) / 1000);
+        var p = s * 10 + (s === n ? 30 : 0);
+        var best = store.best || 0;
+        if (s > best) { store.best = s; save(); }
+        $(".qend", el).insertAdjacentHTML("afterbegin", "⏱ " + sec + " s · meilleur score : " + Math.max(best, s) + "/10<br>");
+        if (s >= 8) badge("defi", "Champion du défi final");
+        store.xp += p; save(); hud(); toast("+" + p + " XP pour le défi");
+      } });
+  }
+  el.innerHTML = '<button type="button" class="btn big">▶ Lancer le défi (10 questions au hasard)</button>';
+  $("button", el).onclick = start;
+})();
+
+/* ------------------------------------------------------------ 0. Convertisseur d'échelle */
+(function () {
+  var el = $("#lab-echelle"); if (!el) return;
+  el.innerHTML = '<div class="row"><label>Grandeur <select><option value="1">Longueur (m)</option><option value="2">Surface (m²)</option><option value="3">Masse (kg)</option><option value="0.5">Vitesse (m/s)</option><option value="3.5">Puissance (W)</option></select></label>' +
+    '<label>Valeur réelle <input type="number" value="10.98" step="any"></label></div><div class="res"></div>' +
+    '<div class="chal">🎯 Défi : quelle vitesse aurait la maquette si le vrai bateau allait à 22 nœuds (11,32 m/s) ? <input type="number" step="any" placeholder="m/s" class="ans"> <button type="button" class="btn">Vérifier</button> <span class="fb"></span></div>';
+  var s = $("select", el), v = $("input", el), r = $(".res", el);
+  function up() {
+    var p = +s.value, x = +v.value, k = Math.pow(18.3, p);
+    r.innerHTML = 'Maquette = ' + fr(x, 2) + ' / 18,3<sup>' + String(p).replace(".", ",") + '</sup> = ' + fr(x, 2) + ' / ' + fr(k, 2) + ' = <b>' + (x / k < 0.01 ? (x / k).toExponential(3).replace(".", ",") : fr(x / k, 4)) + '</b>';
+  }
+  s.onchange = up; v.oninput = up; up();
+  $(".chal .btn", el).onclick = function () {
+    var a = parseFloat($(".ans", el).value.replace(",", ".")), ok = Math.abs(a - 2.65) < 0.05;
+    $(".fb", el).innerHTML = ok ? "✅ 11,32 / √18,3 ≈ 2,65 m/s" : "❌ Indice : une vitesse se divise par √λ = 4,28";
+    if (ok) gain(15, "echelle");
+  };
+})();
+
+/* ------------------------------------------------------------ 0. Associer domaine et rôle */
+(function () {
+  var el = $("#lab-domaines"); if (!el) return;
+  var items = [["Choisir le matériau de la coque", "MME"], ["Calculer GM et l'autonomie", "ESE"], ["Faire le Gantt et le budget", "MEO"], ["Concevoir le demi-pont", "EEE"], ["Programmer le régulateur de cap", "MIA"], ["Dessiner la coque et la simuler", "MEC"]];
+  var opts = ["?", "MEO", "MME", "MEC", "ESE", "EEE", "MIA"];
+  el.innerHTML = items.map(function (it, k) { return '<div class="match"><span>' + it[0] + '</span><select data-k="' + k + '">' + opts.map(function (o) { return "<option>" + o + "</option>"; }).join("") + '</select><span class="fb"></span></div>'; }).join("") +
+    '<button type="button" class="btn">Vérifier</button> <span class="tot"></span>';
+  $(".btn", el).onclick = function () {
+    var n = 0;
+    $$("select", el).forEach(function (s) { var ok = s.value === items[+s.dataset.k][1]; if (ok) n++; s.nextSibling.textContent = ok ? "✅" : "❌"; });
+    $(".tot", el).textContent = n + " / 6";
+    if (n === 6) gain(15, "domaines");
+  };
+})();
+
+/* ------------------------------------------------------------ MEO. FP ou FC ? */
+(function () {
+  var el = $("#lab-fpfc"); if (!el) return;
+  var L = [["Transporter les passagers sur le lac", "FP"], ["Résister au climat (UV, chaleur)", "FC"], ["Permettre à l'exploitant de tenir un cap", "FP"], ["Respecter le budget", "FC"], ["Flotter", "FC"], ["Respecter la réglementation", "FC"], ["Préserver l'écosystème du lac", "FC"]];
+  var i = 0, n = 0;
+  function show() {
+    if (i >= L.length) { el.innerHTML = '<div class="qend">' + n + ' / ' + L.length + ' bonnes réponses <button type="button" class="btn">Rejouer</button></div>'; $(".btn", el).onclick = function () { i = 0; n = 0; show(); }; if (n === L.length) gain(15, "fpfc"); return; }
+    el.innerHTML = '<div class="qq">« ' + L[i][0] + ' » est une…</div><button type="button" class="qb" data-v="FP">Fonction principale (FP)</button><button type="button" class="qb" data-v="FC">Fonction contrainte (FC)</button><div class="qx"></div>';
+    $$(".qb", el).forEach(function (b) {
+      b.onclick = function () {
+        var ok = b.dataset.v === L[i][1]; if (ok) n++;
+        b.classList.add(ok ? "ok" : "ko");
+        $(".qx", el).innerHTML = (ok ? "✅" : "❌ C'est une " + L[i][1]) + (L[i][1] === "FP" ? " : elle relie deux milieux à travers le bateau." : " : elle relie le bateau à un seul milieu.");
+        setTimeout(function () { i++; show(); }, 1300);
+      };
+    });
+  }
+  show();
+})();
+
+/* ------------------------------------------------------------ MEO. Chemin critique */
+(function () {
+  var el = $("#lab-pert"); if (!el) return;
+  var T = [["A", "Analyse fonctionnelle", 2, [], 0, 2], ["B", "Flottabilité", 2, ["A"], 2, 4], ["C", "CAO de la coque", 3, ["B"], 4, 7], ["D", "Choix du matériau", 2, ["A"], 2, 4], ["E", "Assemblage", 2, ["C", "D"], 7, 9]];
+  el.innerHTML = '<p>Complétez le début et la fin au plus tôt (en semaines), puis cochez les tâches critiques.</p><table class="pert"><tr><th>Tâche</th><th>Durée</th><th>Après</th><th>Début</th><th>Fin</th><th>Critique ?</th></tr>' +
+    T.map(function (t, k) { return '<tr><td>' + t[0] + ' – ' + t[1] + '</td><td>' + t[2] + '</td><td>' + (t[3].join(", ") || "–") + '</td><td><input type="number" class="d" data-k="' + k + '"></td><td><input type="number" class="f" data-k="' + k + '"></td><td><input type="checkbox" class="c" data-k="' + k + '"></td></tr>'; }).join("") +
+    '</table><button type="button" class="btn">Vérifier</button> <span class="fb"></span>';
+  var crit = { A: 1, B: 1, C: 1, E: 1 };
+  $(".btn", el).onclick = function () {
+    var ok = true;
+    $$("input.d,input.f", el).forEach(function (i) { var t = T[+i.dataset.k], good = +i.value === (i.classList.contains("d") ? t[4] : t[5]) && i.value !== ""; i.style.background = good ? "#E3F1E8" : "#FBE4E1"; ok = ok && good; });
+    $$("input.c", el).forEach(function (i) { var good = i.checked === !!crit[T[+i.dataset.k][0]]; i.parentNode.style.background = good ? "#E3F1E8" : "#FBE4E1"; ok = ok && good; });
+    $(".fb", el).innerHTML = ok ? "✅ Bravo : chemin critique A → B → C → E, 9 semaines ; D a 3 semaines de marge." : "❌ Indice : un début = la plus grande fin des tâches d'avant. E commence à max(7 ; 4).";
+    if (ok) gain(25, "pert");
+  };
+})();
+
+/* ------------------------------------------------------------ MME. Jeu d'Ashby */
+(function () {
+  var el = $("#lab-ashby"); if (!el) return;
+  var M = [["Verre/époxy", 1857, 26.4, 439.9, C.navy], ["Verre/polyester", 1850, 20.6, 368.8, "#5B8DB3"], ["Aluminium 5083", 2660, 71.78, 206.5, C.muted], ["Okoumé", 398, 8.61, 29.75, C.orange], ["PE-HD", 951, 0.94, 22.65, "#9AA3AB"]];
+  var ctl = document.createElement("div"); ctl.className = "ctl"; el.appendChild(ctl);
+  var box = document.createElement("div"); el.appendChild(box);
+  var c = cv(box, 300), x = c.getContext("2d");
+  var out = document.createElement("div"); out.className = "res"; el.appendChild(out);
+  var rmax = 1980, m2 = 1.0, smin = 50;
+  slider(ctl, "Densité maximale ρmax", 400, 3000, 20, rmax, "kg/m³", function (v) { rmax = v; draw(); });
+  slider(ctl, "Indice de plaque minimal E^(1/3)/ρ", 0.5, 5.5, 0.05, m2, "", function (v) { m2 = v; draw(); });
+  slider(ctl, "Limite élastique minimale σy", 0, 300, 5, smin, "MPa", function (v) { smin = v; draw(); });
+  function X(r) { return 50 + (Math.log10(r) - 2.5) / (3.6 - 2.5) * (c.W - 70); }
+  function Y(E) { return c.H - 35 - (Math.log10(E) + 0.3) / (2.2 + 0.3) * (c.H - 55); }
+  function draw() {
+    x.clearRect(0, 0, c.W, c.H); x.font = "12px Arial"; x.fillStyle = C.ink;
+    x.strokeStyle = C.ink; x.beginPath(); x.moveTo(50, 10); x.lineTo(50, c.H - 35); x.lineTo(c.W - 10, c.H - 35); x.stroke();
+    x.fillText("ρ (kg/m³, log)", c.W / 2 - 30, c.H - 8); x.save(); x.translate(14, c.H / 2 + 30); x.rotate(-Math.PI / 2); x.fillText("E (GPa, log)", 0, 0); x.restore();
+    // limite densité
+    x.strokeStyle = C.orange; x.setLineDash([6, 4]); x.beginPath(); x.moveTo(X(rmax), 10); x.lineTo(X(rmax), c.H - 35); x.stroke(); x.setLineDash([]);
+    // droite E^(1/3)/ρ = m2 (ρ en Mg/m³) : E = (m2·ρ/1000)^3
+    x.strokeStyle = C.green; x.lineWidth = 2; x.beginPath();
+    for (var r = 300; r <= 4000; r += 20) { var E = Math.pow(m2 * r / 1000, 3), px = X(r), py = Y(E); if (r === 300) x.moveTo(px, py); else x.lineTo(px, py); }
+    x.stroke(); x.lineWidth = 1; x.fillStyle = C.green; x.fillText("pente 3", X(1100), Y(Math.pow(m2 * 1.1, 3)) - 6);
+    var pass = [];
+    M.forEach(function (m) {
+      var ok = m[1] <= rmax && Math.pow(m[2], 1 / 3) / (m[1] / 1000) >= m2 && m[3] >= smin;
+      if (ok) pass.push(m[0]);
+      x.globalAlpha = ok ? 1 : 0.25; x.fillStyle = m[4];
+      x.beginPath(); x.ellipse(X(m[1]), Y(m[2]), 14, 8, 0, 0, 7); x.fill();
+      x.fillStyle = C.ink; x.fillText(m[0], X(m[1]) + 16, Y(m[2]) + 4); x.globalAlpha = 1;
+    });
+    var win = pass.length === 1 && pass[0] === "Verre/époxy";
+    out.innerHTML = 'Matériaux retenus : <b>' + (pass.join(", ") || "aucun") + '</b>' + (win ? ' — 🎉 vous avez retrouvé notre choix !' : '');
+    if (win) gain(25, "ashby");
+  }
+  c.redraw = draw;
+  el.insertAdjacentHTML("afterbegin", '<p>🎯 <b>Défi :</b> réglez les trois filtres pour qu\'il ne reste <b>que le verre/époxy</b>. Indice : le polyester est éliminé par la chimie du lac dans le rapport, mais ici il faut le séparer par les chiffres (σy).</p>');
+})();
+
+/* ------------------------------------------------------------ MEC. Calculateur d'épaisseur */
+(function () {
+  var el = $("#lab-emin"); if (!el) return;
+  var ctl = document.createElement("div"); ctl.className = "ctl"; el.appendChild(ctl);
+  var out = document.createElement("div"); out.className = "res"; el.appendChild(out);
+  var box = document.createElement("div"); el.appendChild(box); var c = cv(box, 120), x = c.getContext("2d");
+  var P = 33.8, b = 500, sr = 230, e = 6;
+  slider(ctl, "Pression P", 5, 120, 0.5, P, "kPa", function (v) { P = v; up(); });
+  slider(ctl, "Écart entre renforts b", 100, 900, 10, b, "mm", function (v) { b = v; up(); });
+  slider(ctl, "Résistance du matériau", 20, 400, 1, sr, "MPa", function (v) { sr = v; up(); });
+  slider(ctl, "Épaisseur choisie e", 1, 30, 0.5, e, "mm", function (v) { e = v; up(); });
+  function up() {
+    var sadm = sr / 3, emin = 0.707 * b * Math.sqrt(P / 1000 / sadm), s = 3 * Math.pow(e / emin, 2);
+    var col = s >= 3 ? C.green : s >= 2 ? C.orange : C.red;
+    out.innerHTML = 'σadm = ' + fr(sr) + ' / 3 = ' + fr(sadm) + ' MPa · e<sub>min</sub> = 0,707 × ' + b + ' × √(' + fr(P / 1000, 4) + ' / ' + fr(sadm) + ') = <b>' + fr(emin, 2) + ' mm</b><br>Avec e = ' + fr(e) + ' mm : coefficient de sécurité s ≈ <b style="color:' + col + '">' + fr(s, 2) + '</b> ' + (s >= 3 ? "✅ conforme" : "❌ trop mince (s < 3)");
+    x.clearRect(0, 0, c.W, c.H);
+    var w = Math.min(c.W - 40, b * 0.6), th = Math.min(60, e * 3);
+    var defl = Math.min(40, 18 * Math.pow(emin / e, 3));
+    x.fillStyle = C.tint; x.fillRect(20, 20, 18, 80); x.fillRect(20 + w + 18, 20, 18, 80);
+    x.fillStyle = col; x.beginPath(); x.moveTo(38, 40); x.quadraticCurveTo(38 + w / 2, 40 + 2 * defl, 38 + w, 40); x.lineTo(38 + w, 40 + th / 3 + 3); x.quadraticCurveTo(38 + w / 2, 40 + th / 3 + 3 + 2 * defl, 38, 40 + th / 3 + 3); x.fill();
+    x.fillStyle = C.ink; x.font = "12px Arial"; x.fillText("panneau entre deux renforts (flexion exagérée)", 40, 14);
+    if (Math.abs(P - 84.5) < 1 && b === 400 && sr === 230 && e === 10) gain(20, "emin");
+  }
+  c.redraw = up; up();
+  el.insertAdjacentHTML("afterbegin", '<p>🎯 Retrouvez le cas du rapport : P = 84,5 kPa (22 nœuds), b = 400 mm, résistance 230 MPa, e = 10 mm. Puis cherchez l\'épaisseur la plus fine qui garde s ≥ 3.</p>');
+})();
+
+/* ------------------------------------------------------------ MEC. Cartes de vocabulaire */
+(function () {
+  var el = $("#lab-vocab"); if (!el) return;
+  var V = [["Tirant d'eau", "Hauteur de la partie immergée"], ["Franc-bord", "Hauteur entre la flottaison et le pont"], ["Maître-bau", "Largeur maximale du bateau"], ["Bouchain", "Arête entre le fond et le côté"], ["Étrave", "Partie avant de la coque"], ["Gîte", "Inclinaison sur le côté"], ["Assiette", "Inclinaison avant / arrière"], ["Varangue", "Renfort transversal au fond"], ["Lisse", "Renfort longitudinal"], ["LWL", "Longueur à la flottaison"]];
+  var seen = {};
+  el.innerHTML = '<p>Cliquez sur une carte pour la retourner. Retournez-les toutes pour gagner des points.</p><div class="cards">' + V.map(function (v, k) { return '<div class="card" data-k="' + k + '" tabindex="0"><div class="f">' + v[0] + '</div><div class="b">' + v[1] + '</div></div>'; }).join("") + '</div>';
+  $$(".card", el).forEach(function (cd) {
+    function flip() { cd.classList.toggle("flip"); seen[cd.dataset.k] = 1; if (Object.keys(seen).length === V.length) gain(15, "vocab"); }
+    cd.onclick = flip; cd.onkeydown = function (e) { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); flip(); } };
+  });
+})();
+
+/* ------------------------------------------------------------ ESE. Simulateur de stabilité */
+(function () {
+  var el = $("#lab-stab"); if (!el) return;
+  var ctl = document.createElement("div"); ctl.className = "ctl"; el.appendChild(ctl);
+  var box = document.createElement("div"); el.appendChild(box); var c = cv(box, 280), x = c.getContext("2d");
+  var out = document.createElement("div"); out.className = "res"; el.appendChild(out);
+  var KG = 110, v = 6, KM = 190.2, m = 1.387, ang = 0, target = 0;
+  slider(ctl, "Hauteur du centre de gravité KG", 30, 230, 0.1, KG, "mm", function (a) { KG = a; calc(); });
+  slider(ctl, "Vent traversier", 0, 15, 0.5, v, "m/s", function (a) { v = a; calc(); });
+  var cap = false;
+  function calc() {
+    var GM = (KM - KG) / 1000, F = 0.5 * 1.06 * 1.2 * 0.07 * v * v, Mv = F * 0.1169;
+    if (GM <= 0) { cap = true; target = 85; out.innerHTML = '❌ <b>GM = ' + fr(GM * 1000) + ' mm ≤ 0 : le bateau chavire !</b> Le centre de gravité est au-dessus du métacentre.'; return; }
+    var sa = Mv / (m * 9.81 * GM);
+    cap = sa >= 1; target = cap ? 85 : Math.asin(sa) * 180 / Math.PI;
+    var col = target <= 10 ? C.green : C.red;
+    out.innerHTML = 'GM = ' + fr(KM) + ' − ' + fr(KG) + ' = <b>' + fr(GM * 1000) + ' mm</b> · Force du vent ' + fr(F, 2) + ' N · Moment ' + fr(Mv, 4) + ' N·m · Gîte <b style="color:' + col + '">' + (cap ? "chavirement" : fr(target) + "°") + '</b> ' + (target <= 10 ? "✅ (≤ 10°)" : "❌ (> 10°)");
+    if (Math.abs(KG - 67.8) < 0.3 && Math.abs(v - 4) < 0.1) gain(10, "stab-base");
+    if (GM > 0 && GM * 1000 < 40 && v >= 4 && target > 10 && !cap) gain(20, "stab-limite");
+  }
+  function draw() {
+    ang += (target - ang) * 0.08;
+    x.clearRect(0, 0, c.W, c.H);
+    var cx = c.W / 2, wl = 160;
+    x.save(); x.translate(cx, wl); x.rotate(ang * Math.PI / 180);
+    x.fillStyle = C.wood; x.strokeStyle = C.ink; x.lineWidth = 2;
+    x.beginPath(); x.moveTo(-110, -50); x.lineTo(110, -50); x.lineTo(95, 20); x.lineTo(0, 55); x.lineTo(-95, 20); x.closePath(); x.fill(); x.stroke();
+    x.fillStyle = "#e9e3d6"; x.fillRect(-45, -95, 90, 45); x.strokeRect(-45, -95, 90, 45);
+    var sc = 0.55, gy = 55 - KG * sc, my = 55 - KM * sc;
+    x.fillStyle = C.orange; x.beginPath(); x.arc(0, gy, 6, 0, 7); x.fill(); x.fillStyle = C.ink; x.font = "bold 13px Arial"; x.fillText("G", 9, gy + 4);
+    x.fillStyle = C.green; x.beginPath(); x.arc(0, my, 5, 0, 7); x.fill(); x.fillText("M", 9, my + 4);
+    x.restore();
+    x.fillStyle = "rgba(111,147,174,.55)"; x.fillRect(0, wl, c.W, c.H - wl);
+    x.strokeStyle = C.navy; x.lineWidth = 2; x.beginPath(); x.moveTo(0, wl); x.lineTo(c.W, wl); x.stroke();
+    // flèches de vent
+    x.strokeStyle = C.muted; x.lineWidth = 1.5;
+    for (var k = 0; k < Math.min(6, Math.round(v / 2)); k++) { var yy = 40 + k * 18; x.beginPath(); x.moveTo(20, yy); x.lineTo(70, yy); x.lineTo(62, yy - 5); x.moveTo(70, yy); x.lineTo(62, yy + 5); x.stroke(); }
+    x.fillStyle = C.ink; x.font = "13px Arial"; x.fillText("vent " + fr(v) + " m/s", 18, 28);
+    requestAnimationFrame(draw);
+  }
+  calc(); draw();
+  el.insertAdjacentHTML("afterbegin", '<p>🎯 Défis : 1) retrouvez la gîte du rapport (KG = 67,8 mm, vent 4 m/s → 2,8°). 2) Montez G jusqu\'à dépasser 10° de gîte. 3) Faites chavirer le bateau… puis expliquez pourquoi.</p>');
+})();
+
+/* ------------------------------------------------------------ ESE. Autonomie */
+(function () {
+  var el = $("#lab-auto"); if (!el) return;
+  var ctl = document.createElement("div"); ctl.className = "ctl"; el.appendChild(ctl);
+  var out = document.createElement("div"); out.className = "res"; el.appendChild(out);
+  var Q = 2.5, P = 10.25, D = 0.8;
+  slider(ctl, "Capacité Q", 0.5, 5, 0.1, Q, "Ah", function (v) { Q = v; up(); });
+  slider(ctl, "Puissance prélevée P", 4, 25, 0.25, P, "W", function (v) { P = v; up(); });
+  slider(ctl, "Profondeur de décharge", 0.5, 1, 0.05, D, "", function (v) { D = v; up(); });
+  function up() {
+    var E = 11.1 * Q * D * 0.9, t = E / P, h = Math.floor(t), mn = Math.round((t - h) * 60);
+    var ok = t >= 0.5;
+    out.innerHTML = 'E = 11,1 × ' + fr(Q) + ' × ' + fr(D, 2) + ' × 0,90 = <b>' + fr(E) + ' Wh</b> · t = E / P = <b>' + h + ' h ' + (mn < 10 ? "0" : "") + mn + '</b> ' + (ok ? "✅ ≥ 30 min" : "❌ < 30 min") +
+      '<div class="gauge"><span style="width:' + Math.min(100, t / 2.5 * 100) + '%;background:' + (ok ? C.green : C.red) + '"></span><i style="left:' + (0.5 / 2.5 * 100) + '%"></i></div>';
+    if (Math.abs(Q - 0.74) < 0.06 && Math.abs(P - 10.25) < 0.01 && Math.abs(D - 0.8) < 0.01) gain(20, "autonomie-min");
+  }
+  up();
+  el.insertAdjacentHTML("afterbegin", '<p>🎯 Défi : avec P = 10,25 W et une décharge de 80 %, trouvez la plus petite capacité qui tient environ 30 minutes (le rapport donne 0,74 Ah).</p>');
+})();
+
+/* ------------------------------------------------------------ EEE. Demi-pont et moteur */
+(function () {
+  var el = $("#lab-pont"); if (!el) return;
+  var ctl = document.createElement("div"); ctl.className = "ctl"; el.appendChild(ctl);
+  var box = document.createElement("div"); el.appendChild(box); var c = cv(box, 230), x = c.getContext("2d");
+  var out = document.createElement("div"); out.className = "res"; el.appendChild(out);
+  var Vc = 0, mode = "dem", rot = 0, Vout = 0, P = 0, I = 0, Tj = 40, prev = 0, warned = false;
+  var sel = document.createElement("label"); sel.className = "sl";
+  sel.innerHTML = '<span>Situation</span><select><option value="dem">Démarrage (moteur arrêté, E = 0)</option><option value="mar">En marche établie (hélice 40 mm)</option></select>';
+  ctl.appendChild(sel); $("select", sel).onchange = function () { mode = this.value; up(); };
+  slider(ctl, "Consigne du potentiomètre Vc", -11, 11, 0.1, Vc, "V", function (v) { prev = Vc; Vc = v; up(); });
+  function up() {
+    var lim = 11.1 - 1.9; Vout = Math.max(-lim, Math.min(lim, Vc));
+    var a = Math.abs(Vout);
+    if (mode === "dem") { I = a / 2.8; P = (11.1 - a) * I; }
+    else { // en marche : charge hélice ; courant 0,25 A à vide + croissance quadratique, E = U − Ra·I
+      I = 0.25 + 0.43 * Math.pow(a / 8.7, 2); P = (11.1 - a) * I; }
+    Tj = 40 + P * 4.5;
+    var col = P > 8 ? C.red : P > 3 ? C.orange : C.green;
+    out.innerHTML = 'V<sub>out</sub> = <b>' + fr(Vout, 2) + ' V</b> ' + (Math.abs(Vc) > lim ? "(saturée : 1,9 V perdus dans l'étage)" : "") + ' · I = <b>' + fr(I, 2) + ' A</b> · Transistor actif : <b>' + (Vout > 0.05 ? "TIP142 (NPN)" : Vout < -0.05 ? "TIP147 (PNP)" : "aucun") + '</b><br>' +
+      'Puissance dissipée = (11,1 − ' + fr(a, 2) + ') × ' + fr(I, 2) + ' = <b style="color:' + col + '">' + fr(P, 2) + ' W</b> · Température de jonction ≈ <b>' + Math.round(Tj) + ' °C</b>';
+    if (mode === "dem" && Math.abs(a - 5.55) < 0.25) gain(20, "pont-pmax");
+    if (mode === "mar" && Math.abs(a - 8.7) < 0.15) gain(10, "pont-croisiere");
+  }
+  function draw() {
+    x.clearRect(0, 0, c.W, c.H);
+    var k0 = Math.min(1, c.W / 560); x.save(); x.scale(k0, k0);
+    x.font = "13px Arial"; x.lineWidth = 2;
+    var w = c.W / k0 > 560 ? c.W / k0 : 560, cx = w / 2 - 60;
+    // rails
+    x.fillStyle = C.ink; x.fillText("+11,1 V", 10, 24); x.fillText("−11,1 V", 10, 214); x.fillText("0 V", 10, 120);
+    x.strokeStyle = C.ink; x.beginPath(); x.moveTo(70, 20); x.lineTo(cx, 20); x.moveTo(70, 210); x.lineTo(cx, 210); x.moveTo(40, 116); x.lineTo(70, 116); x.stroke();
+    var on1 = Vout > 0.05, on2 = Vout < -0.05;
+    x.strokeStyle = on1 ? C.orange : "#bbb"; x.lineWidth = on1 ? 4 : 2; x.beginPath(); x.moveTo(cx, 20); x.lineTo(cx, 95); x.stroke();
+    x.strokeStyle = on2 ? C.orange : "#bbb"; x.lineWidth = on2 ? 4 : 2; x.beginPath(); x.moveTo(cx, 137); x.lineTo(cx, 210); x.stroke();
+    x.lineWidth = 2; x.strokeStyle = C.navy;
+    x.strokeRect(cx - 30, 40, 60, 34); x.strokeRect(cx - 30, 156, 60, 34);
+    x.fillStyle = C.navy; x.fillText("TIP142", cx - 24, 62); x.fillText("TIP147", cx - 24, 178);
+    x.strokeStyle = C.ink; x.beginPath(); x.moveTo(cx, 95); x.lineTo(cx, 137); x.moveTo(cx, 116); x.lineTo(cx + 120, 116); x.stroke();
+    // moteur + hélice
+    var mx = cx + 150; x.beginPath(); x.arc(mx, 116, 26, 0, 7); x.stroke(); x.fillStyle = C.ink; x.font = "bold 16px Arial"; x.fillText("M", mx - 7, 122);
+    x.strokeStyle = C.ink; x.beginPath(); x.moveTo(mx, 142); x.lineTo(mx, 210); x.moveTo(mx - 20, 210); x.lineTo(mx + 20, 210); x.stroke();
+    rot += Vout * 0.03;
+    x.save(); x.translate(mx + 70, 116); x.rotate(rot); x.fillStyle = C.orange;
+    for (var k = 0; k < 3; k++) { x.rotate(2 * Math.PI / 3); x.beginPath(); x.ellipse(0, -16, 6, 16, 0, 0, 7); x.fill(); }
+    x.restore();
+    x.font = "13px Arial"; x.fillStyle = C.ink; x.fillText(Vout > 0.05 ? "marche avant →" : Vout < -0.05 ? "← marche arrière" : "arrêt", mx + 40, 160);
+    // thermomètre
+    var th = Math.min(1, (Tj - 20) / 140), tx = w - 40;
+    x.strokeStyle = C.ink; x.strokeRect(tx, 30, 14, 150);
+    x.fillStyle = Tj > 120 ? C.red : Tj > 80 ? C.orange : C.green; x.fillRect(tx + 2, 178 - 146 * th, 10, 146 * th);
+    x.fillStyle = C.ink; x.fillText("Tj", tx - 2, 196);
+    x.restore();
+    requestAnimationFrame(draw);
+  }
+  up(); draw();
+  el.insertAdjacentHTML("afterbegin", '<p>🎯 Défis : 1) en démarrage, trouvez la consigne qui fait <b>le plus chauffer</b> le transistor (le calcul dit V<sub>out</sub> = V/2). 2) En marche établie, réglez la tension de croisière du cas A (8,7 V). 3) Observez quel transistor conduit en marche arrière.</p>');
+})();
+
+/* ------------------------------------------------------------ EEE. PWM */
+(function () {
+  var el = $("#lab-pwm"); if (!el) return;
+  var ctl = document.createElement("div"); ctl.className = "ctl"; el.appendChild(ctl);
+  var box = document.createElement("div"); el.appendChild(box); var c = cv(box, 150), x = c.getContext("2d");
+  var out = document.createElement("div"); out.className = "res"; el.appendChild(out);
+  var a = 0.3, U = 11.1;
+  slider(ctl, "Rapport cyclique α", 0, 1, 0.01, a, "", function (v) { a = v; draw(); });
+  function draw() {
+    x.clearRect(0, 0, c.W, c.H); var y1 = 20, y0 = 120, per = 70;
+    x.strokeStyle = C.navy; x.lineWidth = 2; x.beginPath(); x.moveTo(10, y0);
+    for (var px = 10; px < c.W - 10; px += per) { x.lineTo(px, y0); x.lineTo(px, y1); x.lineTo(px + per * a, y1); x.lineTo(px + per * a, y0); }
+    x.lineTo(c.W - 10, y0); x.stroke();
+    var ym = y0 - (y0 - y1) * a; x.strokeStyle = C.orange; x.lineWidth = 3; x.beginPath(); x.moveTo(10, ym); x.lineTo(c.W - 10, ym); x.stroke();
+    out.innerHTML = 'U<sub>moy</sub> = α × U = ' + fr(a, 2) + ' × 11,1 = <b>' + fr(a * U, 2) + ' V</b> · analogWrite(ENA, <b>' + Math.round(a * 255) + '</b>)';
+    if (Math.round(a * 255) === 128) gain(10, "pwm128");
+  }
+  c.redraw = draw; draw();
+})();
+
+/* ------------------------------------------------------------ MIA. Sois le régulateur ! */
+(function () {
+  var el = $("#lab-pilote"); if (!el) return;
+  el.innerHTML = '<p>🎮 <b>À vous de piloter !</b> Amenez la flèche orange sur le cap vert à ± 2° et gardez-la 1 seconde. Comme sur la vraie maquette : le moteur ne démarre pas tout de suite, la flèche a de l\'inertie, et <b>la boussole affiche le cap avec 0,25 s de retard</b>. Touches ← → ou boutons (maintenir appuyé).</p>' +
+    '<div class="pil"><div class="pc"></div><div class="pr"><div class="big" id="pilTarget">Cap visé : –</div><div id="pilMes">Boussole : –</div><div id="pilErr">Écart : –</div><div id="pilTime">Temps : –</div>' +
+    '<div class="btns"><button type="button" class="btn" data-d="-1">◀ Gauche</button><button type="button" class="btn" data-d="1">Droite ▶</button></div>' +
+    '<button type="button" class="btn" id="pilNew">Nouveau cap</button> <button type="button" class="btn ghost" id="pilAuto">Montrer le régulateur à zones</button><label class="chk"><input type="checkbox" id="pilDelay" checked> retard de la boussole</label><div id="pilRes" class="res"></div></div></div>';
+  var c = cv($(".pc", el), 280), x = c.getContext("2d");
+  var th = 0, w = 0, tgt = 120, cmd = 0, hist = [], t = 0, tStart = 0, inBand = 0, running = false, auto = false, best = null, lastT = 0, steps = 0, pulse = 0;
+  function wrap(e) { while (e > 180) e -= 360; while (e < -180) e += 360; return e; }
+  function measured() { if (!$("#pilDelay").checked) return th; var d = t - 0.25; for (var k = hist.length - 1; k >= 0; k--) if (hist[k][0] <= d) return hist[k][1]; return hist.length ? hist[0][1] : th; }
+  function newTarget() { tgt = Math.round((th + 60 + Math.random() * 200) % 360); running = true; tStart = t; inBand = 0; $("#pilRes").innerHTML = ""; }
+  $("#pilNew").onclick = function () { auto = false; newTarget(); };
+  $("#pilAuto").onclick = function () { auto = true; newTarget(); };
+  $$(".btns .btn", el).forEach(function (b) {
+    var d = +b.dataset.d;
+    var on = function (e) { e.preventDefault(); auto = false; cmd = d; if (!running) newTarget(); };
+    var off = function () { cmd = 0; };
+    b.addEventListener("mousedown", on); b.addEventListener("touchstart", on, { passive: false });
+    b.addEventListener("mouseup", off); b.addEventListener("mouseleave", off); b.addEventListener("touchend", off);
+  });
+  document.addEventListener("keydown", function (e) {
+    if (!el.getBoundingClientRect || el.getBoundingClientRect().top > window.innerHeight || el.getBoundingClientRect().bottom < 0) return;
+    if (e.key === "ArrowLeft" || e.key === "ArrowRight") { e.preventDefault(); auto = false; cmd = e.key === "ArrowLeft" ? -1 : 1; if (!running) newTarget(); }
+  });
+  document.addEventListener("keyup", function (e) { if (e.key === "ArrowLeft" || e.key === "ArrowRight") cmd = 0; });
+  var dtSum = 0;
+  function regAuto(dt) {
+    var m = measured(), e = wrap(tgt - m), a = Math.abs(e), sgn = e > 0 ? 1 : -1, v = Math.abs(w);
+    // distance de glissade moteur coupé + chemin parcouru pendant le retard de mesure
+    var glisse = 0.909 * (v - 81.8 * Math.log(1 + v / 81.8)) + v * 0.30 + 3;
+    if (v < 8) {                                   // flèche (presque) arrêtée
+      if (a > 25) return sgn;                      // zone 1 : on relance la rotation
+      if (a > 2) { pulse -= dt; if (pulse <= 0) { pulse = 0.35; return sgn * 3; } }
+      return 0;                                    // zone 3 (petits pas) ou zone 4 (arrêt)
+    }
+    if (Math.sign(w) === sgn && a > glisse) return sgn;   // zone 1 : rotation continue
+    return 0;                                      // zone 2 : freinage anticipé
+  }
+  function step(dt) {
+    t += dt;
+    var u = auto && running ? regAuto(dt) : cmd;
+    var torque = 0;
+    if (u === 3 || u === -3) { w += (u > 0 ? 1 : -1) * 22; }        // petit pas (impulsion)
+    else if (u !== 0) torque = u * 420;                               // moteur à 1,9 V
+    var fric = w !== 0 ? -Math.sign(w) * 90 : 0;
+    if (u === 0 && Math.abs(w) < 4) { w = 0; fric = 0; }
+    w += (torque + fric - 1.1 * w) * dt;
+    w = Math.max(-150, Math.min(150, w));
+    th = (th + w * dt + 360) % 360;
+    hist.push([t, th]); if (hist.length > 200) hist.shift();
+    if (running) {
+      var err = Math.abs(wrap(tgt - th));
+      if (err <= 2 && Math.abs(w) < 5) inBand += dt; else inBand = 0;
+      if (inBand >= 1) {
+        running = false; var tt2 = t - tStart - 1;
+        if (!auto) {
+          if (best === null || tt2 < best) best = tt2;
+          var msg = "🎯 Cap atteint en <b>" + fr(tt2) + " s</b> (meilleur : " + fr(best) + " s). Le régulateur H8 VF met 3,1 s en moyenne.";
+          $("#pilRes").innerHTML = msg + (tt2 < 3.1 ? " 🏆 Vous battez la machine !" : "");
+          gain(15, "pilote1"); if (tt2 < 3.1) badge("pilote", "Meilleur que le régulateur");
+        } else $("#pilRes").innerHTML = "🤖 Le régulateur à zones a atteint le cap en <b>" + fr(tt2) + " s</b> : rotation, freinage, puis petits pas.";
+      }
+    }
+  }
+  function draw(now) {
+    var dt = Math.min(0.05, (now - (lastT || now)) / 1000); lastT = now;
+    dtSum += dt; while (dtSum > 0.01) { step(0.01); dtSum -= 0.01; }
+    var W = c.W, R = Math.min(W / 2 - 20, 120), cx = W / 2, cy = 140;
+    x.clearRect(0, 0, W, c.H);
+    x.fillStyle = C.tint; x.beginPath(); x.arc(cx, cy, R, 0, 7); x.fill(); x.strokeStyle = C.ink; x.lineWidth = 2; x.stroke();
+    x.font = "12px Arial"; x.fillStyle = C.ink;
+    for (var g = 0; g < 360; g += 30) { var a = (g - 90) * Math.PI / 180; x.beginPath(); x.moveTo(cx + (R - 10) * Math.cos(a), cy + (R - 10) * Math.sin(a)); x.lineTo(cx + R * Math.cos(a), cy + R * Math.sin(a)); x.stroke(); x.fillText(g, cx + (R + 4) * Math.cos(a) - 8, cy + (R + 12) * Math.sin(a) + 4); }
+    function needle(ang, col, len, wd) { var a = (ang - 90) * Math.PI / 180; x.strokeStyle = col; x.lineWidth = wd; x.beginPath(); x.moveTo(cx, cy); x.lineTo(cx + len * Math.cos(a), cy + len * Math.sin(a)); x.stroke(); }
+    needle(tgt, C.green, R - 4, 3);
+    var m = measured();
+    needle(m, "rgba(43,104,148,.5)", R - 30, 3);
+    needle(th, C.orange, R - 22, 6);
+    x.fillStyle = C.ink; x.beginPath(); x.arc(cx, cy, 6, 0, 7); x.fill();
+    $("#pilTarget").textContent = "Cap visé : " + tgt + "°";
+    $("#pilMes").textContent = "Boussole : " + Math.round(m) + "°";
+    $("#pilErr").textContent = "Écart mesuré : " + fr(wrap(tgt - m)) + "°";
+    $("#pilTime").textContent = running ? "Temps : " + fr(t - tStart) + " s" : "Temps : –";
+    requestAnimationFrame(draw);
+  }
+  requestAnimationFrame(draw);
+})();
+
+/* ------------------------------------------------------------ MIA. Code Arduino à trous */
+(function () {
+  var el = $("#lab-code"); if (!el) return;
+  var G = [["1023", "analogRead renvoie une valeur entre 0 et …"], ["359", "on convertit en degrés de 0 à …"], ["360", "écart > 180 : on enlève …"], ["255", "analogWrite accepte 0 à …"], ["millis", "pour cadencer sans bloquer, on utilise …()"]];
+  el.innerHTML = '<p>Complétez les trous puis vérifiez. Chaque trou correct rapporte des points.</p><pre class="code fill"><code>' +
+    'int brut = analogRead(A0);            // 0 … <input data-k="0" size="5">\n' +
+    'int consigne = map(brut, 0, 1023, 0, <input data-k="1" size="4">);\n\n' +
+    'float e = consigne - cap;\n' +
+    'if (e > 180)  e -= <input data-k="2" size="4">;\n' +
+    'if (e < -180) e += 360;\n\n' +
+    'analogWrite(ENA, 128);                // 0 … <input data-k="3" size="4">  (128 ≈ 50 %)\n' +
+    'if (<input data-k="4" size="6">() - tMesure < 50) return;\n' +
+    '</code></pre><button type="button" class="btn">Vérifier</button> <span class="fb"></span>';
+  $(".btn", el).onclick = function () {
+    var n = 0;
+    $$("input", el).forEach(function (i) { var ok = i.value.trim() === G[+i.dataset.k][0]; i.style.background = ok ? "#C9E9D3" : "#F6CFC9"; i.title = G[+i.dataset.k][1]; if (ok) { n++; gain(5, "code" + i.dataset.k); } });
+    $(".fb", el).textContent = n + " / 5" + (n === 5 ? " 🎉 Code complet !" : " — survolez une case rouge pour un indice");
+    if (n === 5) badge("code", "Codeur Arduino");
+  };
+})();
+
+window.G6gain = gain; window.G6badge = badge;
+hud();
+setTimeout(function () { READY = true; }, 300);
+})();
+
+</script>
+<script>
+/* Partie 2 : textes à trous, simulations MATLAB, dimensionnement des circuits, planificateur */
+(function () {
+"use strict";
+var $ = function (s, r) { return (r || document).querySelector(s); };
+var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
+var fr = function (x, d) { return Number(x).toFixed(d === undefined ? 1 : d).replace(".", ","); };
+var C = { navy: "#2B6894", orange: "#AE4B19", tint: "#E5EBEF", ink: "#333B44", muted: "#62686F", green: "#2E7D50", red: "#B3261E" };
+var gain = window.G6gain || function () {};
+var badge = window.G6badge || function () {};
+
+/* ============================================================ TEXTES À TROUS */
+var TROUS = {
+ ensemble: [
+  "La maquette mesure 600 mm : elle est à l'échelle 1/{18,3}.",
+  "Les masses sont divisées par λ au {cube|3|λ³}, et les vitesses par la {racine carrée|racine|√λ} de λ, selon la similitude de {Froude}.",
+  "Le client du projet est l'Hôtel {Serena} de Goma, sur le Lac {Kivu}.",
+  "Chaque domaine propose, {vérifie|verifie}, puis transmet : c'est une {spirale} de conception."
+ ],
+ meo: [
+  "La bête à cornes répond à trois questions : à qui, sur {quoi}, et dans quel {but}.",
+  "Une fonction {principale|FP} relie deux milieux extérieurs ; une fonction {contrainte|FC} relie le produit à un seul milieu.",
+  "Dans le RACI, la lettre A signifie {approuve|approuver} : une seule personne par tâche.",
+  "La suite de tâches sans marge s'appelle le chemin {critique}.",
+  "Les livrables sont déposés à J-{2} sur Google Drive."
+ ],
+ mme: [
+  "La coque du vrai bateau est en verre / {époxy|epoxy}, fabriquée par {infusion} sous vide.",
+  "La maquette est en contreplaqué marin {okoumé|okoume}.",
+  "Pour une plaque en flexion, on maximise l'indice E puissance 1/3 divisé par {ρ|rho|la masse volumique}.",
+  "L'aluminium est éliminé car il est trop {dense|lourd} et se corrode dans une eau {alcaline|basique}.",
+  "Les matériaux doivent être {amagnétiques|amagnetiques} pour ne pas fausser la boussole."
+ ],
+ mec: [
+  "La carène retenue est en {V} à bouchain {vif}.",
+  "La hauteur de la partie immergée s'appelle le tirant d'{eau}, et la hauteur hors de l'eau le franc-{bord}.",
+  "Le fond du vrai bateau fait {10} mm d'épaisseur et la maquette {2} mm.",
+  "Le coefficient de sécurité doit valoir au moins {3}.",
+  "Le choc avant a été corrigé par un bloc d'{étrave|etrave} de 18 g."
+ ],
+ ese: [
+  "D'après Archimède, la poussée est égale au {poids} du volume d'eau déplacé.",
+  "Un bateau est stable si le métacentre M est au-dessus du centre de {gravité}, c'est-à-dire si GM est {positif|> 0|supérieur à 0}.",
+  "GM = KB + BM − {KG}.",
+  "La maquette pèse {1387|1 387} g et sa hauteur métacentrique vaut {122,4|122.4} mm.",
+  "Le nombre de Froude du projet vaut environ {0,55|0.55}."
+ ],
+ eee: [
+  "La batterie est une Li-ion {6S} à prise {médiane|mediane}, soit ± {11,1|11.1} V.",
+  "Le transistor NPN est le {TIP142} et le PNP le {TIP147}.",
+  "Au démarrage, la f.c.é.m. est nulle, donc I = U / {Ra|R}.",
+  "La puissance maximale dans un transistor vaut V² / (4{R|Ra}), soit environ {11} W.",
+  "L'AOP doit être {rail-to-rail|rail to rail} pour que la sortie s'approche des rails."
+ ],
+ mia: [
+  "La boussole du pilote est un magnétomètre {BMM150}.",
+  "Le moteur est commandé par un module {L298N} en {PWM|MLI}.",
+  "Le PID a été remplacé par un régulateur à {zones}.",
+  "La boussole voit le mouvement avec un retard de {0,25|0.25} s.",
+  "La version finale atteint {20} caps sur 20 en {3,1|3.1} s en moyenne."
+ ]
+};
+function norm(t) { return t.toLowerCase().replace(/\s+/g, " ").replace(/,/g, ".").replace(/[’']/g, "'").trim(); }
+$$("[data-trous]").forEach(function (el) {
+  var d = el.getAttribute("data-trous"), k = 0, keys = [];
+  el.innerHTML = TROUS[d].map(function (ph) {
+    return '<p class="trou">' + ph.replace(/\{([^}]+)\}/g, function (_, a) {
+      var alts = a.split("|"); keys.push(alts);
+      var w = Math.max(4, alts[0].length + 1);
+      return '<input class="ti" data-k="' + (k++) + '" size="' + w + '" autocomplete="off" spellcheck="false">';
+    }) + '</p>';
+  }).join("") + '<button type="button" class="btn">Vérifier</button> <button type="button" class="btn ghost sol">Voir les réponses</button> <span class="fb"></span>';
+  $(".btn", el).onclick = function () {
+    var n = 0;
+    $$("input.ti", el).forEach(function (i) {
+      var alts = keys[+i.dataset.k], ok = alts.some(function (a) { return norm(a) === norm(i.value); });
+      i.classList.toggle("good", ok); i.classList.toggle("bad", !ok); if (ok) n++;
+    });
+    $(".fb", el).textContent = n + " / " + keys.length + (n === keys.length ? " 🎉 Tout est juste !" : "");
+    if (n === keys.length) { gain(15, "trous-" + d); }
+  };
+  $(".sol", el).onclick = function () { $$("input.ti", el).forEach(function (i) { i.placeholder = keys[+i.dataset.k][0]; i.value = ""; i.classList.remove("good", "bad"); }); };
+});
+
+/* ============================================================ TRACÉ DE COURBES */
+function plot(el, h) {
+  var c = document.createElement("canvas"); el.appendChild(c);
+  var api = { series: [], xl: "", yl: "", hl: [] };
+  function fit() { var w = el.clientWidth, r = window.devicePixelRatio || 1; c.width = w * r; c.height = h * r; c.style.width = w + "px"; c.style.height = h + "px"; c.getContext("2d").setTransform(r, 0, 0, r, 0, 0); c.W = w; c.H = h; }
+  api.draw = function () {
+    fit(); var x = c.getContext("2d"), L = 54, R = 12, T = 14, B = 36, W = c.W - L - R, H = c.H - T - B;
+    var xs = [], ys = []; api.series.forEach(function (s) { s.x.forEach(function (v) { xs.push(v); }); s.y.forEach(function (v) { ys.push(v); }); });
+    api.hl.forEach(function (v) { ys.push(v.y); });
+    var x0 = Math.min.apply(null, xs), x1 = Math.max.apply(null, xs), y0 = Math.min(0, Math.min.apply(null, ys)), y1 = Math.max.apply(null, ys);
+    if (y1 === y0) y1 = y0 + 1; y1 += (y1 - y0) * 0.08;
+    function X(v) { return L + (v - x0) / (x1 - x0) * W; } function Y(v) { return T + H - (v - y0) / (y1 - y0) * H; }
+    x.clearRect(0, 0, c.W, c.H); x.font = "12px Arial"; x.strokeStyle = "#D5DEE5"; x.fillStyle = C.muted;
+    for (var k = 0; k <= 5; k++) { var yv = y0 + (y1 - y0) * k / 5, yy = Y(yv); x.beginPath(); x.moveTo(L, yy); x.lineTo(L + W, yy); x.stroke(); x.fillText(fr(yv, Math.abs(y1 - y0) < 10 ? 2 : 0), 4, yy + 4); }
+    for (k = 0; k <= 5; k++) { var xv = x0 + (x1 - x0) * k / 5; x.fillText(fr(xv, (x1 - x0) < 5 ? 2 : 0), X(xv) - 10, T + H + 16); }
+    x.fillStyle = C.ink; x.fillText(api.xl, L + W / 2 - 30, c.H - 4); x.save(); x.translate(12, T + H / 2 + 30); x.rotate(-Math.PI / 2); x.fillText(api.yl, 0, 0); x.restore();
+    api.hl.forEach(function (v) { x.strokeStyle = v.c || C.muted; x.setLineDash([6, 4]); x.beginPath(); x.moveTo(L, Y(v.y)); x.lineTo(L + W, Y(v.y)); x.stroke(); x.setLineDash([]); x.fillStyle = v.c || C.muted; x.fillText(v.t || "", L + W - 140, Y(v.y) - 4); });
+    var ly = T + 4;
+    api.series.forEach(function (s) {
+      x.strokeStyle = s.c; x.lineWidth = 2.5; x.beginPath();
+      s.x.forEach(function (v, i) { if (i === 0) x.moveTo(X(v), Y(s.y[i])); else x.lineTo(X(v), Y(s.y[i])); }); x.stroke(); x.lineWidth = 1;
+      if (s.n) { x.fillStyle = s.c; x.fillRect(L + 10, ly, 14, 4); x.fillStyle = C.ink; x.fillText(s.n, L + 30, ly + 6); ly += 16; }
+    });
+  };
+  window.addEventListener("resize", api.draw);
+  return api;
+}
+function sliders(parent, defs, cb) {
+  var box = document.createElement("div"); box.className = "ctl"; parent.appendChild(box); var v = {};
+  defs.forEach(function (d) {
+    var l = document.createElement("label"); l.className = "sl";
+    l.innerHTML = '<span>' + d[1] + '</span><input type="range" min="' + d[2] + '" max="' + d[3] + '" step="' + d[4] + '" value="' + d[5] + '"><output></output>';
+    box.appendChild(l); var i = $("input", l), o = $("output", l);
+    function up() { v[d[0]] = +i.value; o.textContent = fr(i.value, d[4] < 1 ? (d[4] < 0.01 ? 3 : 2) : 0) + " " + (d[6] || ""); cb(v); }
+    i.addEventListener("input", up); v[d[0]] = +d[5]; o.textContent = fr(d[5], d[4] < 1 ? (d[4] < 0.01 ? 3 : 2) : 0) + " " + (d[6] || "");
+  });
+  return v;
+}
+function matlab(el, code) {
+  var w = document.createElement("div");
+  w.innerHTML = '<pre class="code"><span class="lang">MATLAB</span><button type="button" class="copy">Copier</button><code></code></pre>';
+  $("code", w).textContent = code.trim(); el.appendChild(w);
+  $(".copy", w).onclick = function () {
+    var t = code.trim(), b = this;
+    function ok() { b.textContent = "Copié ✓"; setTimeout(function () { b.textContent = "Copier"; }, 1500); gain(5, "copie-" + el.id); }
+    if (navigator.clipboard) navigator.clipboard.writeText(t).then(ok, function () { fallback(); }); else fallback();
+    function fallback() { var ta = document.createElement("textarea"); ta.value = t; document.body.appendChild(ta); ta.select(); try { document.execCommand("copy"); ok(); } catch (e) {} ta.remove(); }
+  };
+}
+
+/* ---------------------------------------------------- MATLAB ESE : stabilité */
+(function () {
+  var el = $("#ml-ese"); if (!el) return;
+  matlab(el, `
+% === Courbe de stabilité de la maquette (aucune boîte à outils nécessaire) ===
+m  = 1.387;  g = 9.81;           % masse (kg), gravité (m/s²)
+KM = 0.1902;                     % hauteur du métacentre (m)
+KG = 0.0678;                     % hauteur du centre de gravité (m) -> à faire varier
+GM = KM - KG;                    % hauteur métacentrique (m)
+v  = 4;                          % vent traversier (m/s)
+F  = 0.5*1.06*1.2*0.07*v^2;      % force du vent (N)
+Mv = F*0.1169;                   % moment de chavirement (N·m)
+
+phi = 0:0.5:40;                  % angles de gîte (°)
+Mr  = m*g*GM*sind(phi);          % moment de redressement (N·m)
+
+plot(phi, Mr*1000, 'LineWidth', 2); hold on
+plot(phi, Mv*1000*ones(size(phi)), '--', 'LineWidth', 2);
+xlabel('Gîte (°)'); ylabel('Moment (mN·m)'); grid on
+legend('Redressement', 'Vent');
+phi_eq = asind(Mv/(m*g*GM));     % angle d'équilibre
+fprintf('GM = %.1f mm, gîte = %.2f°\\n', GM*1000, phi_eq);
+`);
+  var p = document.createElement("div"); p.className = "plotbox"; el.appendChild(p);
+  var out = document.createElement("div"); out.className = "res"; el.appendChild(out);
+  var pl = plot(p, 260); pl.xl = "Gîte (°)"; pl.yl = "Moment (mN·m)";
+  function run(v) {
+    var m = 1.387, g = 9.81, GM = 0.1902 - v.KG / 1000, F = 0.5 * 1.06 * 1.2 * 0.07 * v.v * v.v, Mv = F * 0.1169, xs = [], ys = [];
+    for (var a = 0; a <= 40; a += 0.5) { xs.push(a); ys.push(m * g * GM * Math.sin(a * Math.PI / 180) * 1000); }
+    pl.series = [{ x: xs, y: ys, c: C.navy, n: "Redressement" }]; pl.hl = [{ y: Mv * 1000, c: C.orange, t: "Moment du vent" }]; pl.draw();
+    var s = Mv / (m * g * GM);
+    out.innerHTML = 'Ce que MATLAB affichera : <code>GM = ' + (GM * 1000).toFixed(1) + ' mm, gîte = ' + (GM > 0 && s < 1 ? (Math.asin(s) * 180 / Math.PI).toFixed(2) + '°' : 'pas d\'équilibre (chavirement)') + '</code>';
+  }
+  var v = sliders(el, [["KG", "KG (mm)", 30, 180, 0.1, 67.8, "mm"], ["v", "Vent (m/s)", 0, 15, 0.5, 4, "m/s"]], run);
+  el.insertBefore(el.lastChild, p); run(v);
+})();
+
+/* ---------------------------------------------------- MATLAB EEE : démarrage du moteur */
+(function () {
+  var el = $("#ml-eee"); if (!el) return;
+  matlab(el, `
+% === Démarrage du moteur RS-555 avec son hélice (Euler explicite) ===
+R  = 2.8;  Ke = 0.0225; Kt = Ke;    % résistance (Ω), constantes (V·s/rad, N·m/A)
+L  = 1e-3;                          % inductance (H)  -> valeur d'exercice
+J  = 2e-5;                          % inertie moteur + hélice (kg·m²) -> valeur d'exercice
+I0 = 0.25;                          % courant à vide (frottements) (A)
+kp = 0.0097/299.5^2;                % couple de l'hélice = kp·w² (9,7 mN·m à 299,5 rad/s)
+U  = 8.7;                           % tension appliquée (V), cas A
+
+dt = 1e-5; t = 0:dt:0.6; i = zeros(size(t)); w = i;
+for n = 1:numel(t)-1
+    di = (U - R*i(n) - Ke*w(n))/L;
+    dw = (Kt*(i(n) - I0*(w(n)>0)) - kp*w(n)^2)/J;
+    i(n+1) = i(n) + di*dt;
+    w(n+1) = max(0, w(n) + dw*dt);
+end
+subplot(2,1,1); plot(t, i, 'LineWidth', 2); ylabel('Courant (A)'); grid on
+subplot(2,1,2); plot(t, w*60/(2*pi), 'LineWidth', 2); ylabel('Vitesse (tr/min)');
+xlabel('Temps (s)'); grid on
+fprintf('Pointe de courant : %.2f A, régime établi : %.2f A, %.0f tr/min\\n', ...
+        max(i), i(end), w(end)*60/(2*pi));
+`);
+  var p1 = document.createElement("div"), p2 = document.createElement("div"); p1.className = p2.className = "plotbox";
+  var out = document.createElement("div"); out.className = "res";
+  var a = plot(p1, 200), b = plot(p2, 200); a.xl = b.xl = "Temps (s)"; a.yl = "Courant (A)"; b.yl = "Vitesse (tr/min)";
+  function run(v) {
+    var R = 2.8, Ke = 0.0225, L = 1e-3, J = v.J * 1e-5, I0 = 0.25, kp = 0.0097 / (299.5 * 299.5), U = v.U, dt = 1e-5, i = 0, w = 0, ti = [], ii = [], ww = [], imax = 0;
+    for (var n = 0; n <= 60000; n++) {
+      if (n % 300 === 0) { ti.push(n * dt); ii.push(i); ww.push(w * 60 / (2 * Math.PI)); }
+      var di = (U - R * i - Ke * w) / L, dw = (Ke * (i - I0 * (w > 0 ? 1 : 0)) - kp * w * w) / J;
+      i += di * dt; w = Math.max(0, w + dw * dt); if (i > imax) imax = i;
+    }
+    a.series = [{ x: ti, y: ii, c: C.orange }]; b.series = [{ x: ti, y: ww, c: C.navy }]; a.draw(); b.draw();
+    out.innerHTML = 'Ce que MATLAB affichera : <code>Pointe de courant : ' + imax.toFixed(2) + ' A, régime établi : ' + i.toFixed(2) + ' A, ' + Math.round(w * 60 / (2 * Math.PI)) + ' tr/min</code><br>À comparer au rapport : 0,68 A et 2 860 tr/min en croisière (cas A, 8,7 V).';
+  }
+  var v = sliders(el, [["U", "Tension U", 2, 11, 0.1, 8.7, "V"], ["J", "Inertie J (× 10⁻⁵ kg·m²)", 0.5, 10, 0.5, 2, ""]], run);
+  el.appendChild(p1); el.appendChild(p2); el.appendChild(out); run(v);
+})();
+
+/* ---------------------------------------------------- MATLAB MIA : PID face au seuil et au retard */
+(function () {
+  var el = $("#ml-mia"); if (!el) return;
+  matlab(el, `
+% === Pilote : PID sur un modèle avec retard et seuil de démarrage ===
+K   = 5;      tau = 0.15;   % moteur : vitesse = K·u (°/s par V), constante de temps (s) -> valeurs d'exercice
+ret = 0.25;                 % retard de la boussole (s)
+seuil = 1.9;                % tension minimale pour que le moteur démarre (V) ; 0 = modèle linéaire
+Kp = 0.40; Ki = 0.25; Kd = 0.06;   % gains du rapport
+cons = 120; sat = 6;        % consigne (°), saturation de la commande (V)
+
+dt = 0.005; t = 0:dt:15; N = numel(t);
+th = zeros(1,N); w = 0; I = 0; ePrev = cons; nr = round(ret/dt); tReg = 0;
+for n = 1:N-1
+    e = cons - th(max(1, n-nr));            % écart sur la mesure retardée
+    D = (e - ePrev)/dt;  ePrev = e;
+    if abs(Kp*e + Ki*(I + e*dt) + Kd*D) < sat
+        I = I + e*dt;                       % anti-emballement : intégrer hors saturation
+    end
+    u = max(-sat, min(sat, Kp*e + Ki*I + Kd*D));
+    if abs(u) < seuil, u = 0; end           % le moteur ne démarre pas
+    w = w + (K*u - w)/tau*dt;               % vitesse de la flèche (°/s)
+    th(n+1) = th(n) + w*dt;
+    if abs(cons - th(n+1)) > 2, tReg = t(n+1); end
+end
+plot(t, th, 'LineWidth', 2); hold on; plot(t, cons*ones(size(t)), '--');
+xlabel('Temps (s)'); ylabel('Cap (°)'); grid on
+fprintf('Dépassement : %.1f°, cap tenu à ±2° après %.2f s\\n', max(th)-cons, tReg);
+`);
+  var p = document.createElement("div"); p.className = "plotbox";
+  var out = document.createElement("div"); out.className = "res";
+  var pl = plot(p, 260); pl.xl = "Temps (s)"; pl.yl = "Cap (°)";
+  function run(v) {
+    var K = 5, tau = 0.15, ret = v.ret, seuil = v.seuil, Kp = v.Kp, Ki = v.Ki, Kd = v.Kd, cons = 120, sat = 6, dt = 0.005, N = 3001, th = [0], w = 0, I = 0, eP = cons, nr = Math.round(ret / dt), xs = [0], ys = [0], tReg = 0;
+    for (var n = 0; n < N - 1; n++) {
+      var e = cons - th[Math.max(0, n - nr)], D = (e - eP) / dt; eP = e;
+      if (Math.abs(Kp * e + Ki * (I + e * dt) + Kd * D) < sat) I += e * dt;
+      var u = Math.max(-sat, Math.min(sat, Kp * e + Ki * I + Kd * D)); if (Math.abs(u) < seuil) u = 0;
+      w += (K * u - w) / tau * dt; th.push(th[n] + w * dt);
+      if (Math.abs(cons - th[n + 1]) > 2) tReg = (n + 1) * dt;
+      if ((n + 1) % 10 === 0) { xs.push((n + 1) * dt); ys.push(th[n + 1]); }
+    }
+    var mx = Math.max.apply(null, th);
+    pl.series = [{ x: xs, y: ys, c: C.orange, n: "Cap de la flèche (PID)" }]; pl.hl = [{ y: cons, c: C.green, t: "Consigne 120°" }]; pl.draw();
+    var ok = tReg < 14.9;
+    out.innerHTML = 'Ce que MATLAB affichera : <code>Dépassement : ' + (mx - cons).toFixed(1) + '°, cap tenu à ±2° après ' + (ok ? tReg.toFixed(2) + ' s' : 'plus de 15 s') + '</code><br>' +
+      (ok ? (tReg <= 3.1 ? '✅ Plus rapide que le régulateur à zones (3,1 s) !' : '⏱ Plus lent que le régulateur à zones de l\'équipe (3,1 s en moyenne).') : '❌ Le cap n\'est pas tenu en 15 s.') +
+      '<br>🎯 Comparez : seuil 0 (modèle linéaire, comme la simulation de l\'équipe) puis 1,9 V ; retard 0,25 s puis 0,5 s. Le seuil et le retard ralentissent et font hésiter le PID : c\'est le problème vu sur la maquette.';
+    if (seuil >= 1.8 && ret >= 0.24 && ok && tReg <= 3.1 && mx - cons < 3) badge("pidpro", "Régleur de PID");
+  }
+  var v = sliders(el, [["Kp", "Kp", 0, 2, 0.01, 0.40], ["Ki", "Ki", 0, 1, 0.01, 0.25], ["Kd", "Kd", 0, 0.5, 0.01, 0.06], ["ret", "Retard de la boussole", 0, 0.5, 0.01, 0.25, "s"], ["seuil", "Seuil de démarrage", 0, 3, 0.1, 1.9, "V"]], run);
+  el.appendChild(p); el.appendChild(out); run(v);
+})();
+
+/* ---------------------------------------------------- MATLAB MEC : moment dans une varangue */
+(function () {
+  var el = $("#ml-mec"); if (!el) return;
+  matlab(el, `
+% === Moment fléchissant dans une varangue encastrée aux deux bouts ===
+P   = 0.0845;        % pression (MPa = N/mm²), 22 nœuds
+ecart = 900;         % écart entre varangues (mm)
+l   = 1100;          % portée (mm)
+q   = P*ecart;       % charge linéique (N/mm)
+x   = linspace(0, l, 200);
+M   = q/12*(6*l*x - l^2 - 6*x.^2);      % moment (N·mm)
+plot(x, M/1e6, 'LineWidth', 2); grid on
+xlabel('Position le long de la varangue (mm)'); ylabel('Moment (kN·m)');
+Mmax = max(abs(M));  W = Mmax/76.7;     % module de section minimal (mm³)
+fprintf('Mmax = %.2f kN·m, W mini = %.0f cm³\\n', Mmax/1e6, W/1000);
+`);
+  var p = document.createElement("div"); p.className = "plotbox";
+  var out = document.createElement("div"); out.className = "res";
+  var pl = plot(p, 240); pl.xl = "Position (mm)"; pl.yl = "Moment (kN·m)";
+  function run(v) {
+    var q = v.P / 1000 * v.e, l = v.l, xs = [], ys = [], mm = 0;
+    for (var k = 0; k <= 200; k++) { var x = l * k / 200, M = q / 12 * (6 * l * x - l * l - 6 * x * x); xs.push(x); ys.push(M / 1e6); mm = Math.max(mm, Math.abs(M)); }
+    pl.series = [{ x: xs, y: ys, c: C.navy }]; pl.hl = []; pl.draw();
+    out.innerHTML = 'Ce que MATLAB affichera : <code>Mmax = ' + (mm / 1e6).toFixed(2) + ' kN·m, W mini = ' + Math.round(mm / 76.7 / 1000) + ' cm³</code> — le moment est maximal aux encastrements (q·l²/12).';
+  }
+  var v = sliders(el, [["P", "Pression", 10, 120, 0.5, 84.5, "kPa"], ["e", "Écart entre varangues", 300, 1200, 10, 900, "mm"], ["l", "Portée", 400, 1600, 10, 1100, "mm"]], run);
+  el.appendChild(p); el.appendChild(out); run(v);
+})();
+
+/* ---------------------------------------------------- MATLAB MME : diagramme d'Ashby */
+(function () {
+  var el = $("#ml-mme"); if (!el) return;
+  matlab(el, `
+% === Diagramme d'Ashby simplifié (valeurs Granta du rapport) ===
+nom = {'Verre/époxy','Verre/polyester','Alu 5083','Okoumé','PE-HD'};
+rho = [1857 1850 2660 398 951];          % kg/m³
+E   = [26.4 20.6 71.78 8.61 0.94];        % GPa
+loglog(rho, E, 'o', 'MarkerSize', 10, 'LineWidth', 2); hold on
+text(rho*1.05, E, nom);
+r = logspace(2.3, 3.6, 50);
+loglog(r, (1.37*r/1000).^3, '--');        % droite guide de pente 3 (M2 = 1,37)
+xline(1800, ':', 'ρ max');
+xlabel('Masse volumique (kg/m³)'); ylabel('Module de Young (GPa)'); grid on
+M2 = E.^(1/3)./(rho/1000)                % indices de plaque
+`);
+  var out = document.createElement("div"); out.className = "res";
+  var rho = [1857, 1850, 2660, 398, 951], E = [26.4, 20.6, 71.78, 8.61, 0.94], nom = ["Verre/époxy", "Verre/polyester", "Alu 5083", "Okoumé", "PE-HD"];
+  out.innerHTML = 'Ce que MATLAB affichera pour <code>M2</code> : ' + nom.map(function (n, i) { return n + ' <b>' + fr(Math.pow(E[i], 1 / 3) / (rho[i] / 1000), 2) + '</b>'; }).join(" · ") + '. Le jeu d\'Ashby plus haut trace le même diagramme.';
+  el.appendChild(out);
+})();
+
+/* ============================================================ DIMENSIONNER LE DEMI-PONT */
+(function () {
+  var el = $("#dim-pont"); if (!el) return;
+  var out = document.createElement("div");
+  function run(v) {
+    var Vh = v.V, Ra = v.R, Vneed = v.Vm, Ta = v.Ta;
+    var Vout = Vh - 1.9, Id = Vout / Ra, Pmax = Vh * Vh / (4 * Ra), Vtot = 2 * Vh;
+    var IcMin = 2 * Id, VceMin = 2 * Vtot, Ib = Id / 1000;
+    var Rsa = (125 - Ta) / Pmax - 1.0 - 0.5;
+    var Inorm = 0.68, fus = Math.ceil(Id * 2 * 2) / 2, S = Id / 5;
+    var row = function (n, f, r, ok) { return '<tr><td>' + n + '</td><td>' + f + '</td><td><b>' + r + '</b></td><td>' + (ok === undefined ? "" : ok ? "✅" : "⚠️") + '</td></tr>'; };
+    out.innerHTML = '<table><tr><th>Étape</th><th>Calcul</th><th>Résultat</th><th></th></tr>' +
+      row("1. Tension disponible en sortie", "V − 1,9 V (chute de l'étage)", fr(Vout, 2) + " V", Vout >= Vneed) +
+      row("2. Courant de démarrage (E = 0)", "I = (V − 1,9) / Ra", fr(Id, 2) + " A") +
+      row("3. Calibre des transistors", "Ic ≥ 2 × I ; Vce ≥ 2 × (2V)", "Ic ≥ " + fr(IcMin, 1) + " A ; Vce ≥ " + fr(VceMin, 0) + " V", IcMin <= 10 && VceMin <= 100) +
+      row("4. Puissance max dans un transistor", "V² / (4 Ra)", fr(Pmax, 1) + " W") +
+      row("5. Dissipateur (Tj ≤ 125 °C)", "Rth,sa ≤ (125 − Ta)/P − Rth,jc − Rth,cs", fr(Rsa, 1) + " °C/W", Rsa >= 3) +
+      row("6. Courant de base", "Ib = I / β (β ≥ 1 000)", fr(Ib * 1000, 1) + " mA", Ib * 1000 < 10) +
+      row("7. AOP", "alimentation ≥ 2V, rail-to-rail", "≥ " + fr(Vtot, 1) + " V", true) +
+      row("8. Diodes de roue libre", "If ≥ I ; Vr ≥ 2V", fr(Id, 1) + " A ; " + fr(Vtot, 0) + " V") +
+      row("9. Fusible du moteur (temporisé)", "≈ 2 × courant de croisière, coupe un court-circuit", "≈ " + fr(Math.max(1, Inorm * 2 * 2) , 0) + " A") +
+      row("10. Section des fils", "S = I / J, avec J ≈ 5 A/mm²", fr(S, 2) + " mm² → " + (S <= 0.5 ? "0,5" : S <= 0.75 ? "0,75" : S <= 1 ? "1" : "1,5") + " mm²") +
+      '</table>' +
+      (Vout < Vneed ? '<p class="warn">⚠️ La tension disponible est inférieure à la tension demandée par le moteur : il faut des rails plus hauts ou une commande PWM.</p>' : '') +
+      (Rsa < 3 ? '<p class="warn">⚠️ Le dissipateur de 3 °C/W du rapport ne suffit pas si le pire cas dure : il faut un plus gros dissipateur ou limiter la durée du démarrage.</p>' : '<p>✅ Avec ces valeurs, les TIP142/TIP147 (10 A, 100 V) et un dissipateur de 3 °C/W conviennent.</p>');
+    if (Math.abs(Vh - 11.1) < 0.05 && Math.abs(Ra - 2.8) < 0.05) gain(10, "dim-pont");
+  }
+  var v = sliders(el, [["V", "Tension d'une demi-batterie V", 6, 16.8, 0.1, 11.1, "V"], ["R", "Résistance d'induit Ra", 0.5, 6, 0.1, 2.8, "Ω"], ["Vm", "Tension demandée par le moteur", 3, 14, 0.1, 9.7, "V"], ["Ta", "Température ambiante", 20, 50, 1, 40, "°C"]], run);
+  el.appendChild(out); run(v);
+})();
+
+/* ============================================================ PLANIFICATEUR DE RÉVISION */
+(function () {
+  var el = $("#planner"); if (!el) return;
+  var S = { jours: 3, heures: 2, dom: "meo", niveau: "moyen" };
+  try { var sv = JSON.parse(localStorage.getItem("g6plan") || "null"); if (sv) S = sv; } catch (e) {}
+  var DOMS = [["ensemble", "Vue d'ensemble"], ["meo", "MEO"], ["mme", "MME"], ["mec", "MEC"], ["ese", "ESE"], ["eee", "EEE"], ["mia", "MIA"]];
+  el.innerHTML = '<div class="row plan-in">' +
+    '<label>Temps avant la soutenance <select id="pj">' + [["0", "Aujourd'hui (quelques heures)"], ["1", "1 jour"], ["2", "2 jours"], ["3", "3 jours"], ["5", "5 jours"], ["7", "1 semaine"], ["14", "2 semaines"]].map(function (o) { return '<option value="' + o[0] + '">' + o[1] + '</option>'; }).join("") + '</select></label>' +
+    '<label>Heures de travail par jour (ou au total si aujourd\'hui) <input id="ph" type="number" min="0.5" max="12" step="0.5"></label>' +
+    '<label>Mon domaine <select id="pd">' + DOMS.map(function (d) { return '<option value="' + d[0] + '">' + d[1] + '</option>'; }).join("") + '</select></label>' +
+    '<label>Mon niveau actuel <select id="pn"><option value="debut">Je découvre</option><option value="moyen">Je connais les bases</option><option value="avance">Je maîtrise, je veux m\'entraîner</option></select></label>' +
+    '</div><button type="button" class="btn big" id="pgo">Créer mon programme</button><div id="pout"></div>';
+  $("#pj").value = S.jours; $("#ph").value = S.heures; $("#pd").value = S.dom; $("#pn").value = S.niveau;
+  var done = {}; try { done = JSON.parse(localStorage.getItem("g6plandone") || "{}"); } catch (e) {}
+  function L(id, t) { return '<a href="#' + id + '">' + t + '</a>'; }
+  function tasks(dom, niv) {
+    var dn = DOMS.filter(function (d) { return d[0] === dom; })[0][1];
+    var T = [
+      // [priorité 1 = indispensable, minutes, texte]
+      [1, 20, "Lire la " + L("ensemble", "Fiche 0") + " et faire le convertisseur d'échelle"],
+      [1, 15, "Apprendre le " + L("memo", "mémo des chiffres") + " par cœur (se faire interroger)"],
+      [1, 40, "Fiche de <b>votre domaine (" + dn + ")</b> : lire, faire l'auto-test et le texte à trous"],
+      [1, 20, "Quiz noté et laboratoire de " + L(dom, dn)],
+      [1, 30, "Fiche questions-réponses : niveaux 1 et 2 de " + dn + " à voix haute"],
+      [1, 20, "Répéter sa partie de la présentation avec le chronomètre"],
+      [2, 25, "Fiches " + L("meo", "MEO") + " et " + L("mme", "MME") + " : lecture + quiz"],
+      [2, 25, "Fiches " + L("mec", "MEC") + " et " + L("ese", "ESE") + " : lecture + quiz"],
+      [2, 25, "Fiches " + L("eee", "EEE") + " et " + L("mia", "MIA") + " : lecture + quiz"],
+      [2, 15, "Le " + L("defi-sec", "défi final") + " (viser 8/10)"],
+      [2, 30, "Questions-réponses : niveau 3 (calculs à refaire au tableau)"],
+      [2, 15, "Regarder la vidéo du projet (5 min) et noter les transitions entre domaines"],
+      [3, 30, "Ateliers de calcul pas à pas de " + dn + " : refaire chaque calcul sans regarder"],
+      [3, 30, "Simulations MATLAB : copier les scripts, les lancer, comparer aux courbes du site"],
+      [3, 30, "Questions-réponses : niveau 4 (pièges, limites, perspectives)"],
+      [3, 20, "Questions en anglais : réponses modèles à voix haute"],
+      [3, 30, "Laboratoires des autres domaines (stabilité, demi-pont, jeu du pilote, Ashby)"],
+      [3, 25, "Dimensionner le demi-pont avec le calculateur, puis refaire les 10 étapes à la main"],
+      [3, 40, "Répétition générale en groupe : présentation complète + 10 questions du jury"],
+      [3, 15, "Refaire le défi final (viser 10/10) et revoir les erreurs"]
+    ];
+    if (niv === "debut") T.forEach(function (t) { t[1] = Math.round(t[1] * 1.3); });
+    if (niv === "avance") T.forEach(function (t) { if (t[0] === 1) t[1] = Math.round(t[1] * 0.7); });
+    return T;
+  }
+  function render() {
+    S = { jours: +$("#pj").value, heures: Math.max(0.5, +$("#ph").value || 1), dom: $("#pd").value, niveau: $("#pn").value };
+    try { localStorage.setItem("g6plan", JSON.stringify(S)); } catch (e) {}
+    var T = tasks(S.dom, S.niveau), days = Math.max(1, S.jours), per = S.heures * 60, total = days * per;
+    var need = [1, 2, 3].map(function (p) { return T.filter(function (t) { return t[0] <= p; }).reduce(function (a, t) { return a + t[1]; }, 0); });
+    var lvl = total >= need[2] ? 3 : total >= need[1] ? 2 : 1;
+    var list = T.filter(function (t) { return t[0] <= lvl; });
+    var used = list.reduce(function (a, t) { return a + t[1]; }, 0);
+    if (used > total) { var k = total / used; list = list.map(function (t) { return [t[0], Math.max(5, Math.round(t[1] * k)), t[2]]; }); }
+    // si beaucoup de temps libre : ajouter des révisions espacées
+    var spare = total - list.reduce(function (a, t) { return a + t[1]; }, 0), extra = 0;
+    while (spare >= 30 && extra < 10) { list.push([4, 30, extra % 2 ? "Révision espacée : refaire le quiz et le texte à trous de " + DOMS[extra % 7][1] : "Révision espacée : 15 questions-réponses tirées au hasard + mémo des chiffres"]); spare -= 30; extra++; }
+    var mode = ["Programme express (l'essentiel)", "Programme équilibré (tous les domaines)", "Programme complet (approfondissement)"][lvl - 1];
+    var html = '<div class="plan-head"><b>' + mode + '</b> · ' + (S.jours === 0 ? fr(S.heures, 1) + " h aujourd'hui" : days + " jour(s) × " + fr(S.heures, 1) + " h") + ' · ' + list.length + ' activités</div>';
+    if (S.jours === 0) {
+      var t = 0, h0 = new Date(); h0.setSeconds(0);
+      html += '<ol class="plan">' + list.map(function (it, i) {
+        var a = new Date(h0.getTime() + t * 60000); t += it[1]; var b = new Date(h0.getTime() + t * 60000);
+        if (i % 3 === 2) t += 5;
+        var hh = function (d) { return d.getHours() + "h" + ("0" + d.getMinutes()).slice(-2); };
+        return li(i, hh(a) + " – " + hh(b), it);
+      }).join("") + '</ol><p class="note">Une pause de 5 minutes est prévue toutes les trois activités.</p>';
+    } else {
+      var d = 0, used2 = 0, out = [[]];
+      list.forEach(function (it) { if (used2 + it[1] > per * 1.1 && out[d].length) { d++; out[d] = []; used2 = 0; } out[d].push(it); used2 += it[1]; });
+      var idx = 0;
+      html += out.map(function (jour, j) {
+        var label = (j === out.length - 1 && out.length > 1) ? "Dernier jour (la veille)" : "Jour " + (j + 1);
+        return '<div class="pday"><div class="pdt">' + label + ' · ' + jour.reduce(function (a, t) { return a + t[1]; }, 0) + ' min</div><ol class="plan">' + jour.map(function (it) { return li(idx++, it[1] + " min", it); }).join("") + '</ol></div>';
+      }).join("");
+      html += '<p class="note">Conseil : la veille, pas de nouvelle notion. Relire le mémo, faire le défi final et dormir.</p>';
+    }
+    $("#pout").innerHTML = html;
+    $$("#pout input[type=checkbox]").forEach(function (c) {
+      c.onchange = function () { done[c.dataset.k] = c.checked; try { localStorage.setItem("g6plandone", JSON.stringify(done)); } catch (e) {} if (c.checked) gain(5, "plan-" + c.dataset.k); progress(); };
+    });
+    progress(); gain(10, "plan-cree");
+  }
+  function li(i, when, it) {
+    var key = S.dom + "-" + i + "-" + it[2].replace(/<[^>]+>/g, "").slice(0, 30);
+    return '<li class="p' + it[0] + '"><label><input type="checkbox" data-k="' + key + '"' + (done[key] ? " checked" : "") + '> <span class="when">' + when + '</span> ' + it[2] + '</label></li>';
+  }
+  function progress() {
+    var all = $$("#pout input[type=checkbox]"), n = all.filter(function (c) { return c.checked; }).length;
+    var h = $("#pout .plan-head"); if (!h) return;
+    var bar = $(".pbar", h) || h.appendChild(Object.assign(document.createElement("div"), { className: "pbar" }));
+    bar.innerHTML = '<span style="width:' + Math.round(100 * n / Math.max(1, all.length)) + '%"></span><em>' + n + ' / ' + all.length + ' faites</em>';
+    if (all.length && n === all.length) badge("plan", "Programme terminé");
+  }
+  $("#pgo").onclick = render;
+})();
+})();
+
+</script>
+</body>
+</html>
